@@ -25,7 +25,6 @@ const canonical = new URL(pathname, Astro.site);
       <nav aria-label="Main navigation">
         <a class="wordmark" href="/" aria-current={pathname === '/' ? 'page' : undefined}>Stuff</a>
         <a href="/skills/" aria-current={pathname.startsWith('/skills/') || pathname.startsWith('/browse/') ? 'page' : undefined}>Skills</a>
-        <a href="/setup/" aria-current={pathname === '/setup/' ? 'page' : undefined}>Setup</a>
         <a href="/about/" aria-current={pathname === '/about/' ? 'page' : undefined}>About</a>
       </nav>
     </header>

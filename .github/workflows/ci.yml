@@ -39,7 +39,7 @@ jobs:
         run: npm run validate:learning
       - name: Verify learning build freshness
         run: npm run build:learning -- --check
-      - name: Build the static site
+      - name: Build the site and business API
         run: npm run build
       - name: Check source and generated files stayed unchanged
         run: |

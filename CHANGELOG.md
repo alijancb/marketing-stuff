@@ -2,6 +2,15 @@
 
 Versions below describe the local stuff skill and repository work. They do not indicate a published website, trained model, or measured customer benefit. Verification records preserve the evidence available at each version.
 
+## Website business context — 2026-12-06
+
+- Replaced the homepage setup prompts with one website field and a compact saved business brief. The skill catalog and optional own-agent installation remain available.
+- Added real, bounded public-page reading, exact source evidence and optional server-side Treg synthesis. Missing or inaccessible content is reported instead of invented.
+- Added private browser-scoped server memory, corrections, refresh, copy and deletion. Refresh preserves corrections and cannot recreate a record deleted in another tab.
+- Added a Node runtime, persistent-storage configuration, public-IP validation, request limits and functional browser coverage. Web memory remains separate from the portable agent skill.
+
+[Verification](docs/web-context-verification.md)
+
 ## 0.6.0 — 2026-12-06
 
 - Added customer-evidence research through the user's Treg connection: inspect original reviews/discussions, retain jobs and workarounds, deduplicate voices and check contrary evidence before choosing an audience and offer.

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import CopyButton from '../components/CopyButton';
+import StuffCopy from '../components/StuffCopy';
 
 const firstTask = `Read stuff/SKILL.md and use Stuff to learn my business.
 
@@ -23,8 +24,8 @@ Remember what the evidence supports and improve the next attempt.`;
 <BaseLayout title="Memory & research · stuff.marketing" description="Set up the complete Stuff skill with local client memory and optional connected research through your own Treg account." reading>
   <article class="setup-page">
     <header class="intro">
-      <h1>Give Stuff a memory.</h1>
-      <p>Keep your business context between chats. Add live research when you need it.</p>
+      <h1>Use Stuff in your own agent.</h1>
+      <p>An optional setup for your own workspace. You can study a website on the homepage without this.</p>
     </header>
 
     <section class="setup-step" aria-labelledby="package-heading">
@@ -64,8 +65,9 @@ Remember what the evidence supports and improve the next attempt.`;
     </section>
 
     <aside class="setup-note">
-      <h2>Just want to try it?</h2>
-      <p><a href="/">Copy Stuff from the homepage</a> and paste it into your AI chat. That edition works with the context you provide; it does not attach local files or create memory across chats.</p>
+      <h2>Copy the paste edition</h2>
+      <StuffCopy client:load />
+      <p>Paste Stuff into your AI chat, then add the business context you want it to use. That edition works with the context you provide; it does not attach local files or create memory across chats.</p>
     </aside>
   </article>
 </BaseLayout>

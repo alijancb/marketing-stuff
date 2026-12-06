@@ -4,15 +4,27 @@
 
 **Your self-learning marketing engineer.**
 
-Stuff studies your product and the problems people report in reviews and discussions, connects that evidence to an audience and offer, and remembers corrections and results for the next decision. Treg supplies connected research; a local client workspace keeps facts, evidence and experiments across sessions.
+Start with your website. Stuff reads its public pages and saves a compact business brief: what you do, who it is for, your offer and published pricing, with sources and room for corrections. Come back in the same browser or copy the context into your next AI conversation. No account, connector or skill installation is needed for this website flow.
 
-Use the complete skill with a file-capable agent for persistent client memory. Copy and paste still works for supplied-context drafting, with memory limited to the conversation or a handoff you save. Live research uses your own Treg connection and budget.
+The optional complete skill goes further inside a file-capable agent: customer research, positioning, outreach, and learning from supplied results. It uses a separate local client workspace and can use your own Treg connection. Web context and agent memory do not sync automatically.
 
 **v0.6** · 37 selected MIT source skills · 9 methods · 720 local knowledge records · 7 research cards in the paste edition
 
 [Copy the skill](public/stuff.txt) · [Complete package](skills/stuff/) · [Source manifest](data/stuff-sources.json) · [Changelog](CHANGELOG.md)
 
-## Try it
+## Try the website
+
+1. Open the homepage, paste your business URL and choose **Learn my business**.
+2. Review the brief and its sources. Use **Add a correction** for anything the website gets wrong or leaves out.
+3. Use **Copy context** to bring the saved brief into your AI conversation. **Refresh website** reads the pages again while keeping your corrections.
+
+Your context is stored on the server and restored through an anonymous browser cookie. It is available in the same browser, without an account; it does not follow you to another device. Clearing or losing that cookie loses access to the saved context. **Forget business** removes a saved business.
+
+This version reads up to four public pages. By default it extracts source excerpts; optional server-side Treg synthesis can turn them into a shorter brief. Missing information stays explicit. Linked social profiles are listed, but their posts, customer reviews and outcomes are not researched by this web flow. Website claims are evidence of what the business says, not proof that an audience or offer works.
+
+The website can be run locally with the commands below. The intended address is **stuff.marketing**; it has not been published there.
+
+## Use the skill in your agent
 
 Give a file-capable agent the complete [`skills/stuff/`](skills/stuff/) folder and ask it to read [`SKILL.md`](skills/stuff/SKILL.md). Keep the scripts, references, knowledge and notices together. Use a working project for client memory.
 
@@ -58,7 +70,7 @@ Connect your own Treg account through your compatible host's connector settings 
 
 For text-only use, open [`stuff.txt`](public/stuff.txt), choose **Raw**, and paste it into your conversation. Supply the facts or accessible host tools. Pasting instructions alone does not attach the scripts, connect Treg, create durable memory, or start background monitoring.
 
-## How it learns
+## How the agent skill learns
 
 | Input | What changes |
 | --- | --- |
@@ -72,7 +84,7 @@ The [memory helper](skills/stuff/scripts/client_memory.py) keeps each client in 
 
 **Self-learning means updated client memory and decisions.** It does not mean model-weight training, verified performance improvement, or automatic adoption of every popular post. Public engagement can generate a hypothesis; a customer-outcome lesson needs relevant supplied measurements. The script checks evidence structure, while source interpretation still needs the agent and user.
 
-Client memory stays outside the shared skill, is Git-ignored by default, and is not automatically exported into training data. Read-only context loading, source-change detection, corrections and retractions are documented in [Client memory](skills/stuff/references/client-memory.md).
+This agent memory is separate from the website’s saved briefs; copying context is a manual handoff, not automatic sync. Client memory stays outside the shared skill, is Git-ignored by default, and is not automatically exported into training data. Read-only context loading, source-change detection, corrections and retractions are documented in [Client memory](skills/stuff/references/client-memory.md).
 
 ## What it can help with
 
@@ -126,7 +138,7 @@ The repository also contains an offline dataset workflow, distinct from client m
 
 ## Work on the project
 
-The Astro, TypeScript and React website puts **Copy Stuff** on the homepage, explains complete-package memory and research at `/setup/`, and keeps the individual skill library at `/skills/`. The intended public address is **stuff.marketing**; the project has not been published there.
+The Astro, TypeScript and React website starts with **Learn my business** on the homepage. The individual skill library is secondary at `/skills/`; `/setup/` explains the optional complete agent package. The compact interface uses a centered column, source details and corrections that expand when needed.
 
 `npm run build` also creates the deterministic `public/stuff-package.zip`, so complete setup does not require access to this repository. It includes only reviewed skill files and their notices, never local client memory. The paste edition is fetched only when someone clicks Copy Stuff.
 
@@ -135,7 +147,16 @@ npm ci
 npm run dev
 ```
 
-Open `http://127.0.0.1:4321`. See the [development guide](docs/development.md) for setup, imports, builds, checks, and source handling; [contributing](CONTRIBUTING.md) for changes; and [design notes](docs/reference-notes.md) for interface decisions.
+Open `http://127.0.0.1:4321`. For the production build:
+
+```sh
+npm run build
+HOST=127.0.0.1 PORT=4321 npm start
+```
+
+The website needs a Node server for research and memory. Set `STUFF_DATA_DIR` to a writable persistent directory when deploying; the default is `.stuff/web` in the server’s working directory. A static-only host cannot run this flow. Optional server-side synthesis uses `STUFF_SYNTHESIS=treg-cli` and an authenticated Treg CLI; `STUFF_TREG_BIN` can select its executable. Visitors do not configure Treg.
+
+See the [development guide](docs/development.md) for runtime configuration, persistence, checks, imports, and source handling; [contributing](CONTRIBUTING.md) for changes; and [design notes](docs/reference-notes.md) for interface decisions.
 
 ## License and attribution
 

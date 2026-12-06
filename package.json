@@ -18,14 +18,18 @@
     "test:browser": "playwright test",
     "build": "npm run validate:catalog && npm run build:stuff && python3 scripts/build_stuff_package.py && astro build",
     "preview": "astro preview --host 127.0.0.1",
+    "start": "node ./dist/server/entry.mjs",
     "test:importer": "python3 scripts/test_importer.py",
     "validate:learning": "python3 scripts/learning_data.py validate",
     "build:learning": "python3 scripts/learning_data.py build",
     "export:learning": "python3 scripts/learning_data.py export"
   },
   "dependencies": {
+    "@astrojs/node": "^11.1.15",
     "@astrojs/react": "^7.1.0",
     "astro": "^7.4.1",
+    "cheerio": "^1.2.0",
+    "ipaddr.js": "^2.5.0",
     "marked": "^18.4.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

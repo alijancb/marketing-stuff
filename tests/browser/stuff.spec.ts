@@ -4,26 +4,22 @@ import path from 'node:path';
 
 const portableSkill = fs.readFileSync(path.join(process.cwd(), 'public/stuff.txt'), 'utf8');
 
-async function home(page: Page) {
-  const response = await page.goto('/');
+async function openPasteEdition(page: Page) {
+  const response = await page.goto('/setup/');
   expect(response?.ok()).toBe(true);
   await expect(page.locator('astro-island[ssr]')).toHaveCount(0);
 }
 
-test('Stuff is the main product with setup and the skill library reachable', async ({ page }) => {
-  await home(page);
+test('the optional paste edition is available while business research leads the homepage', async ({ page }) => {
+  await page.goto('/');
   await expect(page).toHaveTitle(/Stuff/);
-  await expect(page).not.toHaveTitle(/alijan\.marketing/);
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://stuff.marketing/');
-  await expect(page.getByRole('button', { name: 'Copy Stuff', exact: true })).toBeVisible();
-  await expect(page.locator('body')).not.toContainText('alijan.marketing');
+  await expect(page.getByRole('button', { name: 'Learn my business', exact: true })).toBeVisible();
   const navigation = page.getByRole('navigation', { name: 'Main navigation' });
-  await expect(navigation.getByRole('link', { name: 'Stuff', exact: true })).toHaveAttribute('aria-current', 'page');
-  await navigation.getByRole('link', { name: 'Setup', exact: true }).click();
-  await expect(page).toHaveURL(/\/setup\/$/);
-  await expect(page.getByRole('main')).toContainText(/memory/i);
-  await expect(page.getByRole('main')).toContainText(/Treg/);
+  await expect(navigation.getByRole('link', { name: 'Setup', exact: true })).toHaveCount(0);
   await expect(page.locator('body')).not.toContainText('alijan.marketing');
+  await page.goto('/setup/');
+  await expect(page.getByRole('button', { name: 'Copy Stuff', exact: true })).toBeVisible();
   await navigation.getByRole('link', { name: 'Skills', exact: true }).click();
   await expect(page).toHaveURL(/\/skills\/$/);
   await expect(page.getByLabel('Search skills', { exact: true })).toBeVisible();
@@ -35,7 +31,7 @@ test('Copy Stuff loads only on demand and copies the complete edition without lo
     if (new URL(request.url()).pathname === '/stuff.txt') artifactRequests++;
   });
   await context.grantPermissions(['clipboard-read', 'clipboard-write']);
-  await home(page);
+  await openPasteEdition(page);
   expect(artifactRequests).toBe(0);
   const copy = page.getByRole('button', { name: 'Copy Stuff', exact: true });
   await copy.focus();
@@ -57,7 +53,7 @@ for (const clipboardState of ['denied', 'unavailable'] as const) {
         value: state === 'unavailable' ? undefined : { write: reject, writeText: reject },
       });
     }, clipboardState);
-    await home(page);
+    await openPasteEdition(page);
     await page.getByRole('button', { name: 'Copy Stuff', exact: true }).click();
     await expect(page.getByText('Couldn’t copy. Select the text below and copy it manually.', { exact: true })).toBeVisible();
     const fallback = page.getByLabel('Copy manually', { exact: true });
@@ -72,7 +68,7 @@ for (const clipboardState of ['denied', 'unavailable'] as const) {
 test('a failed skill fetch offers a direct link and can be retried without false success', async ({ page, context }) => {
   await context.grantPermissions(['clipboard-read', 'clipboard-write']);
   await page.route('**/stuff.txt', route => route.fulfill({ status: 503, contentType: 'text/plain', body: 'Temporarily unavailable' }));
-  await home(page);
+  await openPasteEdition(page);
   const copy = page.getByRole('button', { name: 'Copy Stuff', exact: true });
   await copy.click();
   await expect(page.getByText('Couldn’t load the text. Try again or open the text directly.', { exact: true })).toBeVisible();
@@ -98,7 +94,7 @@ test('repeated activation during a pending fetch makes one request and keeps foc
     await held;
     await route.fulfill({ status: 200, contentType: 'text/plain', body: portableSkill });
   });
-  await home(page);
+  await openPasteEdition(page);
   const copy = page.getByRole('button', { name: 'Copy Stuff', exact: true });
   await copy.focus();
   const requested = page.waitForRequest('**/stuff.txt');
@@ -115,8 +111,8 @@ test('repeated activation during a pending fetch makes one request and keeps foc
 
 test('the Stuff homepage fits a phone viewport with its main action reachable', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  await home(page);
-  await expect(page.getByRole('button', { name: 'Copy Stuff', exact: true })).toBeInViewport();
+  await page.goto('/');
+  await expect(page.getByRole('button', { name: 'Learn my business', exact: true })).toBeInViewport();
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
 });
 
@@ -125,7 +121,7 @@ test('the paste edition remains reachable without JavaScript', async ({ browser 
   try {
     const page = await context.newPage();
     await page.goto('http://127.0.0.1:4321/');
-    const rawLink = page.getByRole('link', { name: 'Open the skill text', exact: true });
+    const rawLink = page.getByRole('link', { name: 'open the skill text', exact: true });
     await expect(rawLink).toBeVisible();
     await expect(rawLink).toHaveAttribute('href', '/stuff.txt');
     const response = await page.request.get('http://127.0.0.1:4321/stuff.txt');
