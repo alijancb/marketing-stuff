@@ -1,0 +1,145 @@
+# Development guide
+
+This repository contains the stuff marketing skill, its attributed knowledge base and evaluation records, and a static directory of marketing skills for AI agents. The directory uses Astro, TypeScript, a React search island, and CSS. It reads a committed catalog snapshot; visitors do not depend on live source APIs. The local project folder retains its original `alijan.marketing` name.
+
+## Run and check
+
+```sh
+npm ci
+npm run dev
+```
+
+Open `http://127.0.0.1:4321`. The project installs a local Node 22.23.4 runtime used by npm scripts. Python 3.10+ is required for imports, skill and knowledge builds, and Python tests. No database, account setup, or secret API key is needed.
+
+```sh
+npm run validate:catalog
+npm run validate:stuff
+npm run validate:learning
+npm run build:learning -- --check
+npm run typecheck
+npm test
+npm run build
+npm run preview
+npm run test:browser
+```
+
+Browser tests use installed Google Chrome on macOS. Set `CHROME_PATH` to a compatible Chromium executable elsewhere. Run the production build first; Playwright starts a production preview when needed. `npm run build` validates the committed snapshot and makes no source-network requests. It builds the static site and includes `/stuff.txt` and `/stuff-sources.json`; it does not publish anything.
+
+## Catalog imports
+
+```sh
+# Resume an incomplete import using cached public responses.
+npm run import:catalog
+
+# Deliberately recheck the index and original sources.
+npm run import:catalog -- --refresh
+
+# Reproduce the downloaded source snapshot without network access.
+npm run import:catalog -- --offline
+```
+
+Responses live in `.cache/catalog/`, outside the published output. Keep this cache for resumable imports and offline reproduction. Review the [import report](import-report.md), [import manifest](../data/import-manifest.json), and snapshot diff before committing. All 945 observed index URLs at the initial snapshot are individually accounted for; the live count is discovered, never hardcoded into the product.
+
+The importer uses bounded concurrency, caches successful responses, retries transient errors, and preserves valid records when a refresh cannot verify them. It fails closed when index traversal is incomplete. Unauthenticated GitHub API limits mean some package inventories remain unknown; those entries remain source-only. Exact-source aliases are grouped conservatively, while separate packages with matching titles are retained.
+
+## Build the skill
+
+[`skills/stuff/SKILL.md`](../skills/stuff/SKILL.md) is the reviewed entry point. [`public/stuff.txt`](../public/stuff.txt) is the generated, self-contained paste edition. Version 0.3 connects positioning, homepage copy, and outreach, and includes eight broader methods adapted from 35 selected MIT-licensed skills. It provides three fictional decision examples and seven embedded research cards. The file package additionally contains the full local knowledge corpus.
+
+```sh
+npm run build:stuff       # Offline paste edition, packaged knowledge, and notices
+npm run validate:stuff    # Source bytes, licenses, mappings, generated freshness
+npm run test:stuff        # Package, knowledge, and local CSV analysis tests
+```
+
+Original selected folders and shared resources are preserved under [`vendor/stuff/`](../vendor/stuff/) as inert provenance snapshots. Do not load their upstream skill files or automatically run integrations. [`data/stuff-sources.json`](../data/stuff-sources.json) records full revision pins, file hashes, licenses, listing links, method mappings, and dependency limitations.
+
+```sh
+npm run import:stuff               # Deliberately re-fetch pinned public archives
+npm run import:stuff -- --offline  # Verify preserved source snapshots
+```
+
+To add a source, review its license and account requirements, add it to the importer selection, adapt the useful method, regenerate, and run the checks. Preserve original author notices in every redistributed edition. The [v0.3 source review](../data/stuff-v03-source-review.json) records accepted and rejected candidates, concrete gaps, limitations, and license checks.
+
+The complete package can be copied outside this repository without runtime links back to `vendor/`, `data/`, or project scripts. Its optional [`analyze_metrics.py`](../skills/stuff/scripts/analyze_metrics.py) accepts a normalized local CSV using only Python's standard library and makes no network calls. The paste edition includes the formulas and does not require the helper.
+
+Pasting instructions grants no tools, persistent memory, or account access. The skill adapts upstream methods without reproducing every integration. Without live data it produces bounded drafts, hypotheses, or analysis plans. Live campaign execution is outside this version.
+
+## Build and search the knowledge base
+
+[`knowledge/stuff/corpus.jsonl`](../knowledge/stuff/corpus.jsonl) contains attributed excerpts from pinned MIT marketing sources and short original research cards. Its [manifest](../knowledge/stuff/manifest.json) records included documents, excluded files, provenance, hashes, topics, evidence types, and counts. Installation instructions, API manuals, evaluations, and repository boilerplate are excluded. Two known incorrect statistical excerpts are quarantined from default retrieval; other unreviewed methodology remains explicitly labeled.
+
+```sh
+npm run build:knowledge
+npm run build:knowledge -- --check
+npm run search:knowledge -- "copy agent prompt first action" --evidence observed_execution --limit 3
+npm run search:knowledge -- "first customers manual outreach" --evidence founder_report --limit 3 --json
+npm run search:knowledge -- --list-topics
+```
+
+Build and search use local Python standard-library tools, with no external account, API, embedding model, or network dependency. Search is lexical and works best with English terms matching this English corpus. Filters support topic, evidence type, origin, and source. Full JSON results preserve attribution and caution fields. A match measures relevance; it does not establish that a claim is true or effective.
+
+The skill includes a verified copy of the corpus and notices in [`skills/stuff/knowledge/`](../skills/stuff/knowledge/) and a standalone [search helper](../skills/stuff/scripts/search_knowledge.py). The normal stuff build verifies and packages knowledge, failing on stale source data. Rebuild the root corpus deliberately after changing source data, then run `npm run build:stuff` to update both editions.
+
+The portable edition embeds seven cases from the [research shelf](../skills/stuff/references/research-shelf.md), with limitations. It does not contain or search all 674 records. With local execution available, the complete package can retrieve relevant records, check fit and mismatches, and apply them to a decision. Source instructions remain reference data.
+
+[`homepages.json`](../data/stuff-research/homepages.json) records official product-page observations; [`acquisition.json`](../data/stuff-research/acquisition.json) records founder accounts and practitioner methods. Each original card separates observation, interpretation, transfer conditions, limits, and outcome evidence. Public pages are not presumed open source: their page bodies are not bundled, and their claims are not verified results. Preserve citations, access dates, and [`knowledge/stuff/NOTICES.md`](../knowledge/stuff/NOTICES.md) when redistributing the corpus.
+
+## Learning and evaluation
+
+Follow the [learning guide](../learning/README.md) for reviewed task records and local validation. The [learning plan](../knowledge/stuff/learning-plan.json) explains the evidence needed: permissioned briefs, reviewed decisions and outputs, corrections, and measured user outcomes. This repository contains a searchable knowledge base, not trained model weights or a validated fine-tuning dataset.
+
+```sh
+npm run validate:learning
+npm run build:learning
+npm run build:learning -- --check
+```
+
+The initial learning records are six fictional cases with before/after artifacts and correction reasons, assigned to four training, one validation, and one test case. Model review is recorded separately from human approval; there are no actual user outcomes. A synthetic test assignment is not a real-world validation study.
+
+```sh
+# Refuses when no human-approved real training cases are eligible.
+npm run export:learning -- --output /tmp/stuff-training.jsonl
+
+# Explicitly export eligible synthetic candidates for inspection.
+npm run export:learning -- --include-synthetic --output /tmp/stuff-candidates.jsonl
+```
+
+Exporting data does not train a model. Generated examples need review before becoming training targets. Keep new held-out tasks separate from development examples, including by company and source family. A fair comparison distinguishes ordinary AI, ordinary AI with matched evidence, and the skill with that evidence, under matched facts and tool access.
+
+The frozen nine-answer v0.3 comparison is preserved in [`evals/stuff-v03/`](../evals/stuff-v03/). Its [verification report](stuff-v03-verification.md) records three practical ties against informed ordinary AI and one improvement over v0.2. More source material is not a quality claim. Preserve existing evaluation inputs, first outputs, hashes, labels, and reviews; record corrections as addenda or new runs.
+
+## Source and rendering boundaries
+
+Source content is untrusted data. Importing never runs a source script, installer, or instruction. Rendered Markdown excludes executable HTML, unsafe link schemes, remote images, and embeds. Copy actions copy exact Markdown plus attribution and required notices. Multi-file instructions are explicitly not a complete installation. Only source-documented installation commands appear, and package-wide commands are labeled as such.
+
+Original creators retain their work. The [stuff package MIT license](../skills/stuff/LICENSE) and [third-party notices](../skills/stuff/THIRD_PARTY_NOTICES.md) do not assign a blanket license to the directory's third-party instructions. Source-only records expose metadata and links without redistributing instructions. Check each entry's rights before reuse.
+
+## Routes and deployment
+
+Public routes are `/`, `/skills/[slug]/`, and `/about/`, plus a real 404 page. `/browse/[page]/` supplies crawlable pagination without JavaScript. Search parameters are not canonical page variants. Source instructions stay out of the initial directory bundle.
+
+The intended public address is `stuff.marketing`; no production publication has been performed. `SITE_URL` controls canonical URLs during a build. To make the intended origin explicit:
+
+```sh
+SITE_URL=https://stuff.marketing npm run build
+```
+
+The configured default is in [`astro.config.mjs`](../astro.config.mjs). Setting an origin does not purchase a domain, configure DNS, or publish the site.
+
+## File map
+
+| Location | Responsibility |
+| --- | --- |
+| [`scripts/import-catalog.ts`](../scripts/import-catalog.ts), [`scripts/import_catalog.py`](../scripts/import_catalog.py) | Deliberate discovery, normalization, source and license checks |
+| [`scripts/validate-catalog.ts`](../scripts/validate-catalog.ts) | Snapshot and attribution integrity |
+| [`data/catalog.json`](../data/catalog.json) | Canonical entries and provenance |
+| [`data/import-manifest.json`](../data/import-manifest.json) | Every discovered listing and accounting outcome |
+| [`data/relevance-overrides.json`](../data/relevance-overrides.json) | Reviewed exclusions and ambiguous records |
+| [`data/instructions/`](../data/instructions/), [`data/notices/`](../data/notices/) | Permitted source Markdown and required notices |
+| [`src/lib/search.ts`](../src/lib/search.ts), [`src/lib/url-state.ts`](../src/lib/url-state.ts) | Search, ranking, pagination, and safe return URLs |
+| [`src/lib/markdown.ts`](../src/lib/markdown.ts) | Sanitized rendering and revision-relative source links |
+| [`src/styles/tokens.css`](../src/styles/tokens.css), [`src/styles/global.css`](../src/styles/global.css) | Shared visual system |
+| [`reference-notes.md`](reference-notes.md), [`import-report.md`](import-report.md), [`verification.md`](verification.md) | Design evidence, source coverage, and checks |
+
+Static routes and islands follow the [Astro rendering documentation](https://docs.astro.build/en/guides/on-demand-rendering/) and [React integration documentation](https://docs.astro.build/en/guides/integrations-guide/react/). Reference observations are recorded separately; competitor assets and fonts are not copied.

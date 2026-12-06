@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520" role="img" aria-labelledby="title desc">
+  <title id="title">stuff — Marketing work, connected.</title>
+  <desc id="desc">A white and cobalt wordmark with three connected steps: choose a position, write the page, and start the conversation.</desc>
+  <rect width="1440" height="520" rx="24" fill="#FFFFFF"/>
+  <path d="M48 48h20v20H48z" fill="#2D53FF"/>
+  <text x="82" y="64" fill="#555B65" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="3">THE MARKETING SKILL</text>
+  <text x="40" y="308" fill="#17191E" font-family="Arial, Helvetica, sans-serif" font-size="226" font-weight="700" letter-spacing="-16">stuff</text>
+  <circle cx="521" cy="293" r="14" fill="#2D53FF"/>
+  <text x="50" y="366" fill="#555B65" font-family="Arial, Helvetica, sans-serif" font-size="28" letter-spacing="-0.6">Marketing work, connected.</text>
+  <path d="M760 162h50m0 0v112h48m-48-112v-32h48m-48 144v112h48" stroke="#CED6EC" stroke-width="2" fill="none"/>
+  <rect x="702" y="140" width="58" height="44" rx="10" fill="#F0F3FF"/>
+  <path d="M720 151h22m-22 8h22m-22 8h14" stroke="#2D53FF" stroke-width="2.5" stroke-linecap="round"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="858" y="90" width="508" height="80" rx="14" fill="#F5F6F8"/>
+    <text x="882" y="139" fill="#8A909C" font-size="17">01</text>
+    <text x="926" y="141" fill="#20232A" font-size="24">Choose a position</text>
+    <rect x="858" y="234" width="508" height="80" rx="14" fill="#F5F6F8"/>
+    <text x="882" y="283" fill="#8A909C" font-size="17">02</text>
+    <text x="926" y="285" fill="#20232A" font-size="24">Write the page</text>
+    <rect x="858" y="346" width="508" height="80" rx="14" fill="#2D53FF"/>
+    <text x="882" y="395" fill="#C9D3FF" font-size="17">03</text>
+    <text x="926" y="397" fill="#FFFFFF" font-size="24">Start the conversation</text>
+    <path d="M1312 386h21m-8-8 8 8-8 8" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="50" y="475" fill="#8A909C" font-size="15">COPY. PASTE. BRING YOUR PRODUCT FACTS.</text>
+  </g>
+</svg>
