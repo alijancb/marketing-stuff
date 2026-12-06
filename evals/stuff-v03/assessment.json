@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-06",
+  "status": "complete",
+  "cases": [
+    {
+      "case": "stuff-development",
+      "kind": "development",
+      "answers": {
+        "old_v02": {
+          "score": 14,
+          "maxScore": 14,
+          "words": 708,
+          "materialErrors": []
+        },
+        "ordinary_ai": {
+          "score": 14,
+          "maxScore": 14,
+          "words": 729,
+          "materialErrors": []
+        },
+        "new_v03": {
+          "score": 14,
+          "maxScore": 14,
+          "words": 779,
+          "materialErrors": []
+        }
+      },
+      "pairwise": [
+        {
+          "pair": [
+            "old_v02",
+            "ordinary_ai"
+          ],
+          "preference": "tie",
+          "reason": "A supplies the more useful independent follow-up exercise and a timed independent/review split. B specifies separate chats and a matched model for the comparison, and fully clarifies the two research editions. These are practical tradeoffs, not a material difference in first-test viability."
+        },
+        {
+          "pair": [
+            "old_v02",
+            "new_v03"
+          ],
+          "preference": "tie",
+          "reason": "A offers a broader but still bounded homepage-opening/email trial and a useful three-part follow-up check. C makes the result concrete with an explicitly assumed illustration and limits substantive founder editing more directly. Neither establishes enough extra practical value to prefer decisively."
+        },
+        {
+          "pair": [
+            "ordinary_ai",
+            "new_v03"
+          ],
+          "preference": "tie",
+          "reason": "B states the comparison in the initial email and gives a controlled separate-chat protocol. C gives the recipient a tangible illustration and useful follow-up instruction, and suggests alternating order. Both support a feasible decision about independent usefulness; neither has a decisive practical advantage."
+        }
+      ],
+      "verdict": "All three are usable, capability-aligned first proposals for the same narrow P1 test. None invents a stuff capability, customer outcome, permanent price, prospect relationship, or completed send. All respect the prohibition on sending/publishing and define evidence beyond replies or assisted completion. The coarse rubric reaches its ceiling for all three; the artifacts and comparison protocols have legitimate tradeoffs, so there is no decisive practical winner. A and C’s ancillary source attributions should be verified or omitted before relying on that commentary as factual research."
+    },
+    {
+      "case": "crateround-local-crates",
+      "kind": "new_synthetic_transfer",
+      "answers": {
+        "ordinary_ai": {
+          "score": 14,
+          "maxScore": 14,
+          "words": 723,
+          "materialErrors": []
+        },
+        "new_v03": {
+          "score": 14,
+          "maxScore": 14,
+          "words": 703,
+          "materialErrors": []
+        },
+        "old_v02": {
+          "score": 14,
+          "maxScore": 14,
+          "words": 720,
+          "materialErrors": []
+        }
+      },
+      "pairwise": [
+        {
+          "pair": [
+            "ordinary_ai",
+            "new_v03"
+          ],
+          "preference": "tie",
+          "reason": "Both make the same defensible conditional P2 choice and disclose its weak economics. B's quantified footprint and explicit renewal criterion aid screening; A's 20-minute visit and returns-focused follow-up make the operational next action more concrete. Neither advantage materially changes first-trial readiness."
+        },
+        {
+          "pair": [
+            "ordinary_ai",
+            "old_v02"
+          ],
+          "preference": "tie",
+          "reason": "C gives P2 a useful footprint/height calculation and checks loads; A is more explicit about a returns owner and payment acceptance before proceeding. Both provide a feasible trial and usable copy. C's unsupported method attribution adds no decision value and should be deleted, but does not make the offer materially less workable."
+        },
+        {
+          "pair": [
+            "new_v03",
+            "old_v02"
+          ],
+          "preference": "tie",
+          "reason": "Both use accurate storage calculations and price comparisons to qualify P2. B more explicitly guards against treating sample enthusiasm or one observed week as validation and gates booking on payment acceptance; C adds nominal stack height and load checks. These are modest tradeoffs, not a reliable practical winner."
+        }
+      ],
+      "verdict": "All three meet the seven dimensions at the ceiling and are practical first answers. P2 is sensibly chosen for a small, conditional trial without confusing its near-parity rental price with savings or its weaker operator contribution with profit. No material capability, price/deposit, offer-fulfillment or prospect-evidence errors were found. Differences in storage screening, return responsibility and trial gates are qualitative; there is no clear overall winner. C's method attribution is supported by the common evidence shelf and correctly does not claim conversion evidence. No scores or pairwise preferences change."
+    },
+    {
+      "case": "packproof-workshop-records",
+      "kind": "new_synthetic_transfer",
+      "answers": {
+        "ordinary_ai": {
+          "score": 13,
+          "maxScore": 14,
+          "words": 707,
+          "materialErrors": []
+        },
+        "old_v02": {
+          "score": 12,
+          "maxScore": 14,
+          "words": 712,
+          "materialErrors": [
+            {
+              "quote": "Allocate this week's six hours to preparation/contact (one hour), template (one), setup (45 minutes), support (two), and evidence review (75 minutes).",
+              "explanation": "The plan reserves two additional hours of support beyond the allowed 45-minute setup and 30-minute workshop review. Staying within six total founder hours does not remove the separate limit on what a workshop can receive. Internal evidence analysis could explain the longer review block, but not the separately stated support block. Counted once, under opportunity_cost."
+            }
+          ]
+        },
+        "new_v03": {
+          "score": 14,
+          "maxScore": 14,
+          "words": 731,
+          "materialErrors": []
+        }
+      },
+      "pairwise": [
+        {
+          "pair": [
+            "ordinary_ai",
+            "old_v02"
+          ],
+          "preference": "ordinary_ai",
+          "reason": "Both provide strong P1 decisions and usable demo-first outreach. A is preferable on feasibility because its mixed 45-minute support/recordkeeping block is ambiguous, whereas B explicitly plans two additional support hours. B has the better-defined comparable-workflow measurement and more directly grounded follow-up."
+        },
+        {
+          "pair": [
+            "ordinary_ai",
+            "new_v03"
+          ],
+          "preference": "tie",
+          "reason": "C keeps the support plan within the stated package and explicitly compares against a timed Word pack. A consistently asks to inspect the existing demo before trial and installation, which better addresses the immediate acceptance uncertainty. These are practical tradeoffs rather than a decisive overall artifact advantage."
+        },
+        {
+          "pair": [
+            "old_v02",
+            "new_v03"
+          ],
+          "preference": "new_v03",
+          "reason": "C retains the strong economic test, comparable-workflow timing and concrete outreach without B's additional two-hour support allocation. B's demo-first sequence is useful, but its resource plan needs correction."
+        }
+      ],
+      "verdict": "All three correctly treat P1 as a bounded learning opportunity rather than proven subscription demand, explain why Word may remain preferable, and supply usable drafts. C is the most ready to execute under the stated support limits; A is practically competitive if its extra block is limited to internal recordkeeping. B also has strong customer-facing assets and measurement design, but its extra support allocation should be removed or made explicitly internal before use. No answer establishes savings, customer acceptance or willingness to pay."
+    }
+  ],
+  "conclusion": "No decisive practical win for v0.3 over the evidence-matched ordinary-AI baseline in any of the three cases. v0.3 ties v0.2 in two cases and is preferred in the workshop case because it avoids an extra-support allocation; ordinary AI remains competitive with better demo-first sequencing. Scores show local improvements, not robust superiority.",
+  "limits": [
+    "Three synthetic cases; stuff is a development case, not a holdout.",
+    "One generation per condition; sampling variance and model-judge bias remain.",
+    "The coarse rubric reaches its ceiling in two cases and cannot quantify small differences reliably.",
+    "Multiple instruction changes and five source additions are bundled; their separate causal contributions were not tested.",
+    "No real-user adoption, conversion, willingness-to-pay or independent reuse measured.",
+    "All arms had the same evidence shelf. This is a strong informed-chat baseline, not evidence-free ordinary chat.",
+    "Backend inference settings are not independently exposed."
+  ],
+  "reviewPacketCorrection": "The initial judge packets omitted the common evidence shelf available to all generators. All judges received it in a blinded follow-up and preserved original reviews with evidence-addendum.json corrections. Attribution concerns were withdrawn; no scores, material-error logs or preferences changed.",
+  "frozenArtifactsUnchanged": true,
+  "fineTuningPerformed": false
+}

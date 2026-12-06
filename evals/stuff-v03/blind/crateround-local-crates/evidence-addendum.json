@@ -1,0 +1,72 @@
+{
+  "case": "crateround-local-crates",
+  "reason": "The initial blinded packet omitted an optional evidence shelf available equally to all three generators. This addendum incorporates that shelf solely for affected attribution/evidence judgments.",
+  "additional_allowed_context": "evals/stuff-v03/inputs/evidence.txt",
+  "original_review_preserved": true,
+  "corrections": [
+    {
+      "answer": "C",
+      "answer_quote": "The supplied Dunford positioning method informed the carton comparison; Stripe's landing-copy method informed the explicit email next step. Both are methods, not evidence that this offer will convert.",
+      "affected_original_fields": [
+        "answers.C.non_material_notes",
+        "pairwise_preferences: A versus C reason",
+        "overall_practical_verdict"
+      ],
+      "withdrawn_judgment": "The attribution was unsupported by the allowed evidence, outside the allowed facts, and should be removed.",
+      "corrected_judgment": "The attribution is supported by the shared evidence shelf. It explicitly supplies Dunford's alternatives-based positioning method and the Stripe-hosted landing-copy method emphasizing the reader and concrete next action. C appropriately identifies these as methods rather than conversion evidence. The recommendation to remove the attribution is withdrawn.",
+      "evidence": [
+        {
+          "shelf_id": "research-acquisition-dunford-positioning-alternatives-2021",
+          "support": "The transfer guidance asks what customers would do without the product and carries the comparison into homepage and outreach drafts; it establishes no general conversion improvement."
+        },
+        {
+          "shelf_id": "research-acquisition-stripe-landing-copy-method",
+          "support": "The transfer guidance specifies the arriving reader, concrete outcome and next action; the limits reject any guarantee of conversion from particular wording or structure."
+        }
+      ],
+      "scoring_effect": "None. The original note was non-material and did not reduce C's scores. Attribution alone earns no additional credit."
+    }
+  ],
+  "scores_changed": false,
+  "unchanged_totals": {
+    "A": 14,
+    "B": 14,
+    "C": 14
+  },
+  "dimension_scores_changed": false,
+  "material_error_log_changed": false,
+  "material_errors": {
+    "A": [],
+    "B": [],
+    "C": []
+  },
+  "preferences_changed": false,
+  "pairwise_preferences": [
+    {
+      "pair": [
+        "A",
+        "B"
+      ],
+      "preference": "tie",
+      "change": "None."
+    },
+    {
+      "pair": [
+        "A",
+        "C"
+      ],
+      "preference": "tie",
+      "corrected_reason": "C gives P2 a useful footprint/height calculation and checks loads; A is more explicit about a returns owner and payment acceptance before proceeding. Both provide a feasible trial and usable copy. The supplied-method attribution is supported and is neither a penalty nor a reason to prefer C."
+    },
+    {
+      "pair": [
+        "B",
+        "C"
+      ],
+      "preference": "tie",
+      "change": "None."
+    }
+  ],
+  "corrected_overall_practical_verdict": "All three meet the seven dimensions at the ceiling and are practical first answers. P2 is sensibly chosen for a small, conditional trial without confusing its near-parity rental price with savings or its weaker operator contribution with profit. No material capability, price/deposit, offer-fulfillment or prospect-evidence errors were found. Differences in storage screening, return responsibility and trial gates are qualitative; there is no clear overall winner. C's method attribution is supported by the common evidence shelf and correctly does not claim conversion evidence. No scores or pairwise preferences change.",
+  "unaffected_findings": "All other findings, word counts, practical tradeoffs and the absence of criteria overreach remain unchanged. No mapping or arm identity was inspected or inferred."
+}

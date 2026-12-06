@@ -1,0 +1,448 @@
+{
+  "version": "0.3.0",
+  "sources": [
+    {
+      "id": "corey/product-marketing",
+      "title": "Product marketing",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--product-marketing--16iege2",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/product-marketing/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/context-and-strategy.md"
+    },
+    {
+      "id": "corey/customer-research",
+      "title": "Customer research",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--customer-research--1u1o4za",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/customer-research/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/context-and-strategy.md"
+    },
+    {
+      "id": "corey/competitors",
+      "title": "Competitors",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--competitors--m95jmj",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/competitors/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/context-and-strategy.md"
+    },
+    {
+      "id": "corey/pricing",
+      "title": "Pricing",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--pricing--r7854m",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/pricing/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/context-and-strategy.md"
+    },
+    {
+      "id": "corey/marketing-plan",
+      "title": "Marketing plan",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--marketing-plan--15wy2ps",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-plan/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/context-and-strategy.md"
+    },
+    {
+      "id": "corey/competitor-profiling",
+      "title": "Competitor profiling",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--competitor-profiling--1fb7qk9",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/competitor-profiling/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/context-and-strategy.md"
+    },
+    {
+      "id": "corey/copywriting",
+      "title": "Copywriting",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--copywriting--1rwdj2v",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/copywriting/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/writing-and-conversion.md"
+    },
+    {
+      "id": "corey/copy-editing",
+      "title": "Copy editing",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--copy-editing--2l82ic",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/copy-editing/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/writing-and-conversion.md"
+    },
+    {
+      "id": "corey/cro",
+      "title": "CRO",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--cro--faylvu",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/cro/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/writing-and-conversion.md"
+    },
+    {
+      "id": "corey/marketing-psychology",
+      "title": "Marketing psychology",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--marketing-psychology--1n4ztxu",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-psychology/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/writing-and-conversion.md"
+    },
+    {
+      "id": "corey/content-strategy",
+      "title": "Content strategy",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--content-strategy--1mc0h19",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/content-strategy/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/content-and-search.md"
+    },
+    {
+      "id": "corey/seo-audit",
+      "title": "SEO audit",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--seo-audit--rf0jfn",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/seo-audit/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/content-and-search.md"
+    },
+    {
+      "id": "corey/ai-seo",
+      "title": "AI SEO",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--ai-seo--24nonu",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/ai-seo/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/content-and-search.md"
+    },
+    {
+      "id": "corey/programmatic-seo",
+      "title": "Programmatic SEO",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--programmatic-seo--7h8u6m",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/programmatic-seo/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/content-and-search.md"
+    },
+    {
+      "id": "corey/schema",
+      "title": "Schema",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--schema--3xibsb",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/schema/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/content-and-search.md"
+    },
+    {
+      "id": "corey/social",
+      "title": "Social",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--social--1o4tc4j",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/social/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/acquisition.md"
+    },
+    {
+      "id": "corey/ads",
+      "title": "Ads",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--ads--sogvuq",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/ads/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/acquisition.md"
+    },
+    {
+      "id": "corey/cold-email",
+      "title": "Cold email",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--cold-email--19qpsqf",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/cold-email/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/acquisition.md"
+    },
+    {
+      "id": "corey/prospecting",
+      "title": "Prospecting",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--prospecting--nv8jds",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/prospecting/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/acquisition.md"
+    },
+    {
+      "id": "corey/sales-enablement",
+      "title": "Sales enablement",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--sales-enablement--1kia130",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/sales-enablement/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/acquisition.md"
+    },
+    {
+      "id": "corey/launch",
+      "title": "Launch",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--launch--16n5chv",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/launch/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/lifecycle-and-growth.md"
+    },
+    {
+      "id": "corey/referrals",
+      "title": "Referrals",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--referrals--h9qje6",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/referrals/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/lifecycle-and-growth.md"
+    },
+    {
+      "id": "corey/lead-magnets",
+      "title": "Lead magnets",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--lead-magnets--1tmkg0g",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/lead-magnets/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/lifecycle-and-growth.md"
+    },
+    {
+      "id": "corey/emails",
+      "title": "Emails",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--emails--1sisu8h",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/emails/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/lifecycle-and-growth.md"
+    },
+    {
+      "id": "corey/churn-prevention",
+      "title": "Churn prevention",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--churn-prevention--aluaml",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/churn-prevention/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/lifecycle-and-growth.md"
+    },
+    {
+      "id": "corey/analytics",
+      "title": "Analytics",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--analytics--1kobk5k",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/analytics/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/measurement-and-experiments.md"
+    },
+    {
+      "id": "profound/brand-voice",
+      "title": "Brand voice",
+      "listingUrl": "https://skills.marketing/skills/wispr-flow-claude-skills--wispr-flow-brand-voice--1mkyxcs",
+      "sourceUrl": "https://github.com/retieedra-profound/skills-marketing-library/blob/80293f156c27d3f90aedebfb3c27309769b2eec6/wisprflow/brand-voice/SKILL.md",
+      "revision": "80293f156c27d3f90aedebfb3c27309769b2eec6",
+      "license": "MIT",
+      "method": "references/voice.md"
+    },
+    {
+      "id": "profound/aeo-operator-2026",
+      "title": "AEO operator 2026",
+      "listingUrl": "https://skills.marketing/skills/retieedra-profound-skills-marketing-library--aeo-operator-2026--7bbgyb",
+      "sourceUrl": "https://github.com/retieedra-profound/skills-marketing-library/blob/80293f156c27d3f90aedebfb3c27309769b2eec6/profound/aeo-operator-2026/SKILL.md",
+      "revision": "80293f156c27d3f90aedebfb3c27309769b2eec6",
+      "license": "MIT",
+      "method": "references/content-and-search.md"
+    },
+    {
+      "id": "gtm/ab-test-setup",
+      "title": "A/B test setup",
+      "listingUrl": "https://skills.marketing/skills/manojbajaj95-claude-gtm-plugin--ab-test-setup--13llxe4",
+      "sourceUrl": "https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/ab-test-setup/SKILL.md",
+      "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+      "license": "MIT",
+      "method": "references/measurement-and-experiments.md"
+    },
+    {
+      "id": "gtm/product-market-fit-analysis",
+      "title": "Product market fit analysis",
+      "listingUrl": "https://skills.marketing/skills/manojbajaj95-claude-gtm-plugin--product-market-fit-analysis--clvraf",
+      "sourceUrl": "https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/product-market-fit-analysis/SKILL.md",
+      "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+      "license": "MIT",
+      "method": "references/measurement-and-experiments.md"
+    },
+    {
+      "id": "gtm/brand-messaging-and-positioning",
+      "title": "Brand messaging and positioning",
+      "listingUrl": "https://skills.marketing/skills/manojbajaj95-claude-gtm-plugin--brand-messaging-and-positioning--1r2xcwy",
+      "sourceUrl": "https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/brand-messaging-and-positioning/SKILL.md",
+      "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+      "license": "MIT",
+      "method": "references/context-and-strategy.md"
+    },
+    {
+      "id": "gtm/sales-and-revenue-operations",
+      "title": "Sales & revenue operations",
+      "listingUrl": "https://skills.marketing/skills/manojbajaj95-claude-gtm-plugin--sales-and-revenue-operations--10nqyfs",
+      "sourceUrl": "https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/sales-and-revenue-operations/SKILL.md",
+      "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+      "license": "MIT",
+      "method": "references/acquisition.md"
+    },
+    {
+      "id": "gtm/user-onboarding",
+      "title": "User onboarding",
+      "listingUrl": "https://skills.marketing/skills/manojbajaj95-claude-gtm-plugin--user-onboarding--1qzyed1",
+      "sourceUrl": "https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/user-onboarding/SKILL.md",
+      "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+      "license": "MIT",
+      "method": "references/lifecycle-and-growth.md"
+    },
+    {
+      "id": "ads/ads-meta",
+      "title": "Meta ads deep analysis",
+      "listingUrl": "https://skills.marketing/skills/agricidaniel-claude-ads--ads-meta--f9a6az",
+      "sourceUrl": "https://github.com/agricidaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/plugins/paid-ads/skills/ads-meta/SKILL.md",
+      "revision": "660b53340df3a0fb58347d3b4ea5bd4feff3145b",
+      "license": "MIT",
+      "method": "references/paid-audits.md"
+    },
+    {
+      "id": "ads/ads-google",
+      "title": "Google ads deep analysis",
+      "listingUrl": "https://skills.marketing/skills/agricidaniel-claude-ads--ads-google--iuiu1p",
+      "sourceUrl": "https://github.com/agricidaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/plugins/paid-ads/skills/ads-google/SKILL.md",
+      "revision": "660b53340df3a0fb58347d3b4ea5bd4feff3145b",
+      "license": "MIT",
+      "method": "references/paid-audits.md"
+    }
+  ],
+  "embeddedResearch": [
+    {
+      "id": "research-acquisition-dunford-positioning-alternatives-2021",
+      "evidenceType": "method",
+      "citations": [
+        {
+          "url": "https://aprildunford.substack.com/p/a-quickstart-guide-to-positioning",
+          "title": "A Quickstart Guide to Positioning",
+          "publishedAt": "2021-03-15",
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Author's own public primer; positioning components and their dependencies inspected."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise analysis of the public primer; the book, article, examples, and paid material are not reproduced."
+      }
+    },
+    {
+      "id": "research-acquisition-stripe-landing-copy-method",
+      "evidenceType": "method",
+      "citations": [
+        {
+          "url": "https://stripe.com/guides/atlas/landing-page-copy",
+          "title": "Writing copy for landing pages",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Original guide credited to Joanna Wiebe; headline, reader, awareness, CTA, and proof sections inspected."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original paraphrased analysis; copyrighted page screenshots and suggested copy are not redistributed."
+      }
+    },
+    {
+      "id": "research-homepage-clerk-2026-12-06",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://clerk.com/",
+          "title": "Clerk — Authentication and user management",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    },
+    {
+      "id": "research-homepage-plausible-2026-12-06",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://plausible.io/",
+          "title": "Plausible Analytics — Google Analytics alternative",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    },
+    {
+      "id": "research-acquisition-tally-first-year-2021",
+      "evidenceType": "founder_report",
+      "citations": [
+        {
+          "url": "https://blog.tally.so/year-1-how-we-bootstrapped-tally-to-11k-users-and-5k-mrr/",
+          "title": "Year 1: How we bootstrapped Tally to 11k users and $5k MRR",
+          "publishedAt": "2021-10-11",
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Cofounder's first-year article; early access, outreach, freemium, launch, and headline metrics inspected."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original paraphrased analysis; outreach screenshots and blog prose are not copied."
+      }
+    },
+    {
+      "id": "research-acquisition-intercom-personal-demo-2017",
+      "evidenceType": "founder_report",
+      "citations": [
+        {
+          "url": "https://www.intercom.com/blog/podcasts/intercom-co-founder-des-traynor-on-starting-up",
+          "title": "Intercom co-founder Des Traynor on starting up",
+          "publishedAt": "2017-04-20",
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "First-party founder interview transcript; early recruitment, relationship context, and webinars inspected."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original paraphrased research annotations; no transcript or email template is redistributed."
+      }
+    },
+    {
+      "id": "research-acquisition-zapier-specific-pain-interview",
+      "evidenceType": "founder_report",
+      "citations": [
+        {
+          "url": "https://mixergy.com/interviews/wade-foster-zapier-interview/",
+          "title": "How Wade Foster created a software that interacts with over 250 others",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Public first-person interview transcript with founder and first customer; initial contact, changed need, build, and payment inspected."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original paraphrased annotations; full interview transcript and its email quotations are not copied."
+      }
+    }
+  ]
+}

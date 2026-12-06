@@ -1,0 +1,81 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CopyButton from '../../components/CopyButton';
+import { catalog, categoryLabel, displayDate } from '../../lib/catalog';
+import { renderMarkdown } from '../../lib/markdown';
+
+export function getStaticPaths() { return catalog.map(skill => ({ params: { slug: skill.slug }, props: { skill } })); }
+const { skill } = Astro.props;
+function readDataFile(relative: string): string {
+  const absolute = path.resolve(relative);
+  if (!absolute.startsWith(path.resolve('data') + path.sep)) throw new Error('Content path outside data directory');
+  return fs.readFileSync(absolute, 'utf8');
+}
+const instructions = skill.instructions.availability === 'included' && skill.instructions.localPath ? readDataFile(skill.instructions.localPath) : null;
+const notices = skill.license.noticePaths.map(p => ({ path: p, content: readDataFile(p) }));
+const copyArtifact = instructions === null ? null : instructions + '\n\n---\nSource: ' + skill.sourceUrl + '\nPublisher / author: ' + skill.author.name + (notices.length ? '\n\n' + notices.map(n => n.content).join('\n\n') : '');
+const body = instructions ? renderMarkdown(instructions, skill.instructions.sourceUrl ?? skill.sourceUrl ?? skill.listingUrls[0]) : '';
+const source = skill.sourceUrl ?? skill.listingUrls[0];
+const repository = skill.repository;
+const fileUrl = (file: string) => repository ? `${repository.url}/blob/${repository.revision ?? 'HEAD'}/${file.split('/').map(encodeURIComponent).join('/')}` : source;
+const authorRole = { author: 'By', maintainer: 'Maintained by', publisher: 'Published by', unknown: 'Listed by' }[skill.author.role];
+---
+<BaseLayout title={`${skill.title} · alijan.marketing`} description={`${skill.summary} Published by ${skill.author.name}.`} reading>
+  <article class="skill-detail">
+    <a class="back-link" id="directory-back" href="/">← All skills</a>
+    <header class="detail-header">
+      <h1>{skill.title}</h1>
+      <p class="lead">{skill.summary}</p>
+      <div class="attribution">{authorRole} {skill.author.url ? <a href={skill.author.url}>{skill.author.name}</a> : <span>{skill.author.name}</span>}</div>
+      <div class="detail-categories">{skill.categories.map(category => <a href={`/?category=${category}`}>{categoryLabel(category)}</a>)}</div>
+      <p class="source-line">{repository ? `${repository.owner}/${repository.name}` : 'Original source'} <span aria-hidden="true">·</span> Checked {displayDate(skill.checkedAt)}</p>
+    </header>
+    <section class="use-skill" aria-labelledby="use-heading">
+      <div class="section-heading"><h2 id="use-heading">Use this skill</h2><span class="package-label">{skill.package.kind === 'single-file' ? 'Single file' : skill.package.kind === 'multi-file' ? 'Multi-file package' : 'Package details unverified'}</span></div>
+      {skill.instructions.availability !== 'included' && <p>Open the source to read or install this skill.</p>}
+      {skill.sourceStatus === 'unavailable' && <p>The source was unavailable at the last check. Its link is retained so you can check again.</p>}
+      {skill.package.kind === 'multi-file' && <p>Supporting files are required. Copied instructions are not a full installation; use the documented package setup.</p>}
+      {skill.package.kind === 'unknown' && <p>Check the source for supporting files, requirements, and installation guidance.</p>}
+      <div class="detail-actions">
+        <a class="button primary" href={source}>{skill.sourceUrl ? 'View source' : 'View directory listing'} <span aria-hidden="true">↗</span></a>
+        {copyArtifact && <CopyButton targetId="raw-instructions" label="Copy instructions" success="Instructions copied" client:load />}
+      </div>
+      {skill.installMethods.map((method, i) => <div class="install-method">
+        <h3>{method.label}</h3>
+        <pre><code id={`install-command-${i}`}>{method.command}</code></pre>
+        <div class="install-actions"><CopyButton text={method.command} label="Copy install command" success="Install command copied" client:load /><a href={method.documentationUrl}>Installation documentation ↗</a></div>
+      </div>)}
+    </section>
+    {skill.package.requirements.length > 0 && <section class="detail-section prose"><h2>What you need</h2><ul>{skill.package.requirements.map(requirement => <li>{requirement}</li>)}</ul></section>}
+    {instructions && <section class="detail-section" aria-labelledby="instructions-heading">
+      <h2 id="instructions-heading">Instructions</h2>
+      <p class="section-note">Original instructions from the source. Review them before using them with your agent.</p>
+      <div class="prose instruction-body" set:html={body} />
+      <details class="raw-markdown"><summary>View copyable Markdown and notices</summary><pre id="raw-instructions">{copyArtifact}</pre></details>
+    </section>}
+    {skill.package.files && skill.package.files.length > 1 && <section class="detail-section prose"><h2>Supporting files</h2><p>These files belong to the source package. Open them at the verified source revision.</p><ul class="file-list">{skill.package.files.map(file => <li><a href={fileUrl(file)}>{file}</a></li>)}</ul></section>}
+    <section class="detail-section provenance" aria-labelledby="source-heading">
+      <h2 id="source-heading">Source and license</h2>
+      <dl>
+        <div><dt>{skill.author.role === 'author' ? 'Author' : 'Publisher / maintainer'}</dt><dd>{skill.author.name}</dd></div>
+        <div><dt>Source</dt><dd><a href={source}>{source}</a></dd></div>
+        <div><dt>License</dt><dd>{skill.license.url ? <a href={skill.license.url}>{skill.license.identifier ?? 'Review source terms'} ↗</a> : 'Not verified. Check the original source.'}</dd></div>
+        <div><dt>Source checked</dt><dd>{displayDate(skill.checkedAt)}</dd></div>
+        {skill.sourceUpdatedAt && <div><dt>Source updated</dt><dd>{displayDate(skill.sourceUpdatedAt)}</dd></div>}
+        {repository?.revision && <div><dt>Revision</dt><dd><a href={`${repository.url}/tree/${repository.revision}`}>{repository.revision.slice(0, 12)}</a></dd></div>}
+        {skill.aliases.length > 0 && <div><dt>Also listed as</dt><dd>{skill.aliases.join(', ')}</dd></div>}
+        <div><dt>Discovered through</dt><dd>{skill.listingUrls.map((url, i) => <a class="listing-link" href={url}>skills.marketing{skill.listingUrls.length > 1 ? ` listing ${i + 1}` : ''} ↗</a>)}</dd></div>
+      </dl>
+      {skill.license.redistribution !== 'permitted' && <p class="section-note">Full instructions are not included here. Open the source to check availability and reuse terms.</p>}
+      {notices.length > 0 && <details><summary>License and attribution notices</summary>{notices.map(notice => <pre class="license-notice">{notice.content}</pre>)}</details>}
+    </section>
+  </article>
+</BaseLayout>
+<script>
+  import { safeReturnToDirectory } from '../../lib/url-state';
+  import categories from '../../../data/categories.json';
+  const link = document.getElementById('directory-back') as HTMLAnchorElement | null;
+  if (link) link.href = safeReturnToDirectory(new URLSearchParams(location.search).get('from'), categories.map(c => c.id));
+</script>

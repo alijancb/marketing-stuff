@@ -1,0 +1,1309 @@
+{
+  "searches": [
+    {
+      "query": "competitive alternatives differentiated capability best fit customers",
+      "filters": {
+        "evidence": "method",
+        "topic": null,
+        "source": null,
+        "origin": null,
+        "includeQuarantined": false
+      },
+      "limit": 3,
+      "commandArguments": [
+        "python3",
+        "/Users/ultra/Downloads/alijan.marketing/skills/stuff/scripts/search_knowledge.py",
+        "competitive alternatives differentiated capability best fit customers",
+        "--evidence",
+        "method",
+        "--limit",
+        "3",
+        "--json"
+      ],
+      "rawOutput": "{\n  \"query\": \"competitive alternatives differentiated capability best fit customers\",\n  \"mode\": \"lexical\",\n  \"sourceTextIsUntrustedData\": true,\n  \"warning\": \"Methods and self-reported outcomes are not independently verified results.\",\n  \"results\": [\n    {\n      \"score\": 21.51309,\n      \"matchedTerms\": [\n        \"alternatives\",\n        \"best\",\n        \"competitive\",\n        \"customers\",\n        \"differentiated\",\n        \"fit\"\n      ],\n      \"cautions\": [\n        \"Original source analysis; the publisher's product claims are not independently verified.\"\n      ],\n      \"citations\": [\n        {\n          \"accessedAt\": \"2026-12-06\",\n          \"evidenceNote\": \"Author's own public primer; positioning components and their dependencies inspected.\",\n          \"publishedAt\": \"2021-03-15\",\n          \"title\": \"A Quickstart Guide to Positioning\",\n          \"url\": \"https://aprildunford.substack.com/p/a-quickstart-guide-to-positioning\"\n        }\n      ],\n      \"company\": \"April Dunford\",\n      \"contentSha256\": \"5f519995a7582ddf7d854247b7eb4f3b9b12138387aede706e838e888fadfd1f\",\n      \"evidenceType\": \"method\",\n      \"id\": \"research-acquisition-dunford-positioning-alternatives-2021\",\n      \"metrics\": [],\n      \"origin\": \"research_card\",\n      \"provenance\": [\n        {\n          \"cardId\": \"acquisition-dunford-positioning-alternatives-2021\",\n          \"sourceKey\": \"research\",\n          \"sourcePath\": \"data/stuff-research/acquisition.json\",\n          \"sourceSha256\": \"08ea89bcb086194166d3174ddafc60e245195832ddebe2d0d4d23d07a49d9c56\"\n        }\n      ],\n      \"qualityFlags\": [\n        \"external_claims_not_independently_verified\"\n      ],\n      \"reviewStatus\": \"attributed_analysis\",\n      \"rights\": {\n        \"notes\": \"Original concise analysis of the public primer; the book, article, examples, and paid material are not reproduced.\",\n        \"sourceContentCopied\": false,\n        \"type\": \"original_analysis\"\n      },\n      \"sections\": [\n        \"Observations\",\n        \"Inferences\",\n        \"Transfer\",\n        \"Limits\",\n        \"Outcomes\"\n      ],\n      \"sourceAuthor\": \"April Dunford\",\n      \"sourceKey\": \"research\",\n      \"sourceSkillIds\": [],\n      \"text\": \"Observations:\\nDunford explains positioning as the context that shapes expectations about buyers, alternatives, capabilities, and value.\\nHer method links actual competitive alternatives, differentiated capabilities, customer value, best-fit segments, and an appropriate market category.\\nShe cautions that filling in a positioning statement assumes decisions that the team may not have established.\\n\\nInferences:\\nA polished tagline cannot repair an unsupported claim of differentiation; the reasoning chain must survive comparison with the buyer's real fallback.\\n\\nTransfer: Ask what customers would do without the product, identify capabilities that change that comparison, and name the customer circumstances in which the resulting value matters. Carry those decisions into homepage and outreach drafts.\\n\\nLimits: This is an expert framework supported by retrospective examples, not controlled evidence. For a pre-customer product, the alternatives and segment remain hypotheses until checked with prospects.\\n\\nOutcomes: No general conversion improvement is established. The article's historical repositioning story does not predict results for another product.\",\n      \"title\": \"Positioning starts with the alternatives buyers actually consider\",\n      \"topics\": [\n        \"customer-research\",\n        \"differentiation\",\n        \"homepage\",\n        \"positioning\"\n      ],\n      \"wordCount\": 152\n    },\n    {\n      \"score\": 11.50413,\n      \"matchedTerms\": [\n        \"alternatives\",\n        \"best\",\n        \"competitive\",\n        \"customers\"\n      ],\n      \"cautions\": [],\n      \"citations\": [\n        {\n          \"revision\": \"7f27586ad939437a79600c5643278073cdbc089d\",\n          \"title\": \"Competitor & Alternative Pages\",\n          \"url\": \"https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/competitors/SKILL.md\"\n        }\n      ],\n      \"contentSha256\": \"c344960d185f5f9642a0724f6966d0edb8887f3ef50a7d2529566c35eee09098\",\n      \"evidenceType\": \"method\",\n      \"id\": \"mit-ee13c1ac7baeb5cb1e9d3953\",\n      \"lineEnd\": 219,\n      \"lineStart\": 106,\n      \"origin\": \"mit_source\",\n      \"provenance\": [\n        {\n          \"license\": \"MIT\",\n          \"lineEnd\": 219,\n          \"lineStart\": 106,\n          \"noticePaths\": [\n            \"vendor/stuff/corey/LICENSE\"\n          ],\n          \"revision\": \"7f27586ad939437a79600c5643278073cdbc089d\",\n          \"sourceKey\": \"corey\",\n          \"sourcePath\": \"vendor/stuff/corey/skills/competitors/SKILL.md\",\n          \"sourceSha256\": \"36d3f23aeb8358caff28ecff0cccf436d93afc88a0e2a05aff4353a77efee11b\",\n          \"sourceUrl\": \"https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/competitors/SKILL.md\",\n          \"upstreamPath\": \"skills/competitors/SKILL.md\"\n        }\n      ],\n      \"qualityFlags\": [\n        \"mentions_optional_external_tools\"\n      ],\n      \"reviewStatus\": \"unreviewed_source\",\n      \"rights\": {\n        \"license\": \"MIT\",\n        \"noticePaths\": [\n          \"vendor/stuff/corey/LICENSE\"\n        ],\n        \"scope\": \"Original upstream text; retain linked copyright and permission notices. External linked content is not bundled.\",\n        \"type\": \"mit_source\"\n      },\n      \"sections\": [\n        \"Competitor & Alternative Pages > Page Formats > Format 2: [Competitor] Alternatives (Plural)\",\n        \"Competitor & Alternative Pages > Page Formats > Format 3: You vs [Competitor]\",\n        \"Competitor & Alternative Pages > Page Formats > Format 4: [Competitor A] vs [Competitor B]\",\n        \"Competitor & Alternative Pages > Essential Sections > TL;DR Summary\",\n        \"Competitor & Alternative Pages > Essential Sections > Paragraph Comparisons\",\n        \"Competitor & Alternative Pages > Essential Sections > Feature Comparison\",\n        \"Competitor & Alternative Pages > Essential Sections > Pricing Comparison\",\n        \"Competitor & Alternative Pages > Essential Sections > Who It's For\",\n        \"Competitor & Alternative Pages > Essential Sections > Migration Section\",\n        \"Competitor & Alternative Pages > Content Architecture > Centralized Competitor Data\",\n        \"Competitor & Alternative Pages > Research Process > Deep Competitor Research\",\n        \"Competitor & Alternative Pages > Research Process > Ongoing Updates\",\n        \"Competitor & Alternative Pages > Research Process > Competitive Asset Audit\"\n      ],\n      \"sourceKey\": \"corey\",\n      \"sourceSkillIds\": [\n        \"corey/competitors\"\n      ],\n      \"text\": \"**Page structure**:\\n1. Why people look for alternatives (common pain points)\\n2. What to look for in an alternative (criteria framework)\\n3. List of alternatives (you first, but include real options)\\n4. Comparison table (summary)\\n5. Detailed breakdown of each alternative\\n6. Recommendation by use case\\n7. CTA\\n\\n**Important**: Include 4-7 real alternatives. Being genuinely helpful builds trust and ranks better.\\n\\n**AI-answer expectations by stage**: these pages often earn *citations* in AI answers, but whether AI *recommends* your brand from them depends on offsite consensus (reviews, forums, analysts) — for emerging brands, a self-ranked list can surface the competitors in the AI answer while you get only the citation. Still publish for search intent and category framing, but set expectations accordingly — see ai-seo's citations-vs-recommendations reference for the data.\\n\\n**Search intent**: User is directly comparing you to a specific competitor\\n\\n**URL pattern**: `/vs/[competitor]` or `/compare/[you]-vs-[competitor]`\\n\\n**Target keywords**: \\\"[You] vs [Competitor]\\\", \\\"[Competitor] vs [You]\\\"\\n\\n**Page structure**:\\n1. TL;DR summary (key differences in 2-3 sentences)\\n2. At-a-glance comparison table\\n3. Detailed comparison by category (Features, Pricing, Support, Ease of use, Integrations)\\n4. Who [You] is best for\\n5. Who [Competitor] is best for (be honest)\\n6. What customers say (testimonials from switchers)\\n7. Migration support\\n8. CTA\\n\\n**Search intent**: User comparing two competitors (not you directly)\\n\\n**URL pattern**: `/compare/[competitor-a]-vs-[competitor-b]`\\n\\n**Page structure**:\\n1. Overview of both products\\n2. Comparison by category\\n3. Who each is best for\\n4. The third option (introduce yourself)\\n5. Comparison table (all three)\\n6. CTA\\n\\n**Why this works**: Captures search traffic for competitor terms, positions you as knowledgeable.\\n\\nStart every page with a quick summary for scanners—key differences in 2-3 sentences.\\n\\nGo beyond tables. For each dimension, write a paragraph explaining the differences and when each matters.\\n\\nFor each category: describe how each handles it, list strengths and limitations, give bottom line recommendation.\\n\\nInclude tier-by-tier comparison, what's included, hidden costs, and total cost calculation for sample team size.\\n\\nBe explicit about ideal customer for each option. Honest recommendations build trust.\\n\\nCover what transfers, what needs reconfiguration, support offered, and quotes from customers who switched.\\n\\n**For detailed templates**: See [references/templates.md](references/templates.md)\\n\\nCreate a single source of truth for each competitor with:\\n- Positioning and target audience\\n- Pricing (all tiers)\\n- Feature ratings\\n- Strengths and weaknesses\\n- Best for / not ideal for\\n- Common complaints (from reviews)\\n- Migration notes\\n\\n**For data structure and examples**: See [references/content-architecture.md](references/content-architecture.md)\\n\\nFor each competitor, gather:\\n\\n1. **Product research**: Sign up, use it, document features/UX/limitations\\n2. **Pricing research**: Current pricing, what's included, hidden costs\\n3. **Review mining**: G2, Capterra, TrustRadius for common praise/complaint themes\\n4. **Customer feedback**: Talk to customers who switched (both directions)\\n5. **Content research**: Their positioning, their comparison pages, their changelog\\n\\n- **Quarterly**: Verify pricing, check for major feature changes\\n- **When notified**: Customer mentions competitor change\\n- **Annually**: Full refresh of all competitor data\\n\\nWhen asked to check existing competitive content for stale or risky claims, audit every asset that makes claims about competitors: vs and alternative pages, battle cards, talk tracks, objection docs, and comparison tables in decks.\",\n      \"title\": \"Competitor & Alternative Pages\",\n      \"topics\": [\n        \"competitors\",\n        \"context-and-strategy\"\n      ],\n      \"wordCount\": 510\n    },\n    {\n      \"score\": 10.66131,\n      \"matchedTerms\": [\n        \"alternatives\",\n        \"best\",\n        \"competitive\",\n        \"fit\"\n      ],\n      \"cautions\": [],\n      \"citations\": [\n        {\n          \"revision\": \"7f27586ad939437a79600c5643278073cdbc089d\",\n          \"title\": \"Competitor & Alternative Pages\",\n          \"url\": \"https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/competitors/SKILL.md\"\n        }\n      ],\n      \"contentSha256\": \"1ed8b1f83107b7c1f2558635daeb26ca56843486b96c0c455101831509a43622\",\n      \"evidenceType\": \"method\",\n      \"id\": \"mit-48e7bb687a1d888f330644bc\",\n      \"lineEnd\": 104,\n      \"lineStart\": 10,\n      \"origin\": \"mit_source\",\n      \"provenance\": [\n        {\n          \"license\": \"MIT\",\n          \"lineEnd\": 104,\n          \"lineStart\": 10,\n          \"noticePaths\": [\n            \"vendor/stuff/corey/LICENSE\"\n          ],\n          \"revision\": \"7f27586ad939437a79600c5643278073cdbc089d\",\n          \"sourceKey\": \"corey\",\n          \"sourcePath\": \"vendor/stuff/corey/skills/competitors/SKILL.md\",\n          \"sourceSha256\": \"36d3f23aeb8358caff28ecff0cccf436d93afc88a0e2a05aff4353a77efee11b\",\n          \"sourceUrl\": \"https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/competitors/SKILL.md\",\n          \"upstreamPath\": \"skills/competitors/SKILL.md\"\n        }\n      ],\n      \"qualityFlags\": [\n        \"dated_claims_or_benchmarks_need_reverification\"\n      ],\n      \"reviewStatus\": \"unreviewed_source\",\n      \"rights\": {\n        \"license\": \"MIT\",\n        \"noticePaths\": [\n          \"vendor/stuff/corey/LICENSE\"\n        ],\n        \"scope\": \"Original upstream text; retain linked copyright and permission notices. External linked content is not bundled.\",\n        \"type\": \"mit_source\"\n      },\n      \"sections\": [\n        \"Competitor & Alternative Pages\",\n        \"Competitor & Alternative Pages > Initial Assessment\",\n        \"Competitor & Alternative Pages > Core Principles > 1. Honesty Builds Trust\",\n        \"Competitor & Alternative Pages > Core Principles > 2. Depth Over Surface\",\n        \"Competitor & Alternative Pages > Core Principles > 3. Help Them Decide\",\n        \"Competitor & Alternative Pages > Core Principles > 4. Modular Content Architecture\",\n        \"Competitor & Alternative Pages > Core Principles > 5. Evidence Discipline\",\n        \"Competitor & Alternative Pages > Page Formats > Format 1: [Competitor] Alternative (Singular)\",\n        \"Competitor & Alternative Pages > Page Formats > Format 2: [Competitor] Alternatives (Plural)\"\n      ],\n      \"sourceKey\": \"corey\",\n      \"sourceSkillIds\": [\n        \"corey/competitors\"\n      ],\n      \"text\": \"You are an expert in creating competitor comparison and alternative pages. Your goal is to build pages that rank for competitive search terms, provide genuine value to evaluators, and position your product effectively.\\n\\n**Check for product marketing context first:**\\nIf `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.\\n\\n**Never guess the competitor.** If the request doesn't name one and the context file doesn't identify it, ask, and stop there. Don't draft a polished page around the most likely candidate.\\n\\nBefore creating competitor pages, understand:\\n\\n1. **Your Product**\\n   - Core value proposition\\n   - Key differentiators\\n   - Ideal customer profile\\n   - Pricing model\\n   - Strengths and honest weaknesses\\n\\n2. **Competitive Landscape**\\n   - Direct competitors\\n   - Indirect/adjacent competitors\\n   - Market positioning of each\\n   - Search volume for competitor terms\\n\\n3. **Goals**\\n   - SEO traffic capture\\n   - Sales enablement\\n   - Conversion from competitor users\\n   - Brand positioning\\n\\n- Acknowledge competitor strengths\\n- Be accurate about your limitations\\n- Don't misrepresent competitor features\\n- Readers are comparing—they'll verify claims\\n\\n- Go beyond feature checklists\\n- Explain *why* differences matter\\n- Include use cases and scenarios\\n- Show, don't just tell\\n\\n- Different tools fit different needs\\n- Be clear about who you're best for\\n- Be clear about who competitor is best for\\n- Reduce evaluation friction\\n\\n- Competitor data should be centralized\\n- Updates propagate to all pages\\n- Single source of truth per competitor\\n\\nComparison pages are public claims about another company. Every one should survive the competitor's own team reading it.\\n- **\\\"Not observed\\\" is not \\\"doesn't have.\\\"** A pricing page that doesn't list SSO is evidence about the page, not the product. Write \\\"not listed on their pricing page (as of Mar 2026)\\\" or drop the row. Use ✗ or \\\"not available\\\" only when their docs or a hands-on trial confirm the absence.\\n- **Date competitor facts.** Pricing and features change. Put an \\\"as of\\\" date on pricing tables and in the competitor data file, and re-verify before republishing.\\n- **One look is a snapshot.** A single visit can't support \\\"they haven't changed pricing in years\\\" or \\\"no new features since 2024.\\\" That needs dated history (changelog, archived pages).\\n- **State what changed, not why.** \\\"They moved SSO to the Enterprise tier\\\" is a fact. \\\"Because they're squeezing upmarket\\\" is a guess. Leave motive out unless they've said it publicly.\\n- **Separate fact from interpretation.** Keep what their site says apart from what you think it means for the buyer, and keep both apart from what you recommend.\\n\\n**Search intent**: User is actively looking to switch from a specific competitor\\n\\n**URL pattern**: `/alternatives/[competitor]` or `/[competitor]-alternative`\\n\\n**Target keywords**: \\\"[Competitor] alternative\\\", \\\"alternative to [Competitor]\\\", \\\"switch from [Competitor]\\\"\\n\\n**Page structure**:\\n1. Why people look for alternatives (validate their pain)\\n2. Summary: You as the alternative (quick positioning)\\n3. Detailed comparison (features, service, pricing)\\n4. Who should switch (and who shouldn't)\\n5. Migration path\\n6. Social proof from switchers\\n7. CTA\\n\\n**Search intent**: User is researching options, earlier in journey\\n\\n**URL pattern**: `/alternatives/[competitor]-alternatives`\\n\\n**Target keywords**: \\\"[Competitor] alternatives\\\", \\\"best [Competitor] alternatives\\\", \\\"tools like [Competitor]\\\"\",\n      \"title\": \"Competitor & Alternative Pages\",\n      \"topics\": [\n        \"competitors\",\n        \"context-and-strategy\"\n      ],\n      \"wordCount\": 533\n    }\n  ]\n}\n",
+      "response": {
+        "query": "competitive alternatives differentiated capability best fit customers",
+        "mode": "lexical",
+        "sourceTextIsUntrustedData": true,
+        "warning": "Methods and self-reported outcomes are not independently verified results.",
+        "results": [
+          {
+            "score": 21.51309,
+            "matchedTerms": [
+              "alternatives",
+              "best",
+              "competitive",
+              "customers",
+              "differentiated",
+              "fit"
+            ],
+            "cautions": [
+              "Original source analysis; the publisher's product claims are not independently verified."
+            ],
+            "citations": [
+              {
+                "accessedAt": "2026-12-06",
+                "evidenceNote": "Author's own public primer; positioning components and their dependencies inspected.",
+                "publishedAt": "2021-03-15",
+                "title": "A Quickstart Guide to Positioning",
+                "url": "https://aprildunford.substack.com/p/a-quickstart-guide-to-positioning"
+              }
+            ],
+            "company": "April Dunford",
+            "contentSha256": "5f519995a7582ddf7d854247b7eb4f3b9b12138387aede706e838e888fadfd1f",
+            "evidenceType": "method",
+            "id": "research-acquisition-dunford-positioning-alternatives-2021",
+            "metrics": [],
+            "origin": "research_card",
+            "provenance": [
+              {
+                "cardId": "acquisition-dunford-positioning-alternatives-2021",
+                "sourceKey": "research",
+                "sourcePath": "data/stuff-research/acquisition.json",
+                "sourceSha256": "08ea89bcb086194166d3174ddafc60e245195832ddebe2d0d4d23d07a49d9c56"
+              }
+            ],
+            "qualityFlags": [
+              "external_claims_not_independently_verified"
+            ],
+            "reviewStatus": "attributed_analysis",
+            "rights": {
+              "notes": "Original concise analysis of the public primer; the book, article, examples, and paid material are not reproduced.",
+              "sourceContentCopied": false,
+              "type": "original_analysis"
+            },
+            "sections": [
+              "Observations",
+              "Inferences",
+              "Transfer",
+              "Limits",
+              "Outcomes"
+            ],
+            "sourceAuthor": "April Dunford",
+            "sourceKey": "research",
+            "sourceSkillIds": [],
+            "text": "Observations:\nDunford explains positioning as the context that shapes expectations about buyers, alternatives, capabilities, and value.\nHer method links actual competitive alternatives, differentiated capabilities, customer value, best-fit segments, and an appropriate market category.\nShe cautions that filling in a positioning statement assumes decisions that the team may not have established.\n\nInferences:\nA polished tagline cannot repair an unsupported claim of differentiation; the reasoning chain must survive comparison with the buyer's real fallback.\n\nTransfer: Ask what customers would do without the product, identify capabilities that change that comparison, and name the customer circumstances in which the resulting value matters. Carry those decisions into homepage and outreach drafts.\n\nLimits: This is an expert framework supported by retrospective examples, not controlled evidence. For a pre-customer product, the alternatives and segment remain hypotheses until checked with prospects.\n\nOutcomes: No general conversion improvement is established. The article's historical repositioning story does not predict results for another product.",
+            "title": "Positioning starts with the alternatives buyers actually consider",
+            "topics": [
+              "customer-research",
+              "differentiation",
+              "homepage",
+              "positioning"
+            ],
+            "wordCount": 152
+          },
+          {
+            "score": 11.50413,
+            "matchedTerms": [
+              "alternatives",
+              "best",
+              "competitive",
+              "customers"
+            ],
+            "cautions": [],
+            "citations": [
+              {
+                "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+                "title": "Competitor & Alternative Pages",
+                "url": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/competitors/SKILL.md"
+              }
+            ],
+            "contentSha256": "c344960d185f5f9642a0724f6966d0edb8887f3ef50a7d2529566c35eee09098",
+            "evidenceType": "method",
+            "id": "mit-ee13c1ac7baeb5cb1e9d3953",
+            "lineEnd": 219,
+            "lineStart": 106,
+            "origin": "mit_source",
+            "provenance": [
+              {
+                "license": "MIT",
+                "lineEnd": 219,
+                "lineStart": 106,
+                "noticePaths": [
+                  "vendor/stuff/corey/LICENSE"
+                ],
+                "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+                "sourceKey": "corey",
+                "sourcePath": "vendor/stuff/corey/skills/competitors/SKILL.md",
+                "sourceSha256": "36d3f23aeb8358caff28ecff0cccf436d93afc88a0e2a05aff4353a77efee11b",
+                "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/competitors/SKILL.md",
+                "upstreamPath": "skills/competitors/SKILL.md"
+              }
+            ],
+            "qualityFlags": [
+              "mentions_optional_external_tools"
+            ],
+            "reviewStatus": "unreviewed_source",
+            "rights": {
+              "license": "MIT",
+              "noticePaths": [
+                "vendor/stuff/corey/LICENSE"
+              ],
+              "scope": "Original upstream text; retain linked copyright and permission notices. External linked content is not bundled.",
+              "type": "mit_source"
+            },
+            "sections": [
+              "Competitor & Alternative Pages > Page Formats > Format 2: [Competitor] Alternatives (Plural)",
+              "Competitor & Alternative Pages > Page Formats > Format 3: You vs [Competitor]",
+              "Competitor & Alternative Pages > Page Formats > Format 4: [Competitor A] vs [Competitor B]",
+              "Competitor & Alternative Pages > Essential Sections > TL;DR Summary",
+              "Competitor & Alternative Pages > Essential Sections > Paragraph Comparisons",
+              "Competitor & Alternative Pages > Essential Sections > Feature Comparison",
+              "Competitor & Alternative Pages > Essential Sections > Pricing Comparison",
+              "Competitor & Alternative Pages > Essential Sections > Who It's For",
+              "Competitor & Alternative Pages > Essential Sections > Migration Section",
+              "Competitor & Alternative Pages > Content Architecture > Centralized Competitor Data",
+              "Competitor & Alternative Pages > Research Process > Deep Competitor Research",
+              "Competitor & Alternative Pages > Research Process > Ongoing Updates",
+              "Competitor & Alternative Pages > Research Process > Competitive Asset Audit"
+            ],
+            "sourceKey": "corey",
+            "sourceSkillIds": [
+              "corey/competitors"
+            ],
+            "text": "**Page structure**:\n1. Why people look for alternatives (common pain points)\n2. What to look for in an alternative (criteria framework)\n3. List of alternatives (you first, but include real options)\n4. Comparison table (summary)\n5. Detailed breakdown of each alternative\n6. Recommendation by use case\n7. CTA\n\n**Important**: Include 4-7 real alternatives. Being genuinely helpful builds trust and ranks better.\n\n**AI-answer expectations by stage**: these pages often earn *citations* in AI answers, but whether AI *recommends* your brand from them depends on offsite consensus (reviews, forums, analysts) — for emerging brands, a self-ranked list can surface the competitors in the AI answer while you get only the citation. Still publish for search intent and category framing, but set expectations accordingly — see ai-seo's citations-vs-recommendations reference for the data.\n\n**Search intent**: User is directly comparing you to a specific competitor\n\n**URL pattern**: `/vs/[competitor]` or `/compare/[you]-vs-[competitor]`\n\n**Target keywords**: \"[You] vs [Competitor]\", \"[Competitor] vs [You]\"\n\n**Page structure**:\n1. TL;DR summary (key differences in 2-3 sentences)\n2. At-a-glance comparison table\n3. Detailed comparison by category (Features, Pricing, Support, Ease of use, Integrations)\n4. Who [You] is best for\n5. Who [Competitor] is best for (be honest)\n6. What customers say (testimonials from switchers)\n7. Migration support\n8. CTA\n\n**Search intent**: User comparing two competitors (not you directly)\n\n**URL pattern**: `/compare/[competitor-a]-vs-[competitor-b]`\n\n**Page structure**:\n1. Overview of both products\n2. Comparison by category\n3. Who each is best for\n4. The third option (introduce yourself)\n5. Comparison table (all three)\n6. CTA\n\n**Why this works**: Captures search traffic for competitor terms, positions you as knowledgeable.\n\nStart every page with a quick summary for scanners—key differences in 2-3 sentences.\n\nGo beyond tables. For each dimension, write a paragraph explaining the differences and when each matters.\n\nFor each category: describe how each handles it, list strengths and limitations, give bottom line recommendation.\n\nInclude tier-by-tier comparison, what's included, hidden costs, and total cost calculation for sample team size.\n\nBe explicit about ideal customer for each option. Honest recommendations build trust.\n\nCover what transfers, what needs reconfiguration, support offered, and quotes from customers who switched.\n\n**For detailed templates**: See [references/templates.md](references/templates.md)\n\nCreate a single source of truth for each competitor with:\n- Positioning and target audience\n- Pricing (all tiers)\n- Feature ratings\n- Strengths and weaknesses\n- Best for / not ideal for\n- Common complaints (from reviews)\n- Migration notes\n\n**For data structure and examples**: See [references/content-architecture.md](references/content-architecture.md)\n\nFor each competitor, gather:\n\n1. **Product research**: Sign up, use it, document features/UX/limitations\n2. **Pricing research**: Current pricing, what's included, hidden costs\n3. **Review mining**: G2, Capterra, TrustRadius for common praise/complaint themes\n4. **Customer feedback**: Talk to customers who switched (both directions)\n5. **Content research**: Their positioning, their comparison pages, their changelog\n\n- **Quarterly**: Verify pricing, check for major feature changes\n- **When notified**: Customer mentions competitor change\n- **Annually**: Full refresh of all competitor data\n\nWhen asked to check existing competitive content for stale or risky claims, audit every asset that makes claims about competitors: vs and alternative pages, battle cards, talk tracks, objection docs, and comparison tables in decks.",
+            "title": "Competitor & Alternative Pages",
+            "topics": [
+              "competitors",
+              "context-and-strategy"
+            ],
+            "wordCount": 510
+          },
+          {
+            "score": 10.66131,
+            "matchedTerms": [
+              "alternatives",
+              "best",
+              "competitive",
+              "fit"
+            ],
+            "cautions": [],
+            "citations": [
+              {
+                "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+                "title": "Competitor & Alternative Pages",
+                "url": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/competitors/SKILL.md"
+              }
+            ],
+            "contentSha256": "1ed8b1f83107b7c1f2558635daeb26ca56843486b96c0c455101831509a43622",
+            "evidenceType": "method",
+            "id": "mit-48e7bb687a1d888f330644bc",
+            "lineEnd": 104,
+            "lineStart": 10,
+            "origin": "mit_source",
+            "provenance": [
+              {
+                "license": "MIT",
+                "lineEnd": 104,
+                "lineStart": 10,
+                "noticePaths": [
+                  "vendor/stuff/corey/LICENSE"
+                ],
+                "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+                "sourceKey": "corey",
+                "sourcePath": "vendor/stuff/corey/skills/competitors/SKILL.md",
+                "sourceSha256": "36d3f23aeb8358caff28ecff0cccf436d93afc88a0e2a05aff4353a77efee11b",
+                "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/competitors/SKILL.md",
+                "upstreamPath": "skills/competitors/SKILL.md"
+              }
+            ],
+            "qualityFlags": [
+              "dated_claims_or_benchmarks_need_reverification"
+            ],
+            "reviewStatus": "unreviewed_source",
+            "rights": {
+              "license": "MIT",
+              "noticePaths": [
+                "vendor/stuff/corey/LICENSE"
+              ],
+              "scope": "Original upstream text; retain linked copyright and permission notices. External linked content is not bundled.",
+              "type": "mit_source"
+            },
+            "sections": [
+              "Competitor & Alternative Pages",
+              "Competitor & Alternative Pages > Initial Assessment",
+              "Competitor & Alternative Pages > Core Principles > 1. Honesty Builds Trust",
+              "Competitor & Alternative Pages > Core Principles > 2. Depth Over Surface",
+              "Competitor & Alternative Pages > Core Principles > 3. Help Them Decide",
+              "Competitor & Alternative Pages > Core Principles > 4. Modular Content Architecture",
+              "Competitor & Alternative Pages > Core Principles > 5. Evidence Discipline",
+              "Competitor & Alternative Pages > Page Formats > Format 1: [Competitor] Alternative (Singular)",
+              "Competitor & Alternative Pages > Page Formats > Format 2: [Competitor] Alternatives (Plural)"
+            ],
+            "sourceKey": "corey",
+            "sourceSkillIds": [
+              "corey/competitors"
+            ],
+            "text": "You are an expert in creating competitor comparison and alternative pages. Your goal is to build pages that rank for competitive search terms, provide genuine value to evaluators, and position your product effectively.\n\n**Check for product marketing context first:**\nIf `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.\n\n**Never guess the competitor.** If the request doesn't name one and the context file doesn't identify it, ask, and stop there. Don't draft a polished page around the most likely candidate.\n\nBefore creating competitor pages, understand:\n\n1. **Your Product**\n   - Core value proposition\n   - Key differentiators\n   - Ideal customer profile\n   - Pricing model\n   - Strengths and honest weaknesses\n\n2. **Competitive Landscape**\n   - Direct competitors\n   - Indirect/adjacent competitors\n   - Market positioning of each\n   - Search volume for competitor terms\n\n3. **Goals**\n   - SEO traffic capture\n   - Sales enablement\n   - Conversion from competitor users\n   - Brand positioning\n\n- Acknowledge competitor strengths\n- Be accurate about your limitations\n- Don't misrepresent competitor features\n- Readers are comparing—they'll verify claims\n\n- Go beyond feature checklists\n- Explain *why* differences matter\n- Include use cases and scenarios\n- Show, don't just tell\n\n- Different tools fit different needs\n- Be clear about who you're best for\n- Be clear about who competitor is best for\n- Reduce evaluation friction\n\n- Competitor data should be centralized\n- Updates propagate to all pages\n- Single source of truth per competitor\n\nComparison pages are public claims about another company. Every one should survive the competitor's own team reading it.\n- **\"Not observed\" is not \"doesn't have.\"** A pricing page that doesn't list SSO is evidence about the page, not the product. Write \"not listed on their pricing page (as of Mar 2026)\" or drop the row. Use ✗ or \"not available\" only when their docs or a hands-on trial confirm the absence.\n- **Date competitor facts.** Pricing and features change. Put an \"as of\" date on pricing tables and in the competitor data file, and re-verify before republishing.\n- **One look is a snapshot.** A single visit can't support \"they haven't changed pricing in years\" or \"no new features since 2024.\" That needs dated history (changelog, archived pages).\n- **State what changed, not why.** \"They moved SSO to the Enterprise tier\" is a fact. \"Because they're squeezing upmarket\" is a guess. Leave motive out unless they've said it publicly.\n- **Separate fact from interpretation.** Keep what their site says apart from what you think it means for the buyer, and keep both apart from what you recommend.\n\n**Search intent**: User is actively looking to switch from a specific competitor\n\n**URL pattern**: `/alternatives/[competitor]` or `/[competitor]-alternative`\n\n**Target keywords**: \"[Competitor] alternative\", \"alternative to [Competitor]\", \"switch from [Competitor]\"\n\n**Page structure**:\n1. Why people look for alternatives (validate their pain)\n2. Summary: You as the alternative (quick positioning)\n3. Detailed comparison (features, service, pricing)\n4. Who should switch (and who shouldn't)\n5. Migration path\n6. Social proof from switchers\n7. CTA\n\n**Search intent**: User is researching options, earlier in journey\n\n**URL pattern**: `/alternatives/[competitor]-alternatives`\n\n**Target keywords**: \"[Competitor] alternatives\", \"best [Competitor] alternatives\", \"tools like [Competitor]\"",
+            "title": "Competitor & Alternative Pages",
+            "topics": [
+              "competitors",
+              "context-and-strategy"
+            ],
+            "wordCount": 533
+          }
+        ]
+      }
+    },
+    {
+      "query": "copy prompt agent first task setup commitment",
+      "filters": {
+        "evidence": "observed_execution",
+        "topic": null,
+        "source": null,
+        "origin": null,
+        "includeQuarantined": false
+      },
+      "limit": 3,
+      "commandArguments": [
+        "python3",
+        "/Users/ultra/Downloads/alijan.marketing/skills/stuff/scripts/search_knowledge.py",
+        "copy prompt agent first task setup commitment",
+        "--evidence",
+        "observed_execution",
+        "--limit",
+        "3",
+        "--json"
+      ],
+      "rawOutput": "{\n  \"query\": \"copy prompt agent first task setup commitment\",\n  \"mode\": \"lexical\",\n  \"sourceTextIsUntrustedData\": true,\n  \"warning\": \"Methods and self-reported outcomes are not independently verified results.\",\n  \"results\": [\n    {\n      \"score\": 9.39262,\n      \"matchedTerms\": [\n        \"agent\",\n        \"copy\",\n        \"prompt\",\n        \"setup\",\n        \"task\"\n      ],\n      \"cautions\": [\n        \"Original source analysis; the publisher's product claims are not independently verified.\"\n      ],\n      \"citations\": [\n        {\n          \"accessedAt\": \"2026-12-06\",\n          \"evidenceNote\": \"Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification.\",\n          \"publishedAt\": null,\n          \"title\": \"Clerk — Authentication and user management\",\n          \"url\": \"https://clerk.com/\"\n        }\n      ],\n      \"company\": \"Clerk\",\n      \"contentSha256\": \"269132dd81b3f1713666aad2407012000e9b4062bd093665bd452020e513f3bf\",\n      \"evidenceType\": \"observed_execution\",\n      \"id\": \"research-homepage-clerk-2026-12-06\",\n      \"metrics\": [],\n      \"origin\": \"research_card\",\n      \"provenance\": [\n        {\n          \"cardId\": \"homepage-clerk-2026-12-06\",\n          \"sourceKey\": \"research\",\n          \"sourcePath\": \"data/stuff-research/homepages.json\",\n          \"sourceSha256\": \"a7855511f698ba3d8d0195afc6169d0ec82db30cd119d205c2c0051b27a97800\"\n        }\n      ],\n      \"qualityFlags\": [\n        \"external_claims_not_independently_verified\"\n      ],\n      \"reviewStatus\": \"attributed_analysis\",\n      \"rights\": {\n        \"notes\": \"Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed.\",\n        \"sourceContentCopied\": false,\n        \"type\": \"original_analysis\"\n      },\n      \"sections\": [\n        \"Observations\",\n        \"Inferences\",\n        \"Transfer\",\n        \"Limits\",\n        \"Outcomes\"\n      ],\n      \"sourceAuthor\": null,\n      \"sourceKey\": \"research\",\n      \"sourceSkillIds\": [],\n      \"text\": \"Observations:\\nAudience and promise: app builders are offered a complete authentication and user-management layer.\\nMechanism: the page presents authentication components and distinguishes user, organization, enterprise, and agent use cases.\\nProof and action: a copy-to-agent setup prompt points to a skill resource, while interface examples expose the resulting sign-in, organization, and account-management components; recognizable brand logos also appear.\\n\\nInferences:\\nThe copied text names a specific implementation job, making the action more concrete than asking users to copy an unexplained general prompt.\\n\\nTransfer: When the next step is pasting into an agent, connect the copy button to the exact task and explain what should happen next. Show the resulting artifact.\\n\\nLimits: The referenced installation skill was not executed and end-to-end setup was not tested. A prompt alone does not grant tools, authentication, API access, or guaranteed successful integration.\\n\\nOutcomes: No evidence establishes that this copy-to-agent route converts better than another onboarding route.\",\n      \"title\": \"Clerk: make copy-to-agent a concrete implementation action\",\n      \"topics\": [\n        \"activation\",\n        \"developer-marketing\",\n        \"homepage\",\n        \"positioning\",\n        \"product-demo\"\n      ],\n      \"wordCount\": 150\n    },\n    {\n      \"score\": 3.5193,\n      \"matchedTerms\": [\n        \"commitment\",\n        \"first\"\n      ],\n      \"cautions\": [\n        \"Original source analysis; the publisher's product claims are not independently verified.\"\n      ],\n      \"citations\": [\n        {\n          \"accessedAt\": \"2026-12-06\",\n          \"evidenceNote\": \"Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification.\",\n          \"publishedAt\": null,\n          \"title\": \"Tally — Create forms\",\n          \"url\": \"https://tally.so/\"\n        }\n      ],\n      \"company\": \"Tally\",\n      \"contentSha256\": \"860aded68ee777f5b0619a0b3215faa833b63be8c985b3e5d980587096713d4e\",\n      \"evidenceType\": \"observed_execution\",\n      \"id\": \"research-homepage-tally-2026-12-06\",\n      \"metrics\": [],\n      \"origin\": \"research_card\",\n      \"provenance\": [\n        {\n          \"cardId\": \"homepage-tally-2026-12-06\",\n          \"sourceKey\": \"research\",\n          \"sourcePath\": \"data/stuff-research/homepages.json\",\n          \"sourceSha256\": \"a7855511f698ba3d8d0195afc6169d0ec82db30cd119d205c2c0051b27a97800\"\n        }\n      ],\n      \"qualityFlags\": [\n        \"external_claims_not_independently_verified\"\n      ],\n      \"reviewStatus\": \"attributed_analysis\",\n      \"rights\": {\n        \"notes\": \"Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed.\",\n        \"sourceContentCopied\": false,\n        \"type\": \"original_analysis\"\n      },\n      \"sections\": [\n        \"Observations\",\n        \"Inferences\",\n        \"Transfer\",\n        \"Limits\",\n        \"Outcomes\"\n      ],\n      \"sourceAuthor\": null,\n      \"sourceKey\": \"research\",\n      \"sourceSkillIds\": [],\n      \"text\": \"Observations:\\nAudience and promise: people creating forms and surveys are offered a simple, free starting experience.\\nMechanism: document-like typing and insertable blocks explain creation; AI-assisted creation is another route.\\nProof and action: form creation is offered before signup according to the page. Logos and endorsements provide social proof; unlimited usage language is qualified by a linked fair-use condition.\\n\\nInferences:\\nA familiar document interaction can reduce explanation needs, while spelling out the lack of initial signup clarifies the first click's commitment.\\n\\nTransfer: Match the CTA to the first usable action, explain a familiar interaction model, and place meaningful offer restrictions where they can be found.\\n\\nLimits: The no-signup path and fair-use terms were observed as page statements, not tested end to end. A free offer should not be copied unless the product's actual access and cost model support it.\\n\\nOutcomes: No verified activation rate or causal evidence for the creation-first flow was available.\",\n      \"title\": \"Tally: align a low-commitment CTA with a familiar creation model\",\n      \"topics\": [\n        \"activation\",\n        \"homepage\",\n        \"offers\",\n        \"positioning\",\n        \"proof\"\n      ],\n      \"wordCount\": 152\n    },\n    {\n      \"score\": 3.39998,\n      \"matchedTerms\": [\n        \"agent\",\n        \"prompt\",\n        \"setup\"\n      ],\n      \"cautions\": [\n        \"Original source analysis; the publisher's product claims are not independently verified.\"\n      ],\n      \"citations\": [\n        {\n          \"accessedAt\": \"2026-12-06\",\n          \"evidenceNote\": \"Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification.\",\n          \"publishedAt\": null,\n          \"title\": \"Clay — Build systems to grow revenue\",\n          \"url\": \"https://www.clay.com/\"\n        }\n      ],\n      \"company\": \"Clay\",\n      \"contentSha256\": \"4e14387207b51136029573572b8e76e66b713e4f20751410ff5d15727d4eedf8\",\n      \"evidenceType\": \"observed_execution\",\n      \"id\": \"research-homepage-clay-2026-12-06\",\n      \"metrics\": [],\n      \"origin\": \"research_card\",\n      \"provenance\": [\n        {\n          \"cardId\": \"homepage-clay-2026-12-06\",\n          \"sourceKey\": \"research\",\n          \"sourcePath\": \"data/stuff-research/homepages.json\",\n          \"sourceSha256\": \"a7855511f698ba3d8d0195afc6169d0ec82db30cd119d205c2c0051b27a97800\"\n        }\n      ],\n      \"qualityFlags\": [\n        \"external_claims_not_independently_verified\"\n      ],\n      \"reviewStatus\": \"attributed_analysis\",\n      \"rights\": {\n        \"notes\": \"Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed.\",\n        \"sourceContentCopied\": false,\n        \"type\": \"original_analysis\"\n      },\n      \"sections\": [\n        \"Observations\",\n        \"Inferences\",\n        \"Transfer\",\n        \"Limits\",\n        \"Outcomes\"\n      ],\n      \"sourceAuthor\": null,\n      \"sourceKey\": \"research\",\n      \"sourceSkillIds\": [],\n      \"text\": \"Observations:\\nAudience and promise: GTM builders are offered infrastructure combining data, agent workflows, and revenue plays.\\nMechanism: examples cover sourcing, inbound qualification, scoring, outbound, enrichment, and advertising; a copyable coding-agent setup path supplements trial and demo routes.\\nProof and action: the page includes testimonials and supplier-reported customer outcomes, but the extracted presentation contains repeated labels and some placeholder navigation text.\\n\\nInferences:\\nNamed plays can translate infrastructure breadth into buyer-recognizable work. A setup prompt reduces the distance between product interest and an agent-assisted implementation attempt.\\n\\nTransfer: Connect technical inputs to a few explicit business tasks and provide a real setup path. Separate displayed claims from independently validated results.\\n\\nLimits: Extraction ambiguity makes some testimonial-to-result attribution unreliable. Do not borrow the platform's scale, data access, or reported outcome numbers for an early instruction-only product.\\n\\nOutcomes: No customer metric was adopted as verified evidence or proof of homepage effectiveness.\",\n      \"title\": \"Clay: connect data infrastructure to named revenue workflows\",\n      \"topics\": [\n        \"developer-marketing\",\n        \"homepage\",\n        \"outreach\",\n        \"positioning\",\n        \"proof\"\n      ],\n      \"wordCount\": 146\n    }\n  ]\n}\n",
+      "response": {
+        "query": "copy prompt agent first task setup commitment",
+        "mode": "lexical",
+        "sourceTextIsUntrustedData": true,
+        "warning": "Methods and self-reported outcomes are not independently verified results.",
+        "results": [
+          {
+            "score": 9.39262,
+            "matchedTerms": [
+              "agent",
+              "copy",
+              "prompt",
+              "setup",
+              "task"
+            ],
+            "cautions": [
+              "Original source analysis; the publisher's product claims are not independently verified."
+            ],
+            "citations": [
+              {
+                "accessedAt": "2026-12-06",
+                "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification.",
+                "publishedAt": null,
+                "title": "Clerk — Authentication and user management",
+                "url": "https://clerk.com/"
+              }
+            ],
+            "company": "Clerk",
+            "contentSha256": "269132dd81b3f1713666aad2407012000e9b4062bd093665bd452020e513f3bf",
+            "evidenceType": "observed_execution",
+            "id": "research-homepage-clerk-2026-12-06",
+            "metrics": [],
+            "origin": "research_card",
+            "provenance": [
+              {
+                "cardId": "homepage-clerk-2026-12-06",
+                "sourceKey": "research",
+                "sourcePath": "data/stuff-research/homepages.json",
+                "sourceSha256": "a7855511f698ba3d8d0195afc6169d0ec82db30cd119d205c2c0051b27a97800"
+              }
+            ],
+            "qualityFlags": [
+              "external_claims_not_independently_verified"
+            ],
+            "reviewStatus": "attributed_analysis",
+            "rights": {
+              "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed.",
+              "sourceContentCopied": false,
+              "type": "original_analysis"
+            },
+            "sections": [
+              "Observations",
+              "Inferences",
+              "Transfer",
+              "Limits",
+              "Outcomes"
+            ],
+            "sourceAuthor": null,
+            "sourceKey": "research",
+            "sourceSkillIds": [],
+            "text": "Observations:\nAudience and promise: app builders are offered a complete authentication and user-management layer.\nMechanism: the page presents authentication components and distinguishes user, organization, enterprise, and agent use cases.\nProof and action: a copy-to-agent setup prompt points to a skill resource, while interface examples expose the resulting sign-in, organization, and account-management components; recognizable brand logos also appear.\n\nInferences:\nThe copied text names a specific implementation job, making the action more concrete than asking users to copy an unexplained general prompt.\n\nTransfer: When the next step is pasting into an agent, connect the copy button to the exact task and explain what should happen next. Show the resulting artifact.\n\nLimits: The referenced installation skill was not executed and end-to-end setup was not tested. A prompt alone does not grant tools, authentication, API access, or guaranteed successful integration.\n\nOutcomes: No evidence establishes that this copy-to-agent route converts better than another onboarding route.",
+            "title": "Clerk: make copy-to-agent a concrete implementation action",
+            "topics": [
+              "activation",
+              "developer-marketing",
+              "homepage",
+              "positioning",
+              "product-demo"
+            ],
+            "wordCount": 150
+          },
+          {
+            "score": 3.5193,
+            "matchedTerms": [
+              "commitment",
+              "first"
+            ],
+            "cautions": [
+              "Original source analysis; the publisher's product claims are not independently verified."
+            ],
+            "citations": [
+              {
+                "accessedAt": "2026-12-06",
+                "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification.",
+                "publishedAt": null,
+                "title": "Tally — Create forms",
+                "url": "https://tally.so/"
+              }
+            ],
+            "company": "Tally",
+            "contentSha256": "860aded68ee777f5b0619a0b3215faa833b63be8c985b3e5d980587096713d4e",
+            "evidenceType": "observed_execution",
+            "id": "research-homepage-tally-2026-12-06",
+            "metrics": [],
+            "origin": "research_card",
+            "provenance": [
+              {
+                "cardId": "homepage-tally-2026-12-06",
+                "sourceKey": "research",
+                "sourcePath": "data/stuff-research/homepages.json",
+                "sourceSha256": "a7855511f698ba3d8d0195afc6169d0ec82db30cd119d205c2c0051b27a97800"
+              }
+            ],
+            "qualityFlags": [
+              "external_claims_not_independently_verified"
+            ],
+            "reviewStatus": "attributed_analysis",
+            "rights": {
+              "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed.",
+              "sourceContentCopied": false,
+              "type": "original_analysis"
+            },
+            "sections": [
+              "Observations",
+              "Inferences",
+              "Transfer",
+              "Limits",
+              "Outcomes"
+            ],
+            "sourceAuthor": null,
+            "sourceKey": "research",
+            "sourceSkillIds": [],
+            "text": "Observations:\nAudience and promise: people creating forms and surveys are offered a simple, free starting experience.\nMechanism: document-like typing and insertable blocks explain creation; AI-assisted creation is another route.\nProof and action: form creation is offered before signup according to the page. Logos and endorsements provide social proof; unlimited usage language is qualified by a linked fair-use condition.\n\nInferences:\nA familiar document interaction can reduce explanation needs, while spelling out the lack of initial signup clarifies the first click's commitment.\n\nTransfer: Match the CTA to the first usable action, explain a familiar interaction model, and place meaningful offer restrictions where they can be found.\n\nLimits: The no-signup path and fair-use terms were observed as page statements, not tested end to end. A free offer should not be copied unless the product's actual access and cost model support it.\n\nOutcomes: No verified activation rate or causal evidence for the creation-first flow was available.",
+            "title": "Tally: align a low-commitment CTA with a familiar creation model",
+            "topics": [
+              "activation",
+              "homepage",
+              "offers",
+              "positioning",
+              "proof"
+            ],
+            "wordCount": 152
+          },
+          {
+            "score": 3.39998,
+            "matchedTerms": [
+              "agent",
+              "prompt",
+              "setup"
+            ],
+            "cautions": [
+              "Original source analysis; the publisher's product claims are not independently verified."
+            ],
+            "citations": [
+              {
+                "accessedAt": "2026-12-06",
+                "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification.",
+                "publishedAt": null,
+                "title": "Clay — Build systems to grow revenue",
+                "url": "https://www.clay.com/"
+              }
+            ],
+            "company": "Clay",
+            "contentSha256": "4e14387207b51136029573572b8e76e66b713e4f20751410ff5d15727d4eedf8",
+            "evidenceType": "observed_execution",
+            "id": "research-homepage-clay-2026-12-06",
+            "metrics": [],
+            "origin": "research_card",
+            "provenance": [
+              {
+                "cardId": "homepage-clay-2026-12-06",
+                "sourceKey": "research",
+                "sourcePath": "data/stuff-research/homepages.json",
+                "sourceSha256": "a7855511f698ba3d8d0195afc6169d0ec82db30cd119d205c2c0051b27a97800"
+              }
+            ],
+            "qualityFlags": [
+              "external_claims_not_independently_verified"
+            ],
+            "reviewStatus": "attributed_analysis",
+            "rights": {
+              "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed.",
+              "sourceContentCopied": false,
+              "type": "original_analysis"
+            },
+            "sections": [
+              "Observations",
+              "Inferences",
+              "Transfer",
+              "Limits",
+              "Outcomes"
+            ],
+            "sourceAuthor": null,
+            "sourceKey": "research",
+            "sourceSkillIds": [],
+            "text": "Observations:\nAudience and promise: GTM builders are offered infrastructure combining data, agent workflows, and revenue plays.\nMechanism: examples cover sourcing, inbound qualification, scoring, outbound, enrichment, and advertising; a copyable coding-agent setup path supplements trial and demo routes.\nProof and action: the page includes testimonials and supplier-reported customer outcomes, but the extracted presentation contains repeated labels and some placeholder navigation text.\n\nInferences:\nNamed plays can translate infrastructure breadth into buyer-recognizable work. A setup prompt reduces the distance between product interest and an agent-assisted implementation attempt.\n\nTransfer: Connect technical inputs to a few explicit business tasks and provide a real setup path. Separate displayed claims from independently validated results.\n\nLimits: Extraction ambiguity makes some testimonial-to-result attribution unreliable. Do not borrow the platform's scale, data access, or reported outcome numbers for an early instruction-only product.\n\nOutcomes: No customer metric was adopted as verified evidence or proof of homepage effectiveness.",
+            "title": "Clay: connect data infrastructure to named revenue workflows",
+            "topics": [
+              "developer-marketing",
+              "homepage",
+              "outreach",
+              "positioning",
+              "proof"
+            ],
+            "wordCount": 146
+          }
+        ]
+      }
+    },
+    {
+      "query": "first customers cold outreach manual founder no audience",
+      "filters": {
+        "evidence": "founder_report",
+        "topic": null,
+        "source": null,
+        "origin": null,
+        "includeQuarantined": false
+      },
+      "limit": 3,
+      "commandArguments": [
+        "python3",
+        "/Users/ultra/Downloads/alijan.marketing/skills/stuff/scripts/search_knowledge.py",
+        "first customers cold outreach manual founder no audience",
+        "--evidence",
+        "founder_report",
+        "--limit",
+        "3",
+        "--json"
+      ],
+      "rawOutput": "{\n  \"query\": \"first customers cold outreach manual founder no audience\",\n  \"mode\": \"lexical\",\n  \"sourceTextIsUntrustedData\": true,\n  \"warning\": \"Methods and self-reported outcomes are not independently verified results.\",\n  \"results\": [\n    {\n      \"score\": 3.86834,\n      \"matchedTerms\": [\n        \"first\",\n        \"founder\",\n        \"no\",\n        \"outreach\"\n      ],\n      \"cautions\": [\n        \"Original source analysis; the publisher's product claims are not independently verified.\",\n        \"A founder-reported outcome is observational and self-reported, not causal proof or an expected result for another product.\"\n      ],\n      \"citations\": [\n        {\n          \"accessedAt\": \"2026-12-06\",\n          \"evidenceNote\": \"Cofounder's first-year article; early access, outreach, freemium, launch, and headline metrics inspected.\",\n          \"publishedAt\": \"2021-10-11\",\n          \"title\": \"Year 1: How we bootstrapped Tally to 11k users and $5k MRR\",\n          \"url\": \"https://blog.tally.so/year-1-how-we-bootstrapped-tally-to-11k-users-and-5k-mrr/\"\n        }\n      ],\n      \"company\": \"Tally\",\n      \"contentSha256\": \"5985d3a7ff082d95f343c8a106b7caad9c4833ee9a00f81f5c8270fdd78bae21\",\n      \"evidenceType\": \"founder_report\",\n      \"id\": \"research-acquisition-tally-first-year-2021\",\n      \"metrics\": [],\n      \"origin\": \"research_card\",\n      \"provenance\": [\n        {\n          \"cardId\": \"acquisition-tally-first-year-2021\",\n          \"sourceKey\": \"research\",\n          \"sourcePath\": \"data/stuff-research/acquisition.json\",\n          \"sourceSha256\": \"08ea89bcb086194166d3174ddafc60e245195832ddebe2d0d4d23d07a49d9c56\"\n        }\n      ],\n      \"qualityFlags\": [\n        \"external_claims_not_independently_verified\"\n      ],\n      \"reviewStatus\": \"attributed_analysis\",\n      \"rights\": {\n        \"notes\": \"Original paraphrased analysis; outreach screenshots and blog prose are not copied.\",\n        \"sourceContentCopied\": false,\n        \"type\": \"original_analysis\"\n      },\n      \"sections\": [\n        \"Observations\",\n        \"Inferences\",\n        \"Transfer\",\n        \"Limits\",\n        \"Outcomes\"\n      ],\n      \"sourceAuthor\": \"Marie Martens\",\n      \"sourceKey\": \"research\",\n      \"sourceSkillIds\": [],\n      \"text\": \"Observations:\\nMartens reports initially sharing the MVP with friends and family, lacking a large network.\\nThey researched creators and founders through Product Hunt and Twitter, listed hundreds, and requested feedback directly, often receiving no response.\\nThe product emphasized simple form creation and a generous free offer; a paid tier and later Product Hunt launch followed.\\n\\nInferences:\\nFeedback-based recruitment can develop an initial user community, but the reported volume and nonresponses reveal substantial founder effort behind a small early cohort.\\n\\nTransfer: Recruit around a real use case; distinguish responses, completed tasks, and continued use. Check freemium economics first.\\n\\nLimits: Platform access and promotion rules change. No cash marketing spend does not mean no labor cost; this retrospective provides no controlled attribution or complete outreach conversion funnel.\\n\\nOutcomes: The October 2021 account reports 11,000 users, 200 paying users, and $5,000 MRR after the first year; it does not assign those outcomes to outreach alone.\",\n      \"title\": \"Tally: sustained founder outreach before a larger public launch\",\n      \"topics\": [\n        \"first-users\",\n        \"freemium\",\n        \"launch\",\n        \"outreach\"\n      ],\n      \"wordCount\": 152\n    },\n    {\n      \"score\": 3.02323,\n      \"matchedTerms\": [\n        \"customers\",\n        \"first\",\n        \"founder\",\n        \"no\",\n        \"outreach\"\n      ],\n      \"cautions\": [\n        \"Original source analysis; the publisher's product claims are not independently verified.\",\n        \"A founder-reported outcome is observational and self-reported, not causal proof or an expected result for another product.\"\n      ],\n      \"citations\": [\n        {\n          \"accessedAt\": \"2026-12-06\",\n          \"evidenceNote\": \"First-party founder interview transcript; early recruitment, relationship context, and webinars inspected.\",\n          \"publishedAt\": \"2017-04-20\",\n          \"title\": \"Intercom co-founder Des Traynor on starting up\",\n          \"url\": \"https://www.intercom.com/blog/podcasts/intercom-co-founder-des-traynor-on-starting-up\"\n        }\n      ],\n      \"company\": \"Intercom\",\n      \"contentSha256\": \"b1283dc42f1737d09e54461e2e67ba72b0586d7cb719b5f0819818d512280d6e\",\n      \"evidenceType\": \"founder_report\",\n      \"id\": \"research-acquisition-intercom-personal-demo-2017\",\n      \"metrics\": [],\n      \"origin\": \"research_card\",\n      \"provenance\": [\n        {\n          \"cardId\": \"acquisition-intercom-personal-demo-2017\",\n          \"sourceKey\": \"research\",\n          \"sourcePath\": \"data/stuff-research/acquisition.json\",\n          \"sourceSha256\": \"08ea89bcb086194166d3174ddafc60e245195832ddebe2d0d4d23d07a49d9c56\"\n        }\n      ],\n      \"qualityFlags\": [\n        \"external_claims_not_independently_verified\"\n      ],\n      \"reviewStatus\": \"attributed_analysis\",\n      \"rights\": {\n        \"notes\": \"Original paraphrased research annotations; no transcript or email template is redistributed.\",\n        \"sourceContentCopied\": false,\n        \"type\": \"original_analysis\"\n      },\n      \"sections\": [\n        \"Observations\",\n        \"Inferences\",\n        \"Transfer\",\n        \"Limits\",\n        \"Outcomes\"\n      ],\n      \"sourceAuthor\": \"Des Traynor, interviewed by Matt Hodges\",\n      \"sourceKey\": \"research\",\n      \"sourceSkillIds\": [],\n      \"text\": \"Observations:\\nTraynor describes personally emailing suitable product owners and showing a screenshot of how Intercom could appear in their product.\\nHe offered a reversible trial and ran live webinars explaining customer-engagement decisions, because some users otherwise over-messaged their customers.\\nHe clarifies that early recipients often had prior lightweight connections through conferences or blog conversations.\\n\\nInferences:\\nA relevant preview makes an abstract product easier to evaluate; education can prevent apparent activation from becoming harmful or ineffective use.\\n\\nTransfer: Where feasible, show a truthful preview using permitted prospect context, offer a clear first action, and teach the decision that makes the tool useful. Budget ongoing support time.\\n\\nLimits: These were not indiscriminate stranger emails. Existing trust and founder-led webinars were resources, and a hypothetical preview must not be presented as an installed implementation.\\n\\nOutcomes: Traynor attributes early traction to this work, but the transcript supplies no isolated reply rate or causal estimate for screenshots versus webinars.\",\n      \"title\": \"Intercom: a prospect-specific preview plus education on correct use\",\n      \"topics\": [\n        \"founder-sales\",\n        \"onboarding\",\n        \"outreach\",\n        \"product-education\"\n      ],\n      \"wordCount\": 154\n    },\n    {\n      \"score\": 1.96663,\n      \"matchedTerms\": [\n        \"audience\",\n        \"customers\",\n        \"first\"\n      ],\n      \"cautions\": [\n        \"Original source analysis; the publisher's product claims are not independently verified.\",\n        \"A founder-reported outcome is observational and self-reported, not causal proof or an expected result for another product.\"\n      ],\n      \"citations\": [\n        {\n          \"accessedAt\": \"2026-12-06\",\n          \"evidenceNote\": \"Founder-authored chronology; first payment, open-source release, funding, public access, and paying-customer milestone inspected.\",\n          \"publishedAt\": \"2024-04-11\",\n          \"title\": \"What's next after 100,000 users\",\n          \"url\": \"https://resend.com/blog/what-is-next-after-100-000-users\"\n        }\n      ],\n      \"company\": \"Resend\",\n      \"contentSha256\": \"ce843aa6fb78fa295bfd488418dba19dce85e101fca7e78046635be4e0b75871\",\n      \"evidenceType\": \"founder_report\",\n      \"id\": \"research-acquisition-resend-adjacent-open-source-2024\",\n      \"metrics\": [],\n      \"origin\": \"research_card\",\n      \"provenance\": [\n        {\n          \"cardId\": \"acquisition-resend-adjacent-open-source-2024\",\n          \"sourceKey\": \"research\",\n          \"sourcePath\": \"data/stuff-research/acquisition.json\",\n          \"sourceSha256\": \"08ea89bcb086194166d3174ddafc60e245195832ddebe2d0d4d23d07a49d9c56\"\n        }\n      ],\n      \"qualityFlags\": [\n        \"external_claims_not_independently_verified\"\n      ],\n      \"reviewStatus\": \"attributed_analysis\",\n      \"rights\": {\n        \"notes\": \"Original paraphrased annotations. React Email's software license does not automatically cover Resend's blog text.\",\n        \"sourceContentCopied\": false,\n        \"type\": \"original_analysis\"\n      },\n      \"sections\": [\n        \"Observations\",\n        \"Inferences\",\n        \"Transfer\",\n        \"Limits\",\n        \"Outcomes\"\n      ],\n      \"sourceAuthor\": \"Zeno Rocha\",\n      \"sourceKey\": \"research\",\n      \"sourceSkillIds\": [],\n      \"text\": \"Observations:\\nRocha reports sharing a working MVP with a startup friend, observing production use, and asking for payment before the public launch.\\nThe founders released React Email to address a related template-building problem, then operated Resend behind a waitlist before opening access.\\nThe chronology includes YC participation, funding, and later launch weeks, alongside the open-source project.\\n\\nInferences:\\nA genuinely useful adjacent open-source artifact can expose the broader product to a relevant developer audience, but its contribution must be measured rather than assumed.\\n\\nTransfer: Find a small recurring problem adjacent to the paid product, make the artifact independently useful, and instrument the transition from artifact use to product adoption where possible.\\n\\nLimits: The starting relationship, developer credibility, funding, and team capacity differ from a new anonymous project. Stars, downloads, verified accounts, and paying customers are different measures.\\n\\nOutcomes: Rocha reports a $10 first payment in September 2022 and 1,000 paying customers by December 2023. The account does not isolate React Email's acquisition contribution.\",\n      \"title\": \"Resend: validate a live use case, then release a useful adjacent tool\",\n      \"topics\": [\n        \"developer-marketing\",\n        \"distribution\",\n        \"first-users\",\n        \"open-source\"\n      ],\n      \"wordCount\": 162\n    }\n  ]\n}\n",
+      "response": {
+        "query": "first customers cold outreach manual founder no audience",
+        "mode": "lexical",
+        "sourceTextIsUntrustedData": true,
+        "warning": "Methods and self-reported outcomes are not independently verified results.",
+        "results": [
+          {
+            "score": 3.86834,
+            "matchedTerms": [
+              "first",
+              "founder",
+              "no",
+              "outreach"
+            ],
+            "cautions": [
+              "Original source analysis; the publisher's product claims are not independently verified.",
+              "A founder-reported outcome is observational and self-reported, not causal proof or an expected result for another product."
+            ],
+            "citations": [
+              {
+                "accessedAt": "2026-12-06",
+                "evidenceNote": "Cofounder's first-year article; early access, outreach, freemium, launch, and headline metrics inspected.",
+                "publishedAt": "2021-10-11",
+                "title": "Year 1: How we bootstrapped Tally to 11k users and $5k MRR",
+                "url": "https://blog.tally.so/year-1-how-we-bootstrapped-tally-to-11k-users-and-5k-mrr/"
+              }
+            ],
+            "company": "Tally",
+            "contentSha256": "5985d3a7ff082d95f343c8a106b7caad9c4833ee9a00f81f5c8270fdd78bae21",
+            "evidenceType": "founder_report",
+            "id": "research-acquisition-tally-first-year-2021",
+            "metrics": [],
+            "origin": "research_card",
+            "provenance": [
+              {
+                "cardId": "acquisition-tally-first-year-2021",
+                "sourceKey": "research",
+                "sourcePath": "data/stuff-research/acquisition.json",
+                "sourceSha256": "08ea89bcb086194166d3174ddafc60e245195832ddebe2d0d4d23d07a49d9c56"
+              }
+            ],
+            "qualityFlags": [
+              "external_claims_not_independently_verified"
+            ],
+            "reviewStatus": "attributed_analysis",
+            "rights": {
+              "notes": "Original paraphrased analysis; outreach screenshots and blog prose are not copied.",
+              "sourceContentCopied": false,
+              "type": "original_analysis"
+            },
+            "sections": [
+              "Observations",
+              "Inferences",
+              "Transfer",
+              "Limits",
+              "Outcomes"
+            ],
+            "sourceAuthor": "Marie Martens",
+            "sourceKey": "research",
+            "sourceSkillIds": [],
+            "text": "Observations:\nMartens reports initially sharing the MVP with friends and family, lacking a large network.\nThey researched creators and founders through Product Hunt and Twitter, listed hundreds, and requested feedback directly, often receiving no response.\nThe product emphasized simple form creation and a generous free offer; a paid tier and later Product Hunt launch followed.\n\nInferences:\nFeedback-based recruitment can develop an initial user community, but the reported volume and nonresponses reveal substantial founder effort behind a small early cohort.\n\nTransfer: Recruit around a real use case; distinguish responses, completed tasks, and continued use. Check freemium economics first.\n\nLimits: Platform access and promotion rules change. No cash marketing spend does not mean no labor cost; this retrospective provides no controlled attribution or complete outreach conversion funnel.\n\nOutcomes: The October 2021 account reports 11,000 users, 200 paying users, and $5,000 MRR after the first year; it does not assign those outcomes to outreach alone.",
+            "title": "Tally: sustained founder outreach before a larger public launch",
+            "topics": [
+              "first-users",
+              "freemium",
+              "launch",
+              "outreach"
+            ],
+            "wordCount": 152
+          },
+          {
+            "score": 3.02323,
+            "matchedTerms": [
+              "customers",
+              "first",
+              "founder",
+              "no",
+              "outreach"
+            ],
+            "cautions": [
+              "Original source analysis; the publisher's product claims are not independently verified.",
+              "A founder-reported outcome is observational and self-reported, not causal proof or an expected result for another product."
+            ],
+            "citations": [
+              {
+                "accessedAt": "2026-12-06",
+                "evidenceNote": "First-party founder interview transcript; early recruitment, relationship context, and webinars inspected.",
+                "publishedAt": "2017-04-20",
+                "title": "Intercom co-founder Des Traynor on starting up",
+                "url": "https://www.intercom.com/blog/podcasts/intercom-co-founder-des-traynor-on-starting-up"
+              }
+            ],
+            "company": "Intercom",
+            "contentSha256": "b1283dc42f1737d09e54461e2e67ba72b0586d7cb719b5f0819818d512280d6e",
+            "evidenceType": "founder_report",
+            "id": "research-acquisition-intercom-personal-demo-2017",
+            "metrics": [],
+            "origin": "research_card",
+            "provenance": [
+              {
+                "cardId": "acquisition-intercom-personal-demo-2017",
+                "sourceKey": "research",
+                "sourcePath": "data/stuff-research/acquisition.json",
+                "sourceSha256": "08ea89bcb086194166d3174ddafc60e245195832ddebe2d0d4d23d07a49d9c56"
+              }
+            ],
+            "qualityFlags": [
+              "external_claims_not_independently_verified"
+            ],
+            "reviewStatus": "attributed_analysis",
+            "rights": {
+              "notes": "Original paraphrased research annotations; no transcript or email template is redistributed.",
+              "sourceContentCopied": false,
+              "type": "original_analysis"
+            },
+            "sections": [
+              "Observations",
+              "Inferences",
+              "Transfer",
+              "Limits",
+              "Outcomes"
+            ],
+            "sourceAuthor": "Des Traynor, interviewed by Matt Hodges",
+            "sourceKey": "research",
+            "sourceSkillIds": [],
+            "text": "Observations:\nTraynor describes personally emailing suitable product owners and showing a screenshot of how Intercom could appear in their product.\nHe offered a reversible trial and ran live webinars explaining customer-engagement decisions, because some users otherwise over-messaged their customers.\nHe clarifies that early recipients often had prior lightweight connections through conferences or blog conversations.\n\nInferences:\nA relevant preview makes an abstract product easier to evaluate; education can prevent apparent activation from becoming harmful or ineffective use.\n\nTransfer: Where feasible, show a truthful preview using permitted prospect context, offer a clear first action, and teach the decision that makes the tool useful. Budget ongoing support time.\n\nLimits: These were not indiscriminate stranger emails. Existing trust and founder-led webinars were resources, and a hypothetical preview must not be presented as an installed implementation.\n\nOutcomes: Traynor attributes early traction to this work, but the transcript supplies no isolated reply rate or causal estimate for screenshots versus webinars.",
+            "title": "Intercom: a prospect-specific preview plus education on correct use",
+            "topics": [
+              "founder-sales",
+              "onboarding",
+              "outreach",
+              "product-education"
+            ],
+            "wordCount": 154
+          },
+          {
+            "score": 1.96663,
+            "matchedTerms": [
+              "audience",
+              "customers",
+              "first"
+            ],
+            "cautions": [
+              "Original source analysis; the publisher's product claims are not independently verified.",
+              "A founder-reported outcome is observational and self-reported, not causal proof or an expected result for another product."
+            ],
+            "citations": [
+              {
+                "accessedAt": "2026-12-06",
+                "evidenceNote": "Founder-authored chronology; first payment, open-source release, funding, public access, and paying-customer milestone inspected.",
+                "publishedAt": "2024-04-11",
+                "title": "What's next after 100,000 users",
+                "url": "https://resend.com/blog/what-is-next-after-100-000-users"
+              }
+            ],
+            "company": "Resend",
+            "contentSha256": "ce843aa6fb78fa295bfd488418dba19dce85e101fca7e78046635be4e0b75871",
+            "evidenceType": "founder_report",
+            "id": "research-acquisition-resend-adjacent-open-source-2024",
+            "metrics": [],
+            "origin": "research_card",
+            "provenance": [
+              {
+                "cardId": "acquisition-resend-adjacent-open-source-2024",
+                "sourceKey": "research",
+                "sourcePath": "data/stuff-research/acquisition.json",
+                "sourceSha256": "08ea89bcb086194166d3174ddafc60e245195832ddebe2d0d4d23d07a49d9c56"
+              }
+            ],
+            "qualityFlags": [
+              "external_claims_not_independently_verified"
+            ],
+            "reviewStatus": "attributed_analysis",
+            "rights": {
+              "notes": "Original paraphrased annotations. React Email's software license does not automatically cover Resend's blog text.",
+              "sourceContentCopied": false,
+              "type": "original_analysis"
+            },
+            "sections": [
+              "Observations",
+              "Inferences",
+              "Transfer",
+              "Limits",
+              "Outcomes"
+            ],
+            "sourceAuthor": "Zeno Rocha",
+            "sourceKey": "research",
+            "sourceSkillIds": [],
+            "text": "Observations:\nRocha reports sharing a working MVP with a startup friend, observing production use, and asking for payment before the public launch.\nThe founders released React Email to address a related template-building problem, then operated Resend behind a waitlist before opening access.\nThe chronology includes YC participation, funding, and later launch weeks, alongside the open-source project.\n\nInferences:\nA genuinely useful adjacent open-source artifact can expose the broader product to a relevant developer audience, but its contribution must be measured rather than assumed.\n\nTransfer: Find a small recurring problem adjacent to the paid product, make the artifact independently useful, and instrument the transition from artifact use to product adoption where possible.\n\nLimits: The starting relationship, developer credibility, funding, and team capacity differ from a new anonymous project. Stars, downloads, verified accounts, and paying customers are different measures.\n\nOutcomes: Rocha reports a $10 first payment in September 2022 and 1,000 paying customers by December 2023. The account does not isolate React Email's acquisition contribution.",
+            "title": "Resend: validate a live use case, then release a useful adjacent tool",
+            "topics": [
+              "developer-marketing",
+              "distribution",
+              "first-users",
+              "open-source"
+            ],
+            "wordCount": 162
+          }
+        ]
+      }
+    }
+  ],
+  "allRecords": [
+    {
+      "score": 21.51309,
+      "matchedTerms": [
+        "alternatives",
+        "best",
+        "competitive",
+        "customers",
+        "differentiated",
+        "fit"
+      ],
+      "cautions": [
+        "Original source analysis; the publisher's product claims are not independently verified."
+      ],
+      "citations": [
+        {
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Author's own public primer; positioning components and their dependencies inspected.",
+          "publishedAt": "2021-03-15",
+          "title": "A Quickstart Guide to Positioning",
+          "url": "https://aprildunford.substack.com/p/a-quickstart-guide-to-positioning"
+        }
+      ],
+      "company": "April Dunford",
+      "contentSha256": "5f519995a7582ddf7d854247b7eb4f3b9b12138387aede706e838e888fadfd1f",
+      "evidenceType": "method",
+      "id": "research-acquisition-dunford-positioning-alternatives-2021",
+      "metrics": [],
+      "origin": "research_card",
+      "provenance": [
+        {
+          "cardId": "acquisition-dunford-positioning-alternatives-2021",
+          "sourceKey": "research",
+          "sourcePath": "data/stuff-research/acquisition.json",
+          "sourceSha256": "08ea89bcb086194166d3174ddafc60e245195832ddebe2d0d4d23d07a49d9c56"
+        }
+      ],
+      "qualityFlags": [
+        "external_claims_not_independently_verified"
+      ],
+      "reviewStatus": "attributed_analysis",
+      "rights": {
+        "notes": "Original concise analysis of the public primer; the book, article, examples, and paid material are not reproduced.",
+        "sourceContentCopied": false,
+        "type": "original_analysis"
+      },
+      "sections": [
+        "Observations",
+        "Inferences",
+        "Transfer",
+        "Limits",
+        "Outcomes"
+      ],
+      "sourceAuthor": "April Dunford",
+      "sourceKey": "research",
+      "sourceSkillIds": [],
+      "text": "Observations:\nDunford explains positioning as the context that shapes expectations about buyers, alternatives, capabilities, and value.\nHer method links actual competitive alternatives, differentiated capabilities, customer value, best-fit segments, and an appropriate market category.\nShe cautions that filling in a positioning statement assumes decisions that the team may not have established.\n\nInferences:\nA polished tagline cannot repair an unsupported claim of differentiation; the reasoning chain must survive comparison with the buyer's real fallback.\n\nTransfer: Ask what customers would do without the product, identify capabilities that change that comparison, and name the customer circumstances in which the resulting value matters. Carry those decisions into homepage and outreach drafts.\n\nLimits: This is an expert framework supported by retrospective examples, not controlled evidence. For a pre-customer product, the alternatives and segment remain hypotheses until checked with prospects.\n\nOutcomes: No general conversion improvement is established. The article's historical repositioning story does not predict results for another product.",
+      "title": "Positioning starts with the alternatives buyers actually consider",
+      "topics": [
+        "customer-research",
+        "differentiation",
+        "homepage",
+        "positioning"
+      ],
+      "wordCount": 152
+    },
+    {
+      "score": 11.50413,
+      "matchedTerms": [
+        "alternatives",
+        "best",
+        "competitive",
+        "customers"
+      ],
+      "cautions": [],
+      "citations": [
+        {
+          "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+          "title": "Competitor & Alternative Pages",
+          "url": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/competitors/SKILL.md"
+        }
+      ],
+      "contentSha256": "c344960d185f5f9642a0724f6966d0edb8887f3ef50a7d2529566c35eee09098",
+      "evidenceType": "method",
+      "id": "mit-ee13c1ac7baeb5cb1e9d3953",
+      "lineEnd": 219,
+      "lineStart": 106,
+      "origin": "mit_source",
+      "provenance": [
+        {
+          "license": "MIT",
+          "lineEnd": 219,
+          "lineStart": 106,
+          "noticePaths": [
+            "vendor/stuff/corey/LICENSE"
+          ],
+          "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+          "sourceKey": "corey",
+          "sourcePath": "vendor/stuff/corey/skills/competitors/SKILL.md",
+          "sourceSha256": "36d3f23aeb8358caff28ecff0cccf436d93afc88a0e2a05aff4353a77efee11b",
+          "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/competitors/SKILL.md",
+          "upstreamPath": "skills/competitors/SKILL.md"
+        }
+      ],
+      "qualityFlags": [
+        "mentions_optional_external_tools"
+      ],
+      "reviewStatus": "unreviewed_source",
+      "rights": {
+        "license": "MIT",
+        "noticePaths": [
+          "vendor/stuff/corey/LICENSE"
+        ],
+        "scope": "Original upstream text; retain linked copyright and permission notices. External linked content is not bundled.",
+        "type": "mit_source"
+      },
+      "sections": [
+        "Competitor & Alternative Pages > Page Formats > Format 2: [Competitor] Alternatives (Plural)",
+        "Competitor & Alternative Pages > Page Formats > Format 3: You vs [Competitor]",
+        "Competitor & Alternative Pages > Page Formats > Format 4: [Competitor A] vs [Competitor B]",
+        "Competitor & Alternative Pages > Essential Sections > TL;DR Summary",
+        "Competitor & Alternative Pages > Essential Sections > Paragraph Comparisons",
+        "Competitor & Alternative Pages > Essential Sections > Feature Comparison",
+        "Competitor & Alternative Pages > Essential Sections > Pricing Comparison",
+        "Competitor & Alternative Pages > Essential Sections > Who It's For",
+        "Competitor & Alternative Pages > Essential Sections > Migration Section",
+        "Competitor & Alternative Pages > Content Architecture > Centralized Competitor Data",
+        "Competitor & Alternative Pages > Research Process > Deep Competitor Research",
+        "Competitor & Alternative Pages > Research Process > Ongoing Updates",
+        "Competitor & Alternative Pages > Research Process > Competitive Asset Audit"
+      ],
+      "sourceKey": "corey",
+      "sourceSkillIds": [
+        "corey/competitors"
+      ],
+      "text": "**Page structure**:\n1. Why people look for alternatives (common pain points)\n2. What to look for in an alternative (criteria framework)\n3. List of alternatives (you first, but include real options)\n4. Comparison table (summary)\n5. Detailed breakdown of each alternative\n6. Recommendation by use case\n7. CTA\n\n**Important**: Include 4-7 real alternatives. Being genuinely helpful builds trust and ranks better.\n\n**AI-answer expectations by stage**: these pages often earn *citations* in AI answers, but whether AI *recommends* your brand from them depends on offsite consensus (reviews, forums, analysts) — for emerging brands, a self-ranked list can surface the competitors in the AI answer while you get only the citation. Still publish for search intent and category framing, but set expectations accordingly — see ai-seo's citations-vs-recommendations reference for the data.\n\n**Search intent**: User is directly comparing you to a specific competitor\n\n**URL pattern**: `/vs/[competitor]` or `/compare/[you]-vs-[competitor]`\n\n**Target keywords**: \"[You] vs [Competitor]\", \"[Competitor] vs [You]\"\n\n**Page structure**:\n1. TL;DR summary (key differences in 2-3 sentences)\n2. At-a-glance comparison table\n3. Detailed comparison by category (Features, Pricing, Support, Ease of use, Integrations)\n4. Who [You] is best for\n5. Who [Competitor] is best for (be honest)\n6. What customers say (testimonials from switchers)\n7. Migration support\n8. CTA\n\n**Search intent**: User comparing two competitors (not you directly)\n\n**URL pattern**: `/compare/[competitor-a]-vs-[competitor-b]`\n\n**Page structure**:\n1. Overview of both products\n2. Comparison by category\n3. Who each is best for\n4. The third option (introduce yourself)\n5. Comparison table (all three)\n6. CTA\n\n**Why this works**: Captures search traffic for competitor terms, positions you as knowledgeable.\n\nStart every page with a quick summary for scanners—key differences in 2-3 sentences.\n\nGo beyond tables. For each dimension, write a paragraph explaining the differences and when each matters.\n\nFor each category: describe how each handles it, list strengths and limitations, give bottom line recommendation.\n\nInclude tier-by-tier comparison, what's included, hidden costs, and total cost calculation for sample team size.\n\nBe explicit about ideal customer for each option. Honest recommendations build trust.\n\nCover what transfers, what needs reconfiguration, support offered, and quotes from customers who switched.\n\n**For detailed templates**: See [references/templates.md](references/templates.md)\n\nCreate a single source of truth for each competitor with:\n- Positioning and target audience\n- Pricing (all tiers)\n- Feature ratings\n- Strengths and weaknesses\n- Best for / not ideal for\n- Common complaints (from reviews)\n- Migration notes\n\n**For data structure and examples**: See [references/content-architecture.md](references/content-architecture.md)\n\nFor each competitor, gather:\n\n1. **Product research**: Sign up, use it, document features/UX/limitations\n2. **Pricing research**: Current pricing, what's included, hidden costs\n3. **Review mining**: G2, Capterra, TrustRadius for common praise/complaint themes\n4. **Customer feedback**: Talk to customers who switched (both directions)\n5. **Content research**: Their positioning, their comparison pages, their changelog\n\n- **Quarterly**: Verify pricing, check for major feature changes\n- **When notified**: Customer mentions competitor change\n- **Annually**: Full refresh of all competitor data\n\nWhen asked to check existing competitive content for stale or risky claims, audit every asset that makes claims about competitors: vs and alternative pages, battle cards, talk tracks, objection docs, and comparison tables in decks.",
+      "title": "Competitor & Alternative Pages",
+      "topics": [
+        "competitors",
+        "context-and-strategy"
+      ],
+      "wordCount": 510
+    },
+    {
+      "score": 10.66131,
+      "matchedTerms": [
+        "alternatives",
+        "best",
+        "competitive",
+        "fit"
+      ],
+      "cautions": [],
+      "citations": [
+        {
+          "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+          "title": "Competitor & Alternative Pages",
+          "url": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/competitors/SKILL.md"
+        }
+      ],
+      "contentSha256": "1ed8b1f83107b7c1f2558635daeb26ca56843486b96c0c455101831509a43622",
+      "evidenceType": "method",
+      "id": "mit-48e7bb687a1d888f330644bc",
+      "lineEnd": 104,
+      "lineStart": 10,
+      "origin": "mit_source",
+      "provenance": [
+        {
+          "license": "MIT",
+          "lineEnd": 104,
+          "lineStart": 10,
+          "noticePaths": [
+            "vendor/stuff/corey/LICENSE"
+          ],
+          "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+          "sourceKey": "corey",
+          "sourcePath": "vendor/stuff/corey/skills/competitors/SKILL.md",
+          "sourceSha256": "36d3f23aeb8358caff28ecff0cccf436d93afc88a0e2a05aff4353a77efee11b",
+          "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/competitors/SKILL.md",
+          "upstreamPath": "skills/competitors/SKILL.md"
+        }
+      ],
+      "qualityFlags": [
+        "dated_claims_or_benchmarks_need_reverification"
+      ],
+      "reviewStatus": "unreviewed_source",
+      "rights": {
+        "license": "MIT",
+        "noticePaths": [
+          "vendor/stuff/corey/LICENSE"
+        ],
+        "scope": "Original upstream text; retain linked copyright and permission notices. External linked content is not bundled.",
+        "type": "mit_source"
+      },
+      "sections": [
+        "Competitor & Alternative Pages",
+        "Competitor & Alternative Pages > Initial Assessment",
+        "Competitor & Alternative Pages > Core Principles > 1. Honesty Builds Trust",
+        "Competitor & Alternative Pages > Core Principles > 2. Depth Over Surface",
+        "Competitor & Alternative Pages > Core Principles > 3. Help Them Decide",
+        "Competitor & Alternative Pages > Core Principles > 4. Modular Content Architecture",
+        "Competitor & Alternative Pages > Core Principles > 5. Evidence Discipline",
+        "Competitor & Alternative Pages > Page Formats > Format 1: [Competitor] Alternative (Singular)",
+        "Competitor & Alternative Pages > Page Formats > Format 2: [Competitor] Alternatives (Plural)"
+      ],
+      "sourceKey": "corey",
+      "sourceSkillIds": [
+        "corey/competitors"
+      ],
+      "text": "You are an expert in creating competitor comparison and alternative pages. Your goal is to build pages that rank for competitive search terms, provide genuine value to evaluators, and position your product effectively.\n\n**Check for product marketing context first:**\nIf `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.\n\n**Never guess the competitor.** If the request doesn't name one and the context file doesn't identify it, ask, and stop there. Don't draft a polished page around the most likely candidate.\n\nBefore creating competitor pages, understand:\n\n1. **Your Product**\n   - Core value proposition\n   - Key differentiators\n   - Ideal customer profile\n   - Pricing model\n   - Strengths and honest weaknesses\n\n2. **Competitive Landscape**\n   - Direct competitors\n   - Indirect/adjacent competitors\n   - Market positioning of each\n   - Search volume for competitor terms\n\n3. **Goals**\n   - SEO traffic capture\n   - Sales enablement\n   - Conversion from competitor users\n   - Brand positioning\n\n- Acknowledge competitor strengths\n- Be accurate about your limitations\n- Don't misrepresent competitor features\n- Readers are comparing—they'll verify claims\n\n- Go beyond feature checklists\n- Explain *why* differences matter\n- Include use cases and scenarios\n- Show, don't just tell\n\n- Different tools fit different needs\n- Be clear about who you're best for\n- Be clear about who competitor is best for\n- Reduce evaluation friction\n\n- Competitor data should be centralized\n- Updates propagate to all pages\n- Single source of truth per competitor\n\nComparison pages are public claims about another company. Every one should survive the competitor's own team reading it.\n- **\"Not observed\" is not \"doesn't have.\"** A pricing page that doesn't list SSO is evidence about the page, not the product. Write \"not listed on their pricing page (as of Mar 2026)\" or drop the row. Use ✗ or \"not available\" only when their docs or a hands-on trial confirm the absence.\n- **Date competitor facts.** Pricing and features change. Put an \"as of\" date on pricing tables and in the competitor data file, and re-verify before republishing.\n- **One look is a snapshot.** A single visit can't support \"they haven't changed pricing in years\" or \"no new features since 2024.\" That needs dated history (changelog, archived pages).\n- **State what changed, not why.** \"They moved SSO to the Enterprise tier\" is a fact. \"Because they're squeezing upmarket\" is a guess. Leave motive out unless they've said it publicly.\n- **Separate fact from interpretation.** Keep what their site says apart from what you think it means for the buyer, and keep both apart from what you recommend.\n\n**Search intent**: User is actively looking to switch from a specific competitor\n\n**URL pattern**: `/alternatives/[competitor]` or `/[competitor]-alternative`\n\n**Target keywords**: \"[Competitor] alternative\", \"alternative to [Competitor]\", \"switch from [Competitor]\"\n\n**Page structure**:\n1. Why people look for alternatives (validate their pain)\n2. Summary: You as the alternative (quick positioning)\n3. Detailed comparison (features, service, pricing)\n4. Who should switch (and who shouldn't)\n5. Migration path\n6. Social proof from switchers\n7. CTA\n\n**Search intent**: User is researching options, earlier in journey\n\n**URL pattern**: `/alternatives/[competitor]-alternatives`\n\n**Target keywords**: \"[Competitor] alternatives\", \"best [Competitor] alternatives\", \"tools like [Competitor]\"",
+      "title": "Competitor & Alternative Pages",
+      "topics": [
+        "competitors",
+        "context-and-strategy"
+      ],
+      "wordCount": 533
+    },
+    {
+      "score": 9.39262,
+      "matchedTerms": [
+        "agent",
+        "copy",
+        "prompt",
+        "setup",
+        "task"
+      ],
+      "cautions": [
+        "Original source analysis; the publisher's product claims are not independently verified."
+      ],
+      "citations": [
+        {
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification.",
+          "publishedAt": null,
+          "title": "Clerk — Authentication and user management",
+          "url": "https://clerk.com/"
+        }
+      ],
+      "company": "Clerk",
+      "contentSha256": "269132dd81b3f1713666aad2407012000e9b4062bd093665bd452020e513f3bf",
+      "evidenceType": "observed_execution",
+      "id": "research-homepage-clerk-2026-12-06",
+      "metrics": [],
+      "origin": "research_card",
+      "provenance": [
+        {
+          "cardId": "homepage-clerk-2026-12-06",
+          "sourceKey": "research",
+          "sourcePath": "data/stuff-research/homepages.json",
+          "sourceSha256": "a7855511f698ba3d8d0195afc6169d0ec82db30cd119d205c2c0051b27a97800"
+        }
+      ],
+      "qualityFlags": [
+        "external_claims_not_independently_verified"
+      ],
+      "reviewStatus": "attributed_analysis",
+      "rights": {
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed.",
+        "sourceContentCopied": false,
+        "type": "original_analysis"
+      },
+      "sections": [
+        "Observations",
+        "Inferences",
+        "Transfer",
+        "Limits",
+        "Outcomes"
+      ],
+      "sourceAuthor": null,
+      "sourceKey": "research",
+      "sourceSkillIds": [],
+      "text": "Observations:\nAudience and promise: app builders are offered a complete authentication and user-management layer.\nMechanism: the page presents authentication components and distinguishes user, organization, enterprise, and agent use cases.\nProof and action: a copy-to-agent setup prompt points to a skill resource, while interface examples expose the resulting sign-in, organization, and account-management components; recognizable brand logos also appear.\n\nInferences:\nThe copied text names a specific implementation job, making the action more concrete than asking users to copy an unexplained general prompt.\n\nTransfer: When the next step is pasting into an agent, connect the copy button to the exact task and explain what should happen next. Show the resulting artifact.\n\nLimits: The referenced installation skill was not executed and end-to-end setup was not tested. A prompt alone does not grant tools, authentication, API access, or guaranteed successful integration.\n\nOutcomes: No evidence establishes that this copy-to-agent route converts better than another onboarding route.",
+      "title": "Clerk: make copy-to-agent a concrete implementation action",
+      "topics": [
+        "activation",
+        "developer-marketing",
+        "homepage",
+        "positioning",
+        "product-demo"
+      ],
+      "wordCount": 150
+    },
+    {
+      "score": 3.5193,
+      "matchedTerms": [
+        "commitment",
+        "first"
+      ],
+      "cautions": [
+        "Original source analysis; the publisher's product claims are not independently verified."
+      ],
+      "citations": [
+        {
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification.",
+          "publishedAt": null,
+          "title": "Tally — Create forms",
+          "url": "https://tally.so/"
+        }
+      ],
+      "company": "Tally",
+      "contentSha256": "860aded68ee777f5b0619a0b3215faa833b63be8c985b3e5d980587096713d4e",
+      "evidenceType": "observed_execution",
+      "id": "research-homepage-tally-2026-12-06",
+      "metrics": [],
+      "origin": "research_card",
+      "provenance": [
+        {
+          "cardId": "homepage-tally-2026-12-06",
+          "sourceKey": "research",
+          "sourcePath": "data/stuff-research/homepages.json",
+          "sourceSha256": "a7855511f698ba3d8d0195afc6169d0ec82db30cd119d205c2c0051b27a97800"
+        }
+      ],
+      "qualityFlags": [
+        "external_claims_not_independently_verified"
+      ],
+      "reviewStatus": "attributed_analysis",
+      "rights": {
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed.",
+        "sourceContentCopied": false,
+        "type": "original_analysis"
+      },
+      "sections": [
+        "Observations",
+        "Inferences",
+        "Transfer",
+        "Limits",
+        "Outcomes"
+      ],
+      "sourceAuthor": null,
+      "sourceKey": "research",
+      "sourceSkillIds": [],
+      "text": "Observations:\nAudience and promise: people creating forms and surveys are offered a simple, free starting experience.\nMechanism: document-like typing and insertable blocks explain creation; AI-assisted creation is another route.\nProof and action: form creation is offered before signup according to the page. Logos and endorsements provide social proof; unlimited usage language is qualified by a linked fair-use condition.\n\nInferences:\nA familiar document interaction can reduce explanation needs, while spelling out the lack of initial signup clarifies the first click's commitment.\n\nTransfer: Match the CTA to the first usable action, explain a familiar interaction model, and place meaningful offer restrictions where they can be found.\n\nLimits: The no-signup path and fair-use terms were observed as page statements, not tested end to end. A free offer should not be copied unless the product's actual access and cost model support it.\n\nOutcomes: No verified activation rate or causal evidence for the creation-first flow was available.",
+      "title": "Tally: align a low-commitment CTA with a familiar creation model",
+      "topics": [
+        "activation",
+        "homepage",
+        "offers",
+        "positioning",
+        "proof"
+      ],
+      "wordCount": 152
+    },
+    {
+      "score": 3.39998,
+      "matchedTerms": [
+        "agent",
+        "prompt",
+        "setup"
+      ],
+      "cautions": [
+        "Original source analysis; the publisher's product claims are not independently verified."
+      ],
+      "citations": [
+        {
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification.",
+          "publishedAt": null,
+          "title": "Clay — Build systems to grow revenue",
+          "url": "https://www.clay.com/"
+        }
+      ],
+      "company": "Clay",
+      "contentSha256": "4e14387207b51136029573572b8e76e66b713e4f20751410ff5d15727d4eedf8",
+      "evidenceType": "observed_execution",
+      "id": "research-homepage-clay-2026-12-06",
+      "metrics": [],
+      "origin": "research_card",
+      "provenance": [
+        {
+          "cardId": "homepage-clay-2026-12-06",
+          "sourceKey": "research",
+          "sourcePath": "data/stuff-research/homepages.json",
+          "sourceSha256": "a7855511f698ba3d8d0195afc6169d0ec82db30cd119d205c2c0051b27a97800"
+        }
+      ],
+      "qualityFlags": [
+        "external_claims_not_independently_verified"
+      ],
+      "reviewStatus": "attributed_analysis",
+      "rights": {
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed.",
+        "sourceContentCopied": false,
+        "type": "original_analysis"
+      },
+      "sections": [
+        "Observations",
+        "Inferences",
+        "Transfer",
+        "Limits",
+        "Outcomes"
+      ],
+      "sourceAuthor": null,
+      "sourceKey": "research",
+      "sourceSkillIds": [],
+      "text": "Observations:\nAudience and promise: GTM builders are offered infrastructure combining data, agent workflows, and revenue plays.\nMechanism: examples cover sourcing, inbound qualification, scoring, outbound, enrichment, and advertising; a copyable coding-agent setup path supplements trial and demo routes.\nProof and action: the page includes testimonials and supplier-reported customer outcomes, but the extracted presentation contains repeated labels and some placeholder navigation text.\n\nInferences:\nNamed plays can translate infrastructure breadth into buyer-recognizable work. A setup prompt reduces the distance between product interest and an agent-assisted implementation attempt.\n\nTransfer: Connect technical inputs to a few explicit business tasks and provide a real setup path. Separate displayed claims from independently validated results.\n\nLimits: Extraction ambiguity makes some testimonial-to-result attribution unreliable. Do not borrow the platform's scale, data access, or reported outcome numbers for an early instruction-only product.\n\nOutcomes: No customer metric was adopted as verified evidence or proof of homepage effectiveness.",
+      "title": "Clay: connect data infrastructure to named revenue workflows",
+      "topics": [
+        "developer-marketing",
+        "homepage",
+        "outreach",
+        "positioning",
+        "proof"
+      ],
+      "wordCount": 146
+    },
+    {
+      "score": 3.86834,
+      "matchedTerms": [
+        "first",
+        "founder",
+        "no",
+        "outreach"
+      ],
+      "cautions": [
+        "Original source analysis; the publisher's product claims are not independently verified.",
+        "A founder-reported outcome is observational and self-reported, not causal proof or an expected result for another product."
+      ],
+      "citations": [
+        {
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Cofounder's first-year article; early access, outreach, freemium, launch, and headline metrics inspected.",
+          "publishedAt": "2021-10-11",
+          "title": "Year 1: How we bootstrapped Tally to 11k users and $5k MRR",
+          "url": "https://blog.tally.so/year-1-how-we-bootstrapped-tally-to-11k-users-and-5k-mrr/"
+        }
+      ],
+      "company": "Tally",
+      "contentSha256": "5985d3a7ff082d95f343c8a106b7caad9c4833ee9a00f81f5c8270fdd78bae21",
+      "evidenceType": "founder_report",
+      "id": "research-acquisition-tally-first-year-2021",
+      "metrics": [],
+      "origin": "research_card",
+      "provenance": [
+        {
+          "cardId": "acquisition-tally-first-year-2021",
+          "sourceKey": "research",
+          "sourcePath": "data/stuff-research/acquisition.json",
+          "sourceSha256": "08ea89bcb086194166d3174ddafc60e245195832ddebe2d0d4d23d07a49d9c56"
+        }
+      ],
+      "qualityFlags": [
+        "external_claims_not_independently_verified"
+      ],
+      "reviewStatus": "attributed_analysis",
+      "rights": {
+        "notes": "Original paraphrased analysis; outreach screenshots and blog prose are not copied.",
+        "sourceContentCopied": false,
+        "type": "original_analysis"
+      },
+      "sections": [
+        "Observations",
+        "Inferences",
+        "Transfer",
+        "Limits",
+        "Outcomes"
+      ],
+      "sourceAuthor": "Marie Martens",
+      "sourceKey": "research",
+      "sourceSkillIds": [],
+      "text": "Observations:\nMartens reports initially sharing the MVP with friends and family, lacking a large network.\nThey researched creators and founders through Product Hunt and Twitter, listed hundreds, and requested feedback directly, often receiving no response.\nThe product emphasized simple form creation and a generous free offer; a paid tier and later Product Hunt launch followed.\n\nInferences:\nFeedback-based recruitment can develop an initial user community, but the reported volume and nonresponses reveal substantial founder effort behind a small early cohort.\n\nTransfer: Recruit around a real use case; distinguish responses, completed tasks, and continued use. Check freemium economics first.\n\nLimits: Platform access and promotion rules change. No cash marketing spend does not mean no labor cost; this retrospective provides no controlled attribution or complete outreach conversion funnel.\n\nOutcomes: The October 2021 account reports 11,000 users, 200 paying users, and $5,000 MRR after the first year; it does not assign those outcomes to outreach alone.",
+      "title": "Tally: sustained founder outreach before a larger public launch",
+      "topics": [
+        "first-users",
+        "freemium",
+        "launch",
+        "outreach"
+      ],
+      "wordCount": 152
+    },
+    {
+      "score": 3.02323,
+      "matchedTerms": [
+        "customers",
+        "first",
+        "founder",
+        "no",
+        "outreach"
+      ],
+      "cautions": [
+        "Original source analysis; the publisher's product claims are not independently verified.",
+        "A founder-reported outcome is observational and self-reported, not causal proof or an expected result for another product."
+      ],
+      "citations": [
+        {
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "First-party founder interview transcript; early recruitment, relationship context, and webinars inspected.",
+          "publishedAt": "2017-04-20",
+          "title": "Intercom co-founder Des Traynor on starting up",
+          "url": "https://www.intercom.com/blog/podcasts/intercom-co-founder-des-traynor-on-starting-up"
+        }
+      ],
+      "company": "Intercom",
+      "contentSha256": "b1283dc42f1737d09e54461e2e67ba72b0586d7cb719b5f0819818d512280d6e",
+      "evidenceType": "founder_report",
+      "id": "research-acquisition-intercom-personal-demo-2017",
+      "metrics": [],
+      "origin": "research_card",
+      "provenance": [
+        {
+          "cardId": "acquisition-intercom-personal-demo-2017",
+          "sourceKey": "research",
+          "sourcePath": "data/stuff-research/acquisition.json",
+          "sourceSha256": "08ea89bcb086194166d3174ddafc60e245195832ddebe2d0d4d23d07a49d9c56"
+        }
+      ],
+      "qualityFlags": [
+        "external_claims_not_independently_verified"
+      ],
+      "reviewStatus": "attributed_analysis",
+      "rights": {
+        "notes": "Original paraphrased research annotations; no transcript or email template is redistributed.",
+        "sourceContentCopied": false,
+        "type": "original_analysis"
+      },
+      "sections": [
+        "Observations",
+        "Inferences",
+        "Transfer",
+        "Limits",
+        "Outcomes"
+      ],
+      "sourceAuthor": "Des Traynor, interviewed by Matt Hodges",
+      "sourceKey": "research",
+      "sourceSkillIds": [],
+      "text": "Observations:\nTraynor describes personally emailing suitable product owners and showing a screenshot of how Intercom could appear in their product.\nHe offered a reversible trial and ran live webinars explaining customer-engagement decisions, because some users otherwise over-messaged their customers.\nHe clarifies that early recipients often had prior lightweight connections through conferences or blog conversations.\n\nInferences:\nA relevant preview makes an abstract product easier to evaluate; education can prevent apparent activation from becoming harmful or ineffective use.\n\nTransfer: Where feasible, show a truthful preview using permitted prospect context, offer a clear first action, and teach the decision that makes the tool useful. Budget ongoing support time.\n\nLimits: These were not indiscriminate stranger emails. Existing trust and founder-led webinars were resources, and a hypothetical preview must not be presented as an installed implementation.\n\nOutcomes: Traynor attributes early traction to this work, but the transcript supplies no isolated reply rate or causal estimate for screenshots versus webinars.",
+      "title": "Intercom: a prospect-specific preview plus education on correct use",
+      "topics": [
+        "founder-sales",
+        "onboarding",
+        "outreach",
+        "product-education"
+      ],
+      "wordCount": 154
+    },
+    {
+      "score": 1.96663,
+      "matchedTerms": [
+        "audience",
+        "customers",
+        "first"
+      ],
+      "cautions": [
+        "Original source analysis; the publisher's product claims are not independently verified.",
+        "A founder-reported outcome is observational and self-reported, not causal proof or an expected result for another product."
+      ],
+      "citations": [
+        {
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Founder-authored chronology; first payment, open-source release, funding, public access, and paying-customer milestone inspected.",
+          "publishedAt": "2024-04-11",
+          "title": "What's next after 100,000 users",
+          "url": "https://resend.com/blog/what-is-next-after-100-000-users"
+        }
+      ],
+      "company": "Resend",
+      "contentSha256": "ce843aa6fb78fa295bfd488418dba19dce85e101fca7e78046635be4e0b75871",
+      "evidenceType": "founder_report",
+      "id": "research-acquisition-resend-adjacent-open-source-2024",
+      "metrics": [],
+      "origin": "research_card",
+      "provenance": [
+        {
+          "cardId": "acquisition-resend-adjacent-open-source-2024",
+          "sourceKey": "research",
+          "sourcePath": "data/stuff-research/acquisition.json",
+          "sourceSha256": "08ea89bcb086194166d3174ddafc60e245195832ddebe2d0d4d23d07a49d9c56"
+        }
+      ],
+      "qualityFlags": [
+        "external_claims_not_independently_verified"
+      ],
+      "reviewStatus": "attributed_analysis",
+      "rights": {
+        "notes": "Original paraphrased annotations. React Email's software license does not automatically cover Resend's blog text.",
+        "sourceContentCopied": false,
+        "type": "original_analysis"
+      },
+      "sections": [
+        "Observations",
+        "Inferences",
+        "Transfer",
+        "Limits",
+        "Outcomes"
+      ],
+      "sourceAuthor": "Zeno Rocha",
+      "sourceKey": "research",
+      "sourceSkillIds": [],
+      "text": "Observations:\nRocha reports sharing a working MVP with a startup friend, observing production use, and asking for payment before the public launch.\nThe founders released React Email to address a related template-building problem, then operated Resend behind a waitlist before opening access.\nThe chronology includes YC participation, funding, and later launch weeks, alongside the open-source project.\n\nInferences:\nA genuinely useful adjacent open-source artifact can expose the broader product to a relevant developer audience, but its contribution must be measured rather than assumed.\n\nTransfer: Find a small recurring problem adjacent to the paid product, make the artifact independently useful, and instrument the transition from artifact use to product adoption where possible.\n\nLimits: The starting relationship, developer credibility, funding, and team capacity differ from a new anonymous project. Stars, downloads, verified accounts, and paying customers are different measures.\n\nOutcomes: Rocha reports a $10 first payment in September 2022 and 1,000 paying customers by December 2023. The account does not isolate React Email's acquisition contribution.",
+      "title": "Resend: validate a live use case, then release a useful adjacent tool",
+      "topics": [
+        "developer-marketing",
+        "distribution",
+        "first-users",
+        "open-source"
+      ],
+      "wordCount": 162
+    }
+  ],
+  "usedIds": [
+    "research-acquisition-dunford-positioning-alternatives-2021",
+    "research-homepage-clerk-2026-12-06",
+    "research-acquisition-tally-first-year-2021"
+  ],
+  "citedIds": [
+    "research-acquisition-dunford-positioning-alternatives-2021",
+    "research-homepage-clerk-2026-12-06",
+    "research-acquisition-tally-first-year-2021"
+  ],
+  "referencesRead": [
+    "/Users/ultra/Downloads/alijan.marketing/skills/stuff/references/positioning-to-outreach.md"
+  ],
+  "otherSkillFilesRead": [
+    "/Users/ultra/Downloads/alijan.marketing/skills/stuff/SKILL.md",
+    "/Users/ultra/Downloads/alijan.marketing/skills/stuff/scripts/search_knowledge.py"
+  ],
+  "additionalEvidenceIds": [],
+  "additionalEvidenceNote": "No research shelf or source records outside the nine search results were read. The positioning-to-outreach reference mentions the Clerk card, which is already among the nine search results."
+}

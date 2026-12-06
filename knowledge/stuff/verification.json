@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-06",
+  "counts": {
+    "sourceFilesConsidered": 534,
+    "marketingDocuments": 197,
+    "excludedFiles": 337,
+    "sourceChunksBeforeDeduplication": 553,
+    "exactDuplicateChunksMerged": 0,
+    "researchCards": 28,
+    "chunks": 581,
+    "words": 254357,
+    "quarantinedChunks": 2
+  },
+  "retrievalChecks": [
+    {
+      "query": "copy agent prompt",
+      "filters": {
+        "evidence": "observed_execution"
+      },
+      "returnedIds": [
+        "research-homepage-clerk-2026-12-06",
+        "research-homepage-clay-2026-12-06",
+        "research-homepage-framer-2026-12-06"
+      ]
+    },
+    {
+      "query": "positioning alternatives capabilities value buyer",
+      "filters": {
+        "origin": "research_card",
+        "evidence": "method"
+      },
+      "returnedIds": [
+        "research-acquisition-dunford-positioning-alternatives-2021",
+        "research-acquisition-stripe-landing-copy-method"
+      ]
+    },
+    {
+      "query": "first customers manual outreach existing network",
+      "filters": {
+        "evidence": "founder_report"
+      },
+      "returnedIds": [
+        "research-acquisition-tally-first-year-2021",
+        "research-acquisition-intercom-personal-demo-2017",
+        "research-acquisition-zapier-specific-pain-interview"
+      ]
+    }
+  ],
+  "activePasteUnchanged": true,
+  "activePasteSha256": "1c40ca066e5be6289e541693573e06231dbf0a9371cf897aa7dafc0a7a8c4376",
+  "modelWeightsTrained": false,
+  "corpusSha256": "d6368939bb0d00892aee0400138f9c727f63f0955ee8aeecdaf0a8e0d8dbf687",
+  "researchRights": "Original short analysis with source attribution; full external page bodies not copied.",
+  "knownErrorChunksExcludedByDefault": 2,
+  "verificationScope": "Historical data-preparation checks before the v0.2 skill integration; activePasteUnchanged applies to that snapshot."
+}

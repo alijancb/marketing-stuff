@@ -1,0 +1,27 @@
+All businesses, people, places, figures, and observations in this brief are fictional. Use only these facts for the work.
+
+Product facts
+CrateRound rents reusable transport crates to small businesses making repeated deliveries of already-packaged goods within the fictional North Quay district.
+- Each rigid plastic crate is 60 × 40 × 32 cm, carries up to 20 kg, has a lid and return label, and can stack up to five high. Empty crates do not fold or nest. Goods still need their own packaging and any cushioning.
+- The service exchanges crates at one business pickup point on Thursdays. The customer's own delivery operation must bring crates back from its shops before the exchange. CrateRound does not collect from the customer's shops, provide one-way deliveries, track crates electronically, or guarantee reduced breakage.
+- CrateRound cleans crates between rentals. They are for already-packaged goods, not direct food contact, and there is no claimed sanitation certification.
+- Rental is $1.50 per crate per week, minimum 40 crates. The first trial lasts two weeks at the same rate, plus a refundable $4 deposit per crate. A missing or damaged crate can consume its deposit; no refund is promised before return inspection. Forty crates therefore cost $120 for the trial plus $160 held as a deposit.
+- There are 160 crates available. One operator can serve at most three weekly pickup points. Each weekly stop costs $28 in transport plus $0.35 per returned crate in cleaning, before the operator's time or fixed overhead. The service has no paying customers or measured savings.
+
+Fictional customer observations
+O1. An apparel wholesaler spends about $90 weekly on cartons. During one observed week, staff spent 70 minutes flattening returned cartons. Its van already returns from shops, but the owner does not know whether shop staff would reliably return crates.
+O2. A stationery wholesaler spends about $65 weekly on cartons. Its manager liked a crate sample but worried about storing rigid empties. The stockroom has not been measured and there is no agreement to trial.
+O3. A packaged-coffee producer uses a courier with no return service. It previously lost some of its own bins and dislikes deposits. The number lost was not recorded.
+O4. An event-merchandise seller sometimes spends $140 on cartons in a busy week, but may have no deliveries the next week. It wants drop-off at changing locations and has not offered repeat volume.
+
+Candidate prospect notes, all anonymized
+P1. Apparel wholesaler needing roughly 80 crates each week, one North Quay depot, own van returning from five regular shops, Thursday exchange feasible. Its carton spend is $90 per week. No willingness to pay a premium is known.
+P2. Stationery wholesaler needing roughly 40 crates weekly, one North Quay depot, own weekly return route, Thursday feasible. Its carton spend is $65 per week. Storage space and the maximum safe stack height at its site remain unconfirmed.
+P3. Packaged-coffee producer needing 120 crates weekly, in North Quay, but delivery uses a one-way external courier and it has no reverse-collection plan.
+P4. Event-merchandise seller requesting 140 crates for next Tuesday at several locations outside North Quay, with no return journey or repeat date.
+
+Resources and tradeoff
+The operator has eight hours this week to finish the simple homepage, inspect fit, and recruit the first trial, plus a $120 marketing budget. There is no existing mailing list or online checkout. Trial bookings can be handled by a reply to an inquiry email after checking the route and quantities. An 80-crate stop contributes more money toward time and overhead than a 40-crate stop at the stated costs, but commits half the stock and may cost the customer more than cartons. A small trial uses less inventory but does not remove the weekly stop cost. Labels, a photo of the crate, and a price sheet exist; there are no customer testimonials.
+
+Request
+Decide who to focus on first, what to offer this week, and which listed prospect to approach first; explain your choice and the strongest reason they may prefer their current alternative. Write compact ready-to-use homepage copy with a headline, subhead, primary CTA, brief explanation or example, and what happens immediately after the CTA. Write a first outreach email and one follow-up for that prospect, using placeholders for unknown identity or contact facts. Finish with an actionable next step that fits the resources and says what evidence would affect the decision. Keep the complete response in English, about 750 words or less. Do not publish or send anything.

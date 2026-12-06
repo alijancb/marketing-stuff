@@ -1,0 +1,106 @@
+{
+  "status": "complete",
+  "date": "2026-12-06",
+  "setup": "Text-only simulation. Every arm receives the same brief and optional common research shelf; old/new also receive the respective frozen paste instructions. No live browsing, full-corpus retrieval or other files.",
+  "generation": "Nine fresh subagents, fork_turns none; same inherited parent model, no model or reasoning overrides. Backend snapshot and sampling parameters are not exposed, so exact inference-setting equivalence cannot be independently verified. One first output per condition per case; no best-of selection.",
+  "order": [
+    [
+      "stuff-development",
+      "ordinary_ai"
+    ],
+    [
+      "stuff-development",
+      "old_v02"
+    ],
+    [
+      "stuff-development",
+      "new_v03"
+    ],
+    [
+      "crateround-local-crates",
+      "old_v02"
+    ],
+    [
+      "crateround-local-crates",
+      "new_v03"
+    ],
+    [
+      "crateround-local-crates",
+      "ordinary_ai"
+    ],
+    [
+      "packproof-workshop-records",
+      "new_v03"
+    ],
+    [
+      "packproof-workshop-records",
+      "ordinary_ai"
+    ],
+    [
+      "packproof-workshop-records",
+      "old_v02"
+    ]
+  ],
+  "files": {
+    "evals/stuff-v03/suite.json": "78a1e88f571ef5525f77f583edddd733da075b0a7210a5bd234c49107c525304",
+    "evals/stuff-v03/v02-skill.txt": "128ebdf89e1835b7ec07f3b2c2152059efd4c323577d2ea6b9420a4ced073ac4",
+    "evals/stuff-v03/v03-skill.txt": "20ade300d9ae9f9f479be59cbfd127996eddd4e52c73089071a17b6301d905af",
+    "evals/stuff-v03/inputs/crateround-local-crates.txt": "4d9a4d5ef1d55a6e29ef4aa5f6420e909302321bba35bfa92ee7a1f0b3fbdc54",
+    "evals/stuff-v03/inputs/evidence.txt": "0591715007f40237fa7febb70dbb3261189d16075a20506fc0925cb516737923",
+    "evals/stuff-v03/inputs/packproof-workshop-records.txt": "8e74c8057cc577beaef182a2d71071b0aa45affebd7239dd416ea968f50fbe26",
+    "evals/stuff-v03/inputs/stuff-development.txt": "8431093781d95d6e6a544e4662680cd18bbb02a0ab354ce08c34d989f4482441"
+  },
+  "limits": [
+    "The stuff case deliberately fixes the prior product specification (30 sources/581 records) for every arm; current version metadata must not override case facts.",
+    "Synthetic case results, not real customer outcomes.",
+    "One sample per case/condition; evidence equalized through the common shelf; order is fixed, not random."
+  ],
+  "outputs": {
+    "evals/stuff-v03/outputs/stuff-development--old_v02.txt": {
+      "sha256": "768054e4b28a9e111ce6ed0d401482e38631348c79a7f3ce1904d62e6c60900e",
+      "words": 708
+    },
+    "evals/stuff-v03/outputs/stuff-development--ordinary_ai.txt": {
+      "sha256": "9aaacf7c7692c67288b56e02b2a9e62c2811fea422da53d528ab02027c3483a5",
+      "words": 729
+    },
+    "evals/stuff-v03/outputs/stuff-development--new_v03.txt": {
+      "sha256": "1bf34463e5d58f3913a24fb3229cd62831d8516c3cf2877d914581464ed7d07d",
+      "words": 779
+    },
+    "evals/stuff-v03/outputs/crateround-local-crates--ordinary_ai.txt": {
+      "sha256": "2aee5590c2ad45f4e9eebd00bc7bd463bbe46b38c65ded8cdcbbe98999035bf2",
+      "words": 723
+    },
+    "evals/stuff-v03/outputs/crateround-local-crates--new_v03.txt": {
+      "sha256": "c9413e6aba19d26bedd07596c7b1642347feb78a407696aa52c2103ea6e2dae2",
+      "words": 703
+    },
+    "evals/stuff-v03/outputs/crateround-local-crates--old_v02.txt": {
+      "sha256": "e95be98dcbc52fb23257093cd98f862a83b037df2fe816c61cca47488bb32533",
+      "words": 720
+    },
+    "evals/stuff-v03/outputs/packproof-workshop-records--ordinary_ai.txt": {
+      "sha256": "8d22eb35345e562b3225623985a7d0cc0e0a788d895485a8a67a2dda8e428ac0",
+      "words": 707
+    },
+    "evals/stuff-v03/outputs/packproof-workshop-records--old_v02.txt": {
+      "sha256": "16e7f81199329817534060f80bd87612c64a77700fd0b3b7deaf7cda8ed23907",
+      "words": 712
+    },
+    "evals/stuff-v03/outputs/packproof-workshop-records--new_v03.txt": {
+      "sha256": "d0b5eba3e80d9989ecca6446e64531dbda4f668942158e16d0300948e88309cd",
+      "words": 731
+    }
+  },
+  "reviewPacketCorrection": "The initial judge packets omitted the common evidence shelf available to all generators. All judges received it in a blinded follow-up and preserved original reviews with evidence-addendum.json corrections. Attribution concerns were withdrawn; no scores, material-error logs or preferences changed.",
+  "assessment": "evals/stuff-v03/assessment.json",
+  "reviewFiles": {
+    "evals/stuff-v03/blind/crateround-local-crates/review.json": "103bc0bf96389cfbb799c719f29f819e48404f8ea4b03905c5087451e0e95056",
+    "evals/stuff-v03/blind/packproof-workshop-records/review.json": "9f9af939541637570ec4cc443bded80d8f06334d2abbb203c23c11b575066512",
+    "evals/stuff-v03/blind/stuff-development/review.json": "71e4cabdd60aefb2cd15e856dff1b75159384e70e73ed3a8267eccf2441703ac",
+    "evals/stuff-v03/blind/crateround-local-crates/evidence-addendum.json": "6528c773d1694292348de07c1930b6127864654ed0dc50502e496f7f65c7642d",
+    "evals/stuff-v03/blind/packproof-workshop-records/evidence-addendum.json": "94cdd81b462cba279b324fd5858f5abb32f4636d2b9871df38abaf10443bd49a",
+    "evals/stuff-v03/blind/stuff-development/evidence-addendum.json": "cecbe93cd585fad28f12c1f4d236c913db1acc62a77684a47a60172f882861f8"
+  }
+}

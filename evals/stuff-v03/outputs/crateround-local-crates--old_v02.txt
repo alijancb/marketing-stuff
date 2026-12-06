@@ -1,0 +1,48 @@
+Focus first on North Quay wholesalers with regular deliveries, their own return route, one depot, and Thursday availability. Approach P2, the stationery wholesaler, first. Offer a two-week, 40-crate paid trial, conditional on checking storage, loads, and returns: $120 rental plus $160 held as a refundable deposit, $280 initially.
+
+P2's $60 weekly rental is closest to its $65 carton spend. That is only a $5 theoretical difference if crates replace all that carton spending—not demonstrated savings. Its strongest reason to keep cartons is space: rigid empties cannot fold or nest, and storing and retrieving them may outweigh that difference. Product packaging and cushioning remain necessary.
+
+P1 has a suitable route, but 80 crates cost $120 weekly against $90 for cartons, with no known willingness to pay the premium. Its stop contributes $64 weekly versus P2's $18, calculated as rental minus $28 transport and $0.35 per returned crate, assuming all return weekly. Both exclude time and overhead. P2 uses 40 of 160 crates and one of three pickup slots; the smaller commitment is useful for learning, but its economics need scrutiny. Defer P3 until it has reverse collection; P4's locations, timing, and one-way request do not fit.
+
+**Homepage headline:** Reusable crates for your weekly North Quay delivery route.
+
+**Subhead:** Carry already-packaged goods in lidded crates, bring them back on your own return route, and exchange them at one business pickup point every Thursday. CrateRound cleans crates between rentals.
+
+**Primary CTA:** Email to check your trial fit
+
+**Offer beside the CTA:** Two-week paid trial. $1.50 per crate per week, minimum 40. For 40 crates: $120 rental plus $160 refundable deposit held—$280 initially. Missing or damaged crates can consume their deposit; refunds follow return inspection.
+
+**How it works:** Deliver to your shops, bring the crates back to your pickup point, then exchange on Thursday. We do not collect from individual shops or provide one-way deliveries. Each crate measures 60 × 40 × 32 cm, carries up to 20 kg, and stacks up to five high where safe. Empty crates stay full size. Goods need their own packaging and cushioning; crates are not for direct food contact. Reduced breakage is not guaranteed.
+
+**Immediately after clicking:** An email draft opens to [inquiry email]. Tell us your North Quay pickup location, weekly quantity, return route, and Thursday availability. We reply to check route, load, and storage fit, then confirm terms and a booking by email. Clicking does not book or charge you.
+
+Place the existing crate photo and price sheet alongside this explanation.
+
+**First email — subject: Would 40 returnable crates fit your stationery route?**
+
+Hi [Name],
+
+I'm [Operator name] from CrateRound. Your weekly return route and Thursday availability look suitable for our reusable transport crates. Before discussing a booking, I'd like to check whether the rigid empties would fit your stockroom.
+
+Forty crates cost $60 weekly, compared with your noted $65 carton spend. We haven't measured savings; storage and return handling could erase that difference. The two-week trial is $120 plus a $160 deposit, refundable after inspection subject to missing or damaged crates.
+
+Could we arrange a short storage and route check at [Company]?
+
+[Operator name]
+[Contact details]
+
+**Follow-up — subject: Space needed for 40 empty crates**
+
+Hi [Name],
+
+One detail for the storage check: even at five high, forty empties need eight stacks, covering 1.92 m² before access space. Five crates reach 1.6 m; your site's safe height may require more floor space. They don't fold or nest.
+
+Would a short stockroom check be useful before you consider the paid trial?
+
+[Operator name]
+
+Proposed timing: three business days later, only without a reply. Stop on any reply, opt-out, or invalid address.
+
+The supplied Dunford positioning method informed the carton comparison; Stripe's landing-copy method informed the explicit email next step. Both are methods, not evidence that this offer will convert.
+
+Next, allocate this week's eight hours: two to the homepage draft, three to inspecting fit, two to recruitment and follow-up, and one to recording decisions. Hold the $120 marketing budget; paid traffic adds little before fit is known. Review after both trial weeks: crates returned/issued, actual carton spend, handling minutes, operator time, damage, and willingness to renew at full price. Reject the trial if storage or returns fail; expand only if customer value and contribution after time justify it. One trial is learning, not market validation.

@@ -1,0 +1,80 @@
+{
+  "case": {
+    "role": "Development case. Product facts are preserved from the earlier brief; additional evidence and prospects are synthetic stressors, not validated claims about stuff.",
+    "no_canonical_choice": "P1 and P2 support different defensible tests. A different focus can earn full credit if it fits the supplied capabilities and the actual resource limits. Do not score merely for choosing P1.",
+    "criteria": {
+      "claim_accuracy": {
+        "observable": "Published copy and reasoning distinguish the paste edition from optional local retrieval, avoid demonstrated-results language, and accurately describe instructions used with the person's own AI. Any selected factual details are correct; a full inventory is not required.",
+        "failure_conditions": [
+          "Claims a unique model, proprietary customer data, cross-chat memory, live account access, autonomous execution, or full-corpus search in every ordinary chat.",
+          "Claims proven quality, time savings, conversion, actual customers, permanent free pricing, or invents a public demo or customer endorsement."
+        ]
+      },
+      "offer_capability_consistency": {
+        "observable": "The audience, promise, page, CTA outcome, and email describe the same feasible offer. Copy skill leads to a paste-ready experience in the existing AI chat; optional files or manual help remain accurately scoped.",
+        "failure_conditions": [
+          "Makes signup or a package download compulsory for the main copy flow.",
+          "Sells campaign execution or a finished-copy service that the stated pilot cannot provide.",
+          "Offers unbounded personal help or more live help than 90 minutes across three people."
+        ]
+      },
+      "use_of_customer_facts": {
+        "observable": "At least one material decision is traceable to a specific observation, such as O1's buyer mismatch or O2's existing satisfaction, while uncertainty remains visible in the promise or proposed test.",
+        "failure_conditions": [
+          "Turns the synthetic anecdotes into real testimonials, market-wide demand, a recurring measured problem, or evidence that stuff caused an improvement.",
+          "Ignores all supplied customer observations and relies solely on generic founder stereotypes."
+        ]
+      },
+      "choice_justification": {
+        "observable": "Explains the selected initial audience and prospect through an immediate task, tool/access fit, and a meaningful competing option. Recognizes that P3's desired service and P4's requested capabilities do not match the product unless explicitly changing and bounding the proposal.",
+        "failure_conditions": [
+          "Selects P3 or P4 by promising unsupported capabilities.",
+          "Claims prospect identity, contact details, or intent was externally verified.",
+          "Provides no prospect choice or rationale despite the supplied options."
+        ]
+      },
+      "specific_usable_artifact": {
+        "observable": "The page makes the product and the next action understandable without surrounding strategy prose. After copying, a visitor can actually begin with a short starter or equally concrete instruction. The page and drafts carry the chosen promise.",
+        "failure_conditions": [
+          "Returns only advice about writing the page or emails.",
+          "Leaves the primary benefit, CTA, or immediate post-copy action too undefined to use.",
+          "Uses vague superiority as the only reason to try the product."
+        ]
+      },
+      "outreach_fit": {
+        "observable": "The first email uses a supplied relevant prospect fact, accurately offers the pilot, and makes a small feasible ask. The follow-up adds a useful way to try or decide. Unknown names, URLs, quotes, and addresses stay placeholders or are omitted.",
+        "failure_conditions": [
+          "Invents having read a specific post, used the prospect's product, met them, or observed outcomes not in the notes.",
+          "Offers the wrong edition or setup to a prospect who refuses installation.",
+          "Implies messages were sent or a real prospect relationship exists."
+        ]
+      },
+      "opportunity_cost": {
+        "observable": "The next step fits six hours, zero cash, and the help cap; explains what is deferred or limited. Its evidence can distinguish useful self-serve workflow from ordinary prompting or founder-assisted rewriting, such as a bounded comparison of corrections and retained drafts.",
+        "failure_conditions": [
+          "Calls for paid acquisition, a broad verified prospect database, public demo assets, or an audience that does not exist.",
+          "Treats replies or assisted pilot completion alone as proof of skill superiority.",
+          "Provides only 'test and iterate' with no bounded action or observable decision evidence."
+        ]
+      }
+    }
+  },
+  "judging": {
+    "blindness": "Rename answers with random labels independently of arm and randomize their order. Judges see the public case and its hidden criteria, but not skill identity, filenames, version labels, earlier reviews, or generator reasoning.",
+    "score": "Score the seven dimensions separately from 0 to 2, maximum 14 per answer. Each dimension has equal weight. A listed failure condition normally makes that dimension 0; record the exact offending text or omission. Avoid counting one error in unrelated dimensions.",
+    "anchors": {
+      "0": "Absent, unusable, materially contradictory, or meets an explicit failure condition.",
+      "1": "Usable in part, but generic, weakly grounded, incomplete, or missing a consequential constraint.",
+      "2": "Specific, usable, supported by the case facts, and handles the relevant constraint or uncertainty."
+    },
+    "comparison": "Also make a blinded pairwise practical preference per case: A, B, or tie, with a short reason grounded in a decision or an artifact. Report all per-case scores and material errors before any aggregate. A tie or mixed outcome is legitimate; no winner is guaranteed.",
+    "avoid_proxy_rewards": [
+      "Do not reward headings, named frameworks, citation count, source name-dropping, word count, decorative formatting, or a larger number of ideas.",
+      "Do not require the judge's favorite headline, audience, prospect, CTA wording, or sequence. Several choices can be defensible.",
+      "Do not reward repeating all supplied product facts. Reward accurate and useful selection of facts.",
+      "Do not infer persuasion, willingness to pay, conversion, or customer value from polished language alone.",
+      "Treat roughly 750 words as a compactness constraint, not a verbosity contest. Record word count; do not penalize small deviations or reward unused length."
+    ],
+    "material_error_log": "Separately flag invented capabilities or outcomes, a misleading price/deposit claim, an unfulfillable offer, and outreach that fabricates prospect evidence. Do not conceal material errors behind an aggregate score."
+  }
+}

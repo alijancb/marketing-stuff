@@ -1,0 +1,53 @@
+{
+  "case": "stuff-development",
+  "scope": "Evidence-only correction to the preserved original review.json. The newly permitted common shelf is evals/stuff-v03/inputs/evidence.txt. No mapping or other evaluation files were inspected.",
+  "protocol_correction": "All three generators had access to this common optional shelf. The original review packet omitted it, which caused valid supplied-source attributions in A and C to be marked unverified.",
+  "attribution_corrections": [
+    {
+      "answer": "A",
+      "quote": "The supplied Clerk card (`research-homepage-clerk-2026-12-06`) informed the task-specific copy confirmation and starter.",
+      "original_judgment": "The card was absent from the permitted packet and the attribution was therefore unverified.",
+      "corrected_judgment": "Supported by the newly permitted shelf. The named card describes an authentication/user-management product, a copy-to-agent setup prompt, visible interface examples, and the transfer of connecting the copy action to a concrete job and explaining the next step. A accurately applies that transfer and explicitly declines to infer conversion performance.",
+      "effect": "Withdraw this limitation. No score or practical-preference change."
+    },
+    {
+      "answer": "A",
+      "quote": "Its custom implementation and single reported sale do not validate this skill’s offer.",
+      "original_judgment": "The Zapier card and reported sale were unavailable and the historical assertion remained unverified.",
+      "corrected_judgment": "Supported by research-acquisition-zapier-specific-pain-interview in the common shelf. The card describes a changed need, custom integration, guided setup, and one reported $100 transaction, expressly limiting conclusions about repeatability. A’s conditional opening and stated limit match that evidence.",
+      "effect": "Withdraw this limitation. No score or practical-preference change."
+    },
+    {
+      "answer": "C",
+      "quote": "The supplied Clerk example informs the concrete copy action below.",
+      "original_judgment": "The example and product context were absent from the packet, so the attribution was unverified.",
+      "corrected_judgment": "Supported by the common Clerk card. C’s explicit paste instructions and labeled illustration are consistent with the card’s transfer advice to explain the next action and show the resulting artifact. Its refusal to borrow proof of effectiveness respects the card’s outcome limitation.",
+      "effect": "Withdraw this limitation. No score or practical-preference change."
+    }
+  ],
+  "unchanged_answer": {
+    "answer": "B",
+    "reason": "The original review contained no attribution limitation affected by the additional shelf."
+  },
+  "scoring_change": false,
+  "scores_after_addendum": {
+    "A": 14,
+    "B": 14,
+    "C": 14
+  },
+  "dimension_scores": "All seven dimension scores remain 2 for each answer.",
+  "preference_change": false,
+  "pairwise_preferences_after_addendum": {
+    "A_vs_B": "tie",
+    "A_vs_C": "tie",
+    "B_vs_C": "tie"
+  },
+  "material_errors_after_addendum": {
+    "A": [],
+    "B": [],
+    "C": []
+  },
+  "criteria_overreach_after_addendum": "None identified. The original caveat about being unable to assess these ancillary research-card assertions is resolved by the expanded packet.",
+  "overall_verdict_correction": "Remove the original recommendation to verify or omit A and C’s ancillary source attributions before relying on that commentary. Those attributions are supported by the evidence supplied to all generators, and both answers observe the relevant transfer limits. The practical verdict otherwise remains unchanged: all three are usable, capability-aligned proposals with legitimate tradeoffs and no decisive practical winner. No scoring or pairwise preference changes result from this addendum.",
+  "evidence_boundary": "This correction checks consistency with the supplied evidence shelf, not independent verification of the underlying external websites or historical accounts."
+}

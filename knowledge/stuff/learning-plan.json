@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "stage": "knowledge connected to stuff 0.3 with reviewed decision methods; no model weight training performed",
+  "scope": "English-language startup marketing, beginning with positioning, homepage copy, first-user acquisition and outreach; broader licensed methods retained with source metadata.",
+  "layers": [
+    {
+      "name": "Licensed methods",
+      "source": "Pinned MIT source repositories already verified in data/stuff-sources.json",
+      "use": "Retrieve relevant reasoning frameworks, checklists, and examples; never treat a framework as proof of performance.",
+      "rights": "Original source text remains under its original MIT notice; attribution and source hashes must travel with it.",
+      "quality": "Exclude installation/API manuals and test boilerplate; quarantine known incorrect statistical claims; review heuristic benchmarks."
+    },
+    {
+      "name": "Observed marketing execution",
+      "source": "Official company pages, recorded as original short research cards",
+      "use": "Inspect how a company states its audience, alternative, promise, evidence, offer and next action.",
+      "rights": "No blanket open-source claim over public websites. Cards contain original paraphrases and citations, not reproduced page bodies.",
+      "quality": "A currently visible page is not evidence of conversion lift or an account of early growth; preserve access date and observation limits."
+    },
+    {
+      "name": "Founder and practitioner accounts",
+      "source": "First-party essays, company retrospectives, and directly authored practitioner articles",
+      "use": "Study channel, initial access, buyer trigger, offer, founder effort, chronology and reported outcomes.",
+      "rights": "Original attributed analysis only unless separate explicit reuse rights are available.",
+      "quality": "Label self-reported outcomes and selection/survivorship bias. Transfer a mechanism only when the target situation shares its prerequisites."
+    },
+    {
+      "name": "Reviewed task-to-result examples",
+      "status": "Not yet a validated training set",
+      "source": "Permissioned real briefs, drafts, human corrections and reasons, using the corpus as evidence",
+      "use": "Teach decisions and revision behavior: brief \u2192 supported positioning \u2192 homepage \u2192 outreach \u2192 correction.",
+      "quality": "Do not label an unreviewed model answer as expert ground truth or a generated outreach message as a successful campaign."
+    },
+    {
+      "name": "Actual user outcomes",
+      "status": "No first-party user outcome records available",
+      "source": "Future permissioned pilots: adopted artifacts, edit effort, factual errors, subsequent independent use, and outcomes with denominators/windows",
+      "use": "Check whether the knowledge and methods improve user work rather than only making the answer longer.",
+      "quality": "Copy clicks, praise, prompted retries and simulated users cannot substitute for real adoption."
+    }
+  ],
+  "reviewedExampleSchema": {
+    "id": "stable identifier",
+    "permissionAndRights": "source permission and permitted reuse",
+    "rawBrief": "original user request and supplied facts",
+    "constraints": "actual audience, offer, scope, channel, stage and tools",
+    "evidenceIds": "retrieved corpus records actually used",
+    "decisions": "chosen audience, current alternative, credible mechanism, supported claim and intended action",
+    "draftArtifacts": "positioning, homepage and outreach with the same underlying decisions",
+    "reviewedArtifacts": "human-reviewed output, if available",
+    "corrections": "before/after and a specific reason, not an unexplained preference",
+    "reviewer": "human/model distinction and review status",
+    "observedOutcomes": "unknown unless actual evidence, with window, denominator and attribution limits",
+    "split": "train/validation/held-out only after source-family and company deduplication"
+  },
+  "experimentDiscipline": [
+    "Preserve the earlier stuff self-marketing runs as development evidence; do not call a rerun on that exact task a fresh generalization test.",
+    "Keep new evaluation briefs, companies and source families out of curated training examples before measuring transfer.",
+    "Compare ordinary AI, AI with matched retrieved evidence, and AI with the skill plus the same evidence to separate data value from instruction value.",
+    "Use matched model, brief, tools, budgets and output requirements; report actual differences and failed cases.",
+    "Select a fine-tuning model, target behavior and budget only after reviewed examples and held-out tests justify weight training. Retrieval and file ingestion do not alter model weights."
+  ],
+  "boundaries": {
+    "accountsRequiredForLocalBuildOrSearch": false,
+    "remoteTrainingJobStarted": false,
+    "automaticPublication": false,
+    "currentPasteEditionContainsWholeCorpus": false,
+    "activeSkillUsesPackagedKnowledge": true,
+    "portableEditionEmbeddedResearchCards": 7,
+    "localCorpusRecords": 674
+  }
+}

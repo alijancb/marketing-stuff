@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-06",
+  "purpose": "Test the usefulness of stuff 0.1.0 on its own positioning, homepage, and first-user acquisition plan.",
+  "conditions": {
+    "with-skill": "Fresh agent with the product brief and public/stuff.txt, no other project files or browsing.",
+    "baseline": "Fresh agent with the identical product brief and task, without skills, project files, or browsing."
+  },
+  "brief": "Product name stuff, intended domain stuff.marketing. Local v0.1 exists, not yet publicly launched. A self-contained ~6,459-word copyable marketing skill, MIT licensed; adapts 30 selected MIT source skills into eight connected methods: strategy/customer research, copy/conversion, content/SEO/AI search, voice, acquisition, lifecycle/launches, measurement/experiments, Google/Meta export audits. User copies one text into their existing AI chat and provides product context and a task. It uses that context across connected tasks within the conversation. No registration, subscription, or API key with original authors' platforms; host AI requirements still apply. There is an optional file-capable package. No autonomous campaign execution, built-in persistent memory, proprietary data, analytics access, or unique foundation model. No customer evidence, usage metrics, outcome benchmarks, published demos, or confirmed existing audience. The founder wants English-speaking SF/startup users; precise initial segment is undecided. Prefers compact white UI, little text, primary action copy skill, no required download or signup. Wants a useful product rather than another generic prompt directory. Pricing is not set. Plan assumptions for this test only: solo founder, 60-90 minutes/day, no paid acquisition budget for 14 days; direct access to the skill can be offered for the pilot.",
+  "task": "Recommend one initial audience and credible positioning, with the strongest reason a user might use ordinary AI instead. Write ready-to-use concise homepage copy consistent with the compact UI, including headline, subhead, CTA/microcopy, brief explanation, and an honest way to demonstrate value. Produce an actionable 14-day first-user plan with actual outreach/demo drafts and concrete tasks, distinguishing recruited testers from meaningful users. Define what observations would make us continue, change, or abandon this approach. State assumptions where needed, avoid invented evidence or numerical growth promises. Do not send or publish anything.",
+  "outputLanguage": "English",
+  "targetWordsPerCondition": 1000,
+  "reviewCriteria": [
+    "One specific initial audience, immediate job, and credible reason to choose it",
+    "Concrete differentiation from ordinary AI without unsupported superiority",
+    "Compact usable homepage with accurate CTA and supported capability claims",
+    "Achievable tasks, materials, owner effort, and sequencing within the stated capacity",
+    "Observable activation and return use, with a feasible measurement method for a copyable tool",
+    "Falsifiable continuation/change/stop decisions without pretending tiny cohorts prove market demand",
+    "Preserves uncertainty and does not invent customers, outcomes, distribution access, pricing, or execution"
+  ],
+  "limits": [
+    "One run per condition using the same model family; not a statistically reliable benchmark.",
+    "The detailed shared brief and task already include substantial guidance; the test isolates additional usefulness under that condition.",
+    "Model review is not customer feedback or evidence of marketing outcomes.",
+    "No users recruited and no content published during this test."
+  ],
+  "skillSha256": "1c40ca066e5be6289e541693573e06231dbf0a9371cf897aa7dafc0a7a8c4376",
+  "outputs": {
+    "baseline.txt": {
+      "words": 1109,
+      "sha256": "2dda68d4f74ba0e59fb4b75616907d4d6cad47328529efa2dbec37999500becf",
+      "reviewLabel": "candidate-a.txt"
+    },
+    "with-skill.txt": {
+      "words": 1131,
+      "sha256": "e7fdc3673c7f207a0d21b4305e815c4c4d91dc7e47c84d5e942e0d2e072ef57c",
+      "reviewLabel": "candidate-b.txt"
+    }
+  }
+}

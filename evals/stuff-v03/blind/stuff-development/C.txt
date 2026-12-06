@@ -1,0 +1,72 @@
+Focus first on English-speaking solo B2B founders who already use AI, have a working product and an imminent launch, and have conflicting buyers across a page and outreach draft. Position stuff as a guided way to carry one buyer decision through both artifacts. This is a hypothesis to test, not a demonstrated advantage.
+
+Choose P1 first: the beta deadline, conflicting drafts, existing AI use and willingness to spend 20 minutes fit the job. Their identity, contact route and current need remain unverified. Offer a no-payment, no-install trial: use the paste edition in their own AI chat to revise one headline and one email, then decide what to keep. Limit founder help to observing and clarifying instructions; record any substantive editing separately.
+
+The strongest objection is that their usual AI can already do this when asked clearly. It also uses conversation context. stuff adds a connected workflow and selected examples, but has no proven quality or time advantage. O1 suggests a specific reconciliation problem, not recurring demand; O2 warns that another prompt collection can feel unnecessary.
+
+P2 is a secondary self-serve comparison candidate, with little evidence of this problem. P3 needs a copywriting service and will not operate the product. P4 needs automation and shared memory that stuff cannot provide. Choosing the narrow drafting job sacrifices those broader requests and requires evidence that the workflow earns its extra effort.
+
+The supplied Clerk example informs the concrete copy action below. Its established product and visible implementations differ from unpublished stuff, so use explicit paste instructions and a labeled illustration, not borrowed proof of effectiveness.
+
+**Homepage draft**
+
+**Make your homepage and first email speak to the same buyer.**
+
+Preparing a B2B launch with AI? stuff is a marketing skill you paste into your existing chat. Use its positioning-to-copy workflow to choose a buyer, then draft your page and outreach around that choice.
+
+**[Copy skill]**
+
+No stuff signup or installation. Your AI provider’s access requirements and costs still apply.
+
+Illustration, with developers as the assumed buyer:
+
+Before: the page addresses developers; the email addresses operations managers.
+
+After:
+Page: “Developers: check your data exports.”
+Email: “[Product] helps developers check data exports. Would you try it on your next export?”
+
+This is an illustrative draft, not a tested customer result. You choose the buyer and review the claims.
+
+Immediately after copying:
+“Copied. Paste the skill into your AI chat, then add your product facts, homepage draft and first email. Ask: ‘Identify conflicting buyer assumptions. Help me choose one buyer, then revise my headline and email for that buyer without inventing capabilities.’”
+
+The button copies the supplied self-contained skill, including its selected research shelf. No messages are sent.
+
+**First email draft — P1**
+
+To: [verified contact address]
+Subject: One buyer for your beta page and first email
+
+Hi [Name],
+
+Are your beta page and first email currently aimed at the same buyer?
+
+I’m developing stuff, a marketing skill you paste into your own AI chat. A small illustration, assuming developers are the buyer:
+
+Page: “Developers: check your data exports.”
+Email: “[Product] helps developers check data exports. Would you try it on your next export?”
+
+That is an example, not a review of your drafts. Here is the paste edition: [direct access to complete skill]. No installation or payment for this pilot; use only public product facts.
+
+Would you try it on your actual pair during one 20-minute feedback session?
+
+[Founder name]
+
+**Follow-up draft — three business days later**
+
+Hi [Name],
+
+One useful check even with your usual AI: write the intended buyer above both drafts, then ask it to flag sentences aimed at someone else before rewriting.
+
+The pilot would compare that familiar approach with stuff. I haven’t established that stuff works better. Would a 20-minute comparison be useful before your beta?
+
+[Founder name]
+
+Stop after any reply, opt-out or invalid address.
+
+**Next step**
+
+Keep everything private and unsent. Spend this week’s six hours preparing the paste packet and page (90 minutes), comparison protocol (60), verification checklist (60), a pilot rehearsal (60), and reviewing materials (90). The founder owns this work. Before any later approach, verify P1’s contact and current problem; the fictional notes are not a prospect list.
+
+Once recruitment is permitted, cap pilots at three people and 20 minutes each. Compare the same task, facts and AI with their usual prompt versus stuff; alternate order where feasible. Record independent completion, corrections, founder interventions and which output they keep. Ask about unaided reuse after seven days. Report counts out of completed pilots. Continue narrowly if participants keep useful outputs without substantive help; if ordinary prompting suffices or founder editing drives the value, revise the workflow before expanding outreach. Tiny pilots cannot establish superiority or demand.

@@ -1,0 +1,81 @@
+**Positioning.** Start with English-speaking solo technical founders of B2B SaaS products who have a working product, already use AI, and are preparing their first founder-led outreach without a marketer. Their immediate job is deciding what to say, then carrying that decision into a homepage and email.
+
+stuff is a copyable marketing workflow for their existing AI chat. Its promise: **turn your product facts into a positioning draft, homepage copy, and first outreach built around the same audience and promise.** This segment and its need are hypotheses to validate with pilot users.
+
+**Homepage copy**
+
+For solo B2B SaaS founders
+
+**One message. From your homepage to your first outreach.**
+
+Paste stuff into your AI chat. Add your product facts. Work through who it’s for and why they’d choose it, then draft your homepage and first email around that decision.
+
+**[Copy skill]**
+
+No stuff signup or download. Use your existing AI provider; its access requirements and costs apply.
+
+**Start with what you know.**
+
+Share what you’ve built, who you think needs it, what they use today, and what you can prove. stuff connects positioning → homepage → outreach, with marketing methods and source-backed examples to help guide the work. You review the drafts and decide what to use.
+
+*Illustrative example*
+
+Product fact: “Our tool emails clients when an invoice is overdue.”
+
+Audience hypothesis: Solo consultants who currently chase invoices themselves.
+
+Homepage: “Follow up on overdue invoices automatically.”
+
+Outreach angle: Ask whether manually chasing invoices is a problem for that consultant before pitching the tool.
+
+MIT-licensed. The paste edition includes selected research examples. An optional file package supports local search of the larger reference corpus in a compatible AI host.
+
+**After copying**
+
+Show this confirmation beside the button:
+
+“Copied. Paste the skill into your AI chat, then add your product facts. Start with this request:”
+
+> My product: [what it does].
+> My likely buyer: [who has the problem].
+> Their current alternative: [what they do today, or ‘unknown’].
+> What I can prove: [capabilities, evidence, and limitations].
+> My immediate goal: [launch, first outreach, or homepage rewrite].
+>
+> Help me choose one audience and promise. Ask about important gaps and flag assumptions. Once we’ve agreed on the positioning, carry it into homepage copy and one outreach email. Leave unknown prospect facts as placeholders.
+
+Below it: “Your next step happens in your AI chat. Nothing is published or sent.”
+
+**First outreach email**
+
+Subject: A paste-in workflow for [Product]’s first outreach
+
+Hi [First name],
+
+I saw [public post URL] where you mentioned [verified detail about preparing your product’s messaging or first outreach].
+
+I’m building stuff: instructions you paste into your existing AI chat to work through positioning, then draft a homepage and first email using the same audience and promise.
+
+I’m looking for solo B2B SaaS founders to try it on a real product. Would you like the paste-in pilot? There’s no payment for the pilot or stuff account to create. I’d value hearing which draft you kept and where you had to correct it.
+
+[Founder name]
+
+**Follow-up, four to five business days later**
+
+Subject: Re: A paste-in workflow for [Product]’s first outreach
+
+Hi [First name],
+
+One concrete way to try stuff: bring your current headline and the email you’re preparing. Use it to check whether both speak to the same buyer, problem, and reason to choose your product, then draft revisions.
+
+The pilot runs in your existing AI chat. Reply “send” if you’d like the instructions; no call needed.
+
+[Founder name]
+
+**Why these choices matter.** The narrow starting audience has three connected writing tasks and an existing place to run the product. Leading with that work makes the offer easier to understand than listing eight marketing areas. The actual distinction is the assembled workflow, adapted methods, and reference material. Conversation context itself is also available to ordinary AI.
+
+The supplied [Dunford research card](https://aprildunford.substack.com/p/a-quickstart-guide-to-positioning) supports starting with the buyer’s real alternative. The supplied [Clerk card](https://clerk.com/) informs the explicit copy-and-paste next step. Neither establishes improved results for stuff.
+
+For recruitment, manually identify a small batch of founders with a verified, relevant public need before filling the email placeholders. The supplied [Tally founder account](https://blog.tally.so/year-1-how-we-bootstrapped-tally-to-11k-users-and-5k-mrr/) suggests direct feedback recruitment as an approach, while documenting substantial effort and nonresponses. It provides no forecast for this pilot. Track completed workflows and drafts actually used, alongside replies.
+
+**Why someone might just use ordinary AI.** A founder who can supply a clear brief and request these steps may get equally useful drafts without adding another instruction set. stuff has no demonstrated quality or conversion advantage. Its case rests on whether the packaged process and examples make that work easier. Compare both approaches on the same real product facts during the pilot; if founders prefer their usual prompting, revisit the offer.

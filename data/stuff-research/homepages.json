@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "homepage-linear-2026-12-06",
+      "company": "Linear",
+      "title": "Linear: make a broad system visible through one product workflow",
+      "topics": [
+        "positioning",
+        "homepage",
+        "product-demo",
+        "proof",
+        "developer-marketing"
+      ],
+      "observations": [
+        "Audience and promise: product teams and their agents are offered an integrated way to plan and build software.",
+        "Mechanism: a concrete issue moves through feedback intake, prioritization, planning, agent work, and code review; product interface examples carry the explanation.",
+        "Proof and action: attributed customer endorsements and customer-story links accompany signup and sales paths."
+      ],
+      "inferences": [
+        "Showing an issue across stages makes the breadth more intelligible than an unrelated feature list; this is an interpretation of execution, not measured effectiveness."
+      ],
+      "transfer": "For a connected workflow, demonstrate the same recognizable task from input to usable output and show what each stage adds.",
+      "limits": "An established multi-product tool can credibly claim category breadth. An unlaunched product should demonstrate its smaller actual scope; extracted text does not establish animation usability.",
+      "outcomes": "No homepage experiment, conversion baseline, or causal growth evidence was supplied.",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://linear.app/",
+          "title": "Linear — The system for product development",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    },
+    {
+      "id": "homepage-stripe-2026-12-06",
+      "company": "Stripe",
+      "title": "Stripe: broad infrastructure promise backed by concrete business models",
+      "topics": [
+        "positioning",
+        "homepage",
+        "segmentation",
+        "proof",
+        "enterprise"
+      ],
+      "observations": [
+        "Audience and promise: businesses from initial transactions through enterprise scale are offered payments and revenue infrastructure.",
+        "Mechanism: the page decomposes the broad proposition into payments, billing, fraud controls, issuing, and platform money movement, then presents business-size routes.",
+        "Proof and action: named customer stories and company-reported operating scale support a self-serve account route alongside sales contact."
+      ],
+      "inferences": [
+        "Segment routes can help different buyers interpret an extensive platform without forcing one buyer profile into every section."
+      ],
+      "transfer": "Connect a broad promise to specific jobs and buyer-relevant examples; separate self-serve evaluation from requirements that need a conversation.",
+      "limits": "The root URL redirected to the Danish English-language regional page; prices and local terms were not generalized. Stripe's scale proof cannot be borrowed by a new product.",
+      "outcomes": "Published scale claims are supplier statements; their contribution to homepage conversion is unknown.",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://stripe.com/en-dk",
+          "title": "Stripe — Financial infrastructure to grow your revenue",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    },
+    {
+      "id": "homepage-notion-2026-12-06",
+      "company": "Notion",
+      "title": "Notion: connect an abstract workspace category to practical team jobs",
+      "topics": [
+        "positioning",
+        "homepage",
+        "proof",
+        "use-cases",
+        "segmentation"
+      ],
+      "observations": [
+        "Audience and promise: teams working with agents are offered shared context, answers, and task automation.",
+        "Mechanism: the page groups the offer into knowledge capture, cited retrieval, and automated work, then names tasks such as feedback triage and weekly reporting.",
+        "Proof and action: attributed customer statements and adoption claims accompany a free-entry route and a separate demo request."
+      ],
+      "inferences": [
+        "Concrete recurring jobs help visitors interpret a broad AI-workspace proposition; the task examples explain scope better than the category label alone."
+      ],
+      "transfer": "After naming the category, show a few recognizable jobs and distinguish the value of each. Let buyers choose an evaluation route matching complexity.",
+      "limits": "This is a current homepage observation, not evidence about Notion's early growth. A smaller product needs its own demonstrations and must not imply matching integrations or enterprise readiness.",
+      "outcomes": "The page provides no controlled evidence that its current framing improves acquisition.",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://www.notion.com/",
+          "title": "Notion — The AI workspace that works for you",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    },
+    {
+      "id": "homepage-vercel-2026-12-06",
+      "company": "Vercel",
+      "title": "Vercel: make technical infrastructure concrete through deployment paths",
+      "topics": [
+        "positioning",
+        "homepage",
+        "activation",
+        "developer-marketing",
+        "proof"
+      ],
+      "observations": [
+        "Audience and promise: developers and coding agents are offered infrastructure for deploying applications and agents.",
+        "Mechanism: deployment interfaces, sandboxes, backends, model access, and investigation workflows explain what the category includes.",
+        "Proof and action: named customer workload examples accompany an immediate deployment route and a sales route; the page also presents agent onboarding."
+      ],
+      "inferences": [
+        "A task-oriented action can translate an unfamiliar infrastructure category into a recognizable first use, while workload examples help buyers assess scope."
+      ],
+      "transfer": "Pair a technical category with the concrete artifact a user can ship and the supported first-action path. Explain dependencies before implying immediate completion.",
+      "limits": "Infrastructure with a working deployment path can support an action promise that a text-only advisory skill cannot. Text extraction does not verify deployment success or operational claims.",
+      "outcomes": "Customer workload claims do not establish that this page or its CTA caused growth.",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://vercel.com/",
+          "title": "Vercel — Agentic Infrastructure",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    },
+    {
+      "id": "homepage-resend-2026-12-06",
+      "company": "Resend",
+      "title": "Resend: qualify the buyer immediately and demonstrate implementation",
+      "topics": [
+        "positioning",
+        "homepage",
+        "developer-marketing",
+        "product-demo",
+        "activation"
+      ],
+      "observations": [
+        "Audience and promise: developers sending transactional and marketing email are addressed directly, with delivery as the stated outcome.",
+        "Mechanism: language-specific integration examples, a send interaction, event simulation, and webhooks make the implementation tangible.",
+        "Proof and action: the page offers a start route and setup prompt, with enterprise information for larger buyers."
+      ],
+      "inferences": [
+        "An explicit developer audience reduces category ambiguity, while showing implementation addresses the buyer's likely question about integration effort."
+      ],
+      "transfer": "Name the practitioner, the job, and the first working interaction. For technical products, show a minimal authentic example rather than describing ease in isolation.",
+      "limits": "Do not transfer deliverability or implementation-speed claims without product-specific evidence. A displayed code example or interactive mock is not proof that onboarding was tested successfully.",
+      "outcomes": "No delivery benchmark, comparative onboarding study, or homepage conversion result was verified.",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://resend.com/",
+          "title": "Resend — Email for developers",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    },
+    {
+      "id": "homepage-supabase-2026-12-06",
+      "company": "Supabase",
+      "title": "Supabase: connect quick project creation with an explicit technical foundation",
+      "topics": [
+        "positioning",
+        "homepage",
+        "developer-marketing",
+        "activation",
+        "proof"
+      ],
+      "observations": [
+        "Audience and promise: application builders are offered a rapid start and an eventual scale path.",
+        "Mechanism: the copy names Postgres and associated authentication, APIs, storage, functions, realtime, and vector capabilities; framework code and starter templates explain implementation.",
+        "Proof and action: named customer stories accompany project creation and demo-request paths."
+      ],
+      "inferences": [
+        "Naming the underlying technology makes the promise more assessable for technical buyers; starter assets reduce uncertainty about the first implementation step."
+      ],
+      "transfer": "Anchor a broad outcome in the actual mechanism and provide a relevant starting artifact. Show expansion capability separately from what a beginner must configure now.",
+      "limits": "The current claim is not evidence of how Supabase acquired its first users. Fast-start and scale promises require the user's own capabilities and validation; a small service should not inherit them.",
+      "outcomes": "The homepage alone does not establish implementation time, scale limits, or conversion lift.",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://supabase.com/",
+          "title": "Supabase — The Postgres Development Platform",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    },
+    {
+      "id": "homepage-posthog-2026-12-06",
+      "company": "PostHog",
+      "title": "PostHog: demonstrate a decision while labeling the evidence as illustrative",
+      "topics": [
+        "positioning",
+        "homepage",
+        "product-demo",
+        "proof",
+        "activation"
+      ],
+      "observations": [
+        "Audience and promise: product builders and agents are offered a shared place to ingest, query, and act on product and business data.",
+        "Mechanism: an illustrative investigation follows a conversion problem across advertising, funnels, payments, and code changes.",
+        "Proof and action: the demo explicitly identifies sample data; the entry route states free setup and no card, with a terminal alternative."
+      ],
+      "inferences": [
+        "A concrete diagnostic question shows why the data belongs together. Labeling sample findings preserves the distinction between capability illustration and customer evidence."
+      ],
+      "transfer": "Demonstrate one realistic decision end to end, name the inputs, and label simulated data. State actual signup and payment commitments beside the action.",
+      "limits": "A skill without connected analytics cannot promise equivalent inspection or autonomous investigation. Free-tier and setup claims belong to PostHog and must not be transferred.",
+      "outcomes": "The illustration is not an observed customer result or proof of conversion improvement.",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://posthog.com/",
+          "title": "PostHog — Your product's context layer",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    },
+    {
+      "id": "homepage-plausible-2026-12-06",
+      "company": "Plausible",
+      "title": "Plausible: position against a known alternative and offer inspection before signup",
+      "topics": [
+        "positioning",
+        "homepage",
+        "alternatives",
+        "product-demo",
+        "proof"
+      ],
+      "observations": [
+        "Audience and promise: site owners are offered analytics framed around simplicity and visitor privacy, explicitly against Google Analytics.",
+        "Mechanism: the page explains dashboard simplicity, tracking capabilities, infrastructure choices, and migration/comparison resources.",
+        "Proof and action: a trial and a live-demo route are presented together, followed by named endorsements and company-reported operating figures."
+      ],
+      "inferences": [
+        "Naming the incumbent gives buyers a reference point; the demo lets them inspect the proposed simpler experience before committing to evaluation."
+      ],
+      "transfer": "When buyers recognize an existing alternative, specify the tradeoff and let them inspect the replacement experience. Use actual comparative evidence for consequential claims.",
+      "limits": "Privacy and regulatory statements are supplier claims, not legal conclusions established by this review. The page targets an established category; a new category may need more explanation.",
+      "outcomes": "Endorsements and adoption figures do not isolate the effect of this positioning or demo.",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://plausible.io/",
+          "title": "Plausible Analytics — Google Analytics alternative",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    },
+    {
+      "id": "homepage-cal-2026-12-06",
+      "company": "Cal.com",
+      "title": "Cal.com: explain scheduling through a short operational sequence",
+      "topics": [
+        "homepage",
+        "activation",
+        "onboarding",
+        "positioning",
+        "offers"
+      ],
+      "observations": [
+        "Audience and promise: individuals and organizations are offered scheduling, with free individual use stated.",
+        "Mechanism: the official representation explains connecting calendars, setting availability, and sharing a booking link; separate event and discovery capabilities follow.",
+        "Proof and action: signup, sales, and pricing destinations are listed. The page makes a rating claim, but its underlying evidence was not inspected."
+      ],
+      "inferences": [
+        "The connect-set-share sequence communicates the work needed before the desired booking can happen, rather than implying that signing up completes the outcome."
+      ],
+      "transfer": "Translate an abstract product into a short user-owned setup sequence and the artifact it produces. Specify which user segment receives the advertised offer.",
+      "limits": "The site served Markdown, not a rendered browser view; visual hierarchy and actual primary-button placement are unverified. Scheduling integrations imply setup dependencies that a lightweight copy tool may not need.",
+      "outcomes": "No verified rating methodology, funnel result, or attribution evidence was obtained.",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://cal.com/",
+          "title": "Cal.com — Scheduling infrastructure",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    },
+    {
+      "id": "homepage-loops-2026-12-06",
+      "company": "Loops",
+      "title": "Loops: consolidate related jobs for an explicitly named SaaS audience",
+      "topics": [
+        "positioning",
+        "homepage",
+        "lifecycle",
+        "product-demo",
+        "proof"
+      ],
+      "observations": [
+        "Audience and promise: SaaS teams are offered a single place for marketing, product, and transactional email.",
+        "Mechanism: an onboarding example uses a contact trigger, delay, and behavior-based branch; the described agent-built flow remains a draft for the user to start.",
+        "Proof and action: named customers with relationship dates accompany free-start and demo-booking routes."
+      ],
+      "inferences": [
+        "Related email jobs make a consolidation claim understandable; a concrete lifecycle example shows how the parts connect while preserving a visible execution decision."
+      ],
+      "transfer": "Describe the adjacent jobs a product truly unifies and show one complete flow. Explain whether generated work is a draft or an action already executed.",
+      "limits": "A product with sending infrastructure can substantiate a broader operational promise than an instruction package. Customer names and dates do not establish the magnitude or cause of benefit.",
+      "outcomes": "No comparison against separate tools or measured homepage effect was verified.",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://loops.so/",
+          "title": "Loops — Email platform for SaaS",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    },
+    {
+      "id": "homepage-customerio-2026-12-06",
+      "company": "Customer.io",
+      "title": "Customer.io: state trial commitments alongside a data-to-messaging promise",
+      "topics": [
+        "homepage",
+        "offers",
+        "activation",
+        "proof",
+        "lifecycle"
+      ],
+      "observations": [
+        "Audience and promise: teams using customer data are offered more effective personalized messaging across customer journeys.",
+        "Mechanism: data integration, audiences, message design, journeys, and analysis explain the operational path from data to communication.",
+        "Proof and action: customer logos and case-study links support trial and demo routes; the trial duration, absence of card requirement, and cancellation condition are stated nearby."
+      ],
+      "inferences": [
+        "Explicit trial commitments can answer evaluation-friction questions before the click. Linking data, targeting, and messages makes a broad outcome claim more concrete."
+      ],
+      "transfer": "State the actual next step, its time or payment commitment, and the mechanism connecting inputs to output. Match proof to the buyer's intended use case.",
+      "limits": "Outcome language and customer case-study claims are not independent causal evidence. A pilot without integrated customer data must not imply comparable orchestration or optimization.",
+      "outcomes": "This review did not establish trial conversion, incremental revenue, or the page's effectiveness.",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://customer.io/",
+          "title": "Customer.io — Customer engagement platform",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    },
+    {
+      "id": "homepage-attio-2026-12-06",
+      "company": "Attio",
+      "title": "Attio: explain agentic revenue through recognizable sales work",
+      "topics": [
+        "positioning",
+        "homepage",
+        "outreach",
+        "product-demo",
+        "sales"
+      ],
+      "observations": [
+        "Audience and promise: revenue teams are offered a platform spanning pipeline creation, deal progress, and account growth.",
+        "Mechanism: interface examples depict meeting context, account prioritization, record updates, and outreach tied to business signals; navigation connects data, workflows, sequences, and agents.",
+        "Proof and action: the page makes workflow behavior visible and offers sales contact plus a free-start path."
+      ],
+      "inferences": [
+        "Recognizable sales tasks help interpret an abstract agentic category; tying an outreach example to a signal illustrates relevance more concretely than generic personalization claims."
+      ],
+      "transfer": "Show the evidence behind a proposed message and the actual workflow it enters. Explain the buyer's job before relying on a new category term.",
+      "limits": "Displayed people, accounts, and scenarios were not independently verified as customer results. A text-only skill must not imply access to meeting history, live signals, or record mutation.",
+      "outcomes": "No verified causal outcome or performance comparison was available.",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://attio.com/",
+          "title": "Attio — The CRM for agentic revenue",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    },
+    {
+      "id": "homepage-clay-2026-12-06",
+      "company": "Clay",
+      "title": "Clay: connect data infrastructure to named revenue workflows",
+      "topics": [
+        "positioning",
+        "homepage",
+        "outreach",
+        "developer-marketing",
+        "proof"
+      ],
+      "observations": [
+        "Audience and promise: GTM builders are offered infrastructure combining data, agent workflows, and revenue plays.",
+        "Mechanism: examples cover sourcing, inbound qualification, scoring, outbound, enrichment, and advertising; a copyable coding-agent setup path supplements trial and demo routes.",
+        "Proof and action: the page includes testimonials and supplier-reported customer outcomes, but the extracted presentation contains repeated labels and some placeholder navigation text."
+      ],
+      "inferences": [
+        "Named plays can translate infrastructure breadth into buyer-recognizable work. A setup prompt reduces the distance between product interest and an agent-assisted implementation attempt."
+      ],
+      "transfer": "Connect technical inputs to a few explicit business tasks and provide a real setup path. Separate displayed claims from independently validated results.",
+      "limits": "Extraction ambiguity makes some testimonial-to-result attribution unreliable. Do not borrow the platform's scale, data access, or reported outcome numbers for an early instruction-only product.",
+      "outcomes": "No customer metric was adopted as verified evidence or proof of homepage effectiveness.",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://www.clay.com/",
+          "title": "Clay — Build systems to grow revenue",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    },
+    {
+      "id": "homepage-clerk-2026-12-06",
+      "company": "Clerk",
+      "title": "Clerk: make copy-to-agent a concrete implementation action",
+      "topics": [
+        "homepage",
+        "activation",
+        "developer-marketing",
+        "product-demo",
+        "positioning"
+      ],
+      "observations": [
+        "Audience and promise: app builders are offered a complete authentication and user-management layer.",
+        "Mechanism: the page presents authentication components and distinguishes user, organization, enterprise, and agent use cases.",
+        "Proof and action: a copy-to-agent setup prompt points to a skill resource, while interface examples expose the resulting sign-in, organization, and account-management components; recognizable brand logos also appear."
+      ],
+      "inferences": [
+        "The copied text names a specific implementation job, making the action more concrete than asking users to copy an unexplained general prompt."
+      ],
+      "transfer": "When the next step is pasting into an agent, connect the copy button to the exact task and explain what should happen next. Show the resulting artifact.",
+      "limits": "The referenced installation skill was not executed and end-to-end setup was not tested. A prompt alone does not grant tools, authentication, API access, or guaranteed successful integration.",
+      "outcomes": "No evidence establishes that this copy-to-agent route converts better than another onboarding route.",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://clerk.com/",
+          "title": "Clerk — Authentication and user management",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    },
+    {
+      "id": "homepage-tally-2026-12-06",
+      "company": "Tally",
+      "title": "Tally: align a low-commitment CTA with a familiar creation model",
+      "topics": [
+        "homepage",
+        "activation",
+        "offers",
+        "positioning",
+        "proof"
+      ],
+      "observations": [
+        "Audience and promise: people creating forms and surveys are offered a simple, free starting experience.",
+        "Mechanism: document-like typing and insertable blocks explain creation; AI-assisted creation is another route.",
+        "Proof and action: form creation is offered before signup according to the page. Logos and endorsements provide social proof; unlimited usage language is qualified by a linked fair-use condition."
+      ],
+      "inferences": [
+        "A familiar document interaction can reduce explanation needs, while spelling out the lack of initial signup clarifies the first click's commitment."
+      ],
+      "transfer": "Match the CTA to the first usable action, explain a familiar interaction model, and place meaningful offer restrictions where they can be found.",
+      "limits": "The no-signup path and fair-use terms were observed as page statements, not tested end to end. A free offer should not be copied unless the product's actual access and cost model support it.",
+      "outcomes": "No verified activation rate or causal evidence for the creation-first flow was available.",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://tally.so/",
+          "title": "Tally — Create forms",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    },
+    {
+      "id": "homepage-framer-2026-12-06",
+      "company": "Framer",
+      "title": "Framer: pair AI generation with visible user control over the result",
+      "topics": [
+        "positioning",
+        "homepage",
+        "product-demo",
+        "activation",
+        "design"
+      ],
+      "observations": [
+        "Audience and promise: website creators are offered agent-assisted site building with an editable design canvas.",
+        "Mechanism: the page walks through generation, canvas refinement, and publication, then depicts CMS and code-related agent tasks.",
+        "Proof and action: interface examples and customer links accompany free-start routes; editability is emphasized as part of the product mechanism."
+      ],
+      "inferences": [
+        "Showing where users refine generated output can answer a likely concern about losing control, rather than presenting generation as the entire job."
+      ],
+      "transfer": "For AI-assisted work, demonstrate how the user inspects, changes, and finishes the artifact. Connect creation to the remaining steps needed for real use.",
+      "limits": "The examples were inspected as page content, not exercised in the product. A skill that drafts copy cannot imply a canvas, hosting, publication, or equivalent editing controls.",
+      "outcomes": "No comparative quality study, completion rate, or homepage conversion evidence was verified.",
+      "evidenceType": "observed_execution",
+      "citations": [
+        {
+          "url": "https://www.framer.com/",
+          "title": "Framer — Website builder and AI design agent",
+          "publishedAt": null,
+          "accessedAt": "2026-12-06",
+          "evidenceNote": "Observed official homepage text and linked action labels; no account creation, product execution, or independent outcome verification."
+        }
+      ],
+      "rights": {
+        "type": "original_analysis",
+        "sourceContentCopied": false,
+        "notes": "Original concise observations and interpretation with source attribution. The underlying public webpage is not assumed MIT; no full webpage text or assets are redistributed."
+      }
+    }
+  ],
+  "excluded": []
+}

@@ -1,0 +1,170 @@
+{
+  "scope": "Direct function probes of current local code; not browser interaction or user testing",
+  "catalogSize": 897,
+  "instructionsIncluded": 466,
+  "sourceOnly": 431,
+  "repeatedTitleGroups": 49,
+  "skillsWithRepeatedTitle": 143,
+  "results": [
+    {
+      "query": "copywriting",
+      "total": 134,
+      "firstSix": [
+        {
+          "title": "Copywriting",
+          "author": "Corey Haines",
+          "sourceOnly": false
+        },
+        {
+          "title": "Copywriting",
+          "author": "jk-0001",
+          "sourceOnly": true
+        },
+        {
+          "title": "Copywriting",
+          "author": "mblode",
+          "sourceOnly": true
+        },
+        {
+          "title": "Copywriting",
+          "author": "sickn33",
+          "sourceOnly": true
+        },
+        {
+          "title": "Copywriting",
+          "author": "supabase",
+          "sourceOnly": true
+        },
+        {
+          "title": "Copywriting",
+          "author": "vm0-ai",
+          "sourceOnly": true
+        }
+      ]
+    },
+    {
+      "query": "copywritting",
+      "total": 0,
+      "firstSix": []
+    },
+    {
+      "query": "increase conversions",
+      "total": 1,
+      "firstSix": [
+        {
+          "title": "App icon optimization",
+          "author": "eronred",
+          "sourceOnly": false
+        }
+      ]
+    },
+    {
+      "query": "CRO",
+      "total": 155,
+      "firstSix": [
+        {
+          "title": "CRO",
+          "author": "Corey Haines",
+          "sourceOnly": false
+        },
+        {
+          "title": "CRO funnel",
+          "author": "dirnbauer",
+          "sourceOnly": true
+        },
+        {
+          "title": "Cross border ecommerce",
+          "author": "nexscope-ai",
+          "sourceOnly": false
+        },
+        {
+          "title": "CRO methodology",
+          "author": "wondelai",
+          "sourceOnly": true
+        },
+        {
+          "title": "Cross-platform attribution health audit",
+          "author": "agricidaniel",
+          "sourceOnly": false
+        },
+        {
+          "title": "Microsoft ads deep analysis",
+          "author": "agricidaniel",
+          "sourceOnly": false
+        }
+      ]
+    },
+    {
+      "query": "write ad copy",
+      "total": 15,
+      "firstSix": [
+        {
+          "title": "Landing page copywriter",
+          "author": "onewave-ai",
+          "sourceOnly": false
+        },
+        {
+          "title": "Ads create: campaign concept & copy brief generator",
+          "author": "agricidaniel",
+          "sourceOnly": false
+        },
+        {
+          "title": "Content research writer",
+          "author": "composiohq",
+          "sourceOnly": true
+        },
+        {
+          "title": "UGC scriptwriter",
+          "author": "motion-creative",
+          "sourceOnly": true
+        },
+        {
+          "title": "Ads generate: AI ad image generator",
+          "author": "agricidaniel",
+          "sourceOnly": false
+        },
+        {
+          "title": "Copywriting",
+          "author": "Corey Haines",
+          "sourceOnly": false
+        }
+      ]
+    },
+    {
+      "query": "ad copy",
+      "total": 47,
+      "firstSix": [
+        {
+          "title": "Paid ad copy adapter",
+          "author": "archive-dot-com",
+          "sourceOnly": true
+        },
+        {
+          "title": "Ads create: campaign concept & copy brief generator",
+          "author": "agricidaniel",
+          "sourceOnly": false
+        },
+        {
+          "title": "AI UGC ads",
+          "author": "tech-leads-club",
+          "sourceOnly": true
+        },
+        {
+          "title": "UGC ads",
+          "author": "pika-labs",
+          "sourceOnly": true
+        },
+        {
+          "title": "Antislop-copywriting",
+          "author": "miqdadbadjuber",
+          "sourceOnly": true
+        },
+        {
+          "title": "Thought leadership",
+          "author": "gtmagents",
+          "sourceOnly": false
+        }
+      ]
+    }
+  ]
+}

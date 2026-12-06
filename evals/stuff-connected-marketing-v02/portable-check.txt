@@ -1,0 +1,57 @@
+**Positioning**
+
+Invoice Nudge is a reminder email drafting tool for freelance designers who send at least five invoices a month and currently write reminders manually. Paste an invoice due date and your notes to get a draft you can review and send.
+
+The value to test is whether those drafts are useful enough to replace writing each reminder yourself. It’s a poor fit for anyone who needs payment tracking or automatic follow-ups.
+
+I’d replace “Automatically chase every late payment.” It promises capabilities Invoice Nudge doesn’t have. Use the headline below.
+
+**Short homepage**
+
+**Draft your next invoice reminder.**
+
+For freelance designers who send five or more invoices a month and write payment reminders by hand.
+
+Paste the invoice due date and your notes. Invoice Nudge turns them into a reminder email for you to review, edit and send.
+
+**[Start your 7-day trial]**
+
+No card required. €9/month after the trial.
+
+**From notes to a draft**
+
+1. Enter the invoice due date.
+2. Add the details and tone you want.
+3. Review the draft, check whether payment is still outstanding, and send it yourself.
+
+*Illustrative example*
+
+Your input:  
+“Due 3 December. Sam, €600 logo project. First reminder. Friendly and brief.”
+
+Draft:  
+“Hi Sam, a quick reminder about the €600 invoice for the logo project, which was due on 3 December. Could you let me know when I can expect payment? Thanks.”
+
+Invoice Nudge drafts the wording. It doesn’t read your inbox, check payment status, send emails or automate follow-ups.
+
+**[Start your 7-day trial]**
+
+7 days to try it. No card required. €9/month afterward.
+
+**Outreach email**
+
+Subject: Still writing invoice reminders by hand?
+
+Hi [First name],
+
+If you send five or more design invoices a month and write the reminders yourself, Invoice Nudge might be useful.
+
+Paste an invoice due date and your notes, and it drafts a reminder email. You check whether payment is still outstanding, review the wording and send it yourself.
+
+You can try it for 7 days without a card. It’s €9/month afterward.
+
+Start your trial: [trial link]
+
+[Your name]
+
+*Before publishing, connect both homepage buttons and the email link to the trial. There are no customer results yet, so the page uses a clearly labelled example to show the workflow.*

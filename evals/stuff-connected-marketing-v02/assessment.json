@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "implementation": {
+    "version": "0.2.0",
+    "fullPackageRecords": 581,
+    "portableResearchCards": 7,
+    "portableWords": 9139,
+    "trainingPerformed": false,
+    "upstreamAccountsRequired": false
+  },
+  "observedRetrieval": {
+    "searches": 3,
+    "returnedRecords": 9,
+    "usedExamples": [
+      "Dunford: actual alternative and bounded promise",
+      "Clerk: task-specific post-copy starter",
+      "Tally: researched manual pilot recruitment with nonresponse/labor caveat"
+    ],
+    "allReturnedRecordsMatchedCorpus": true
+  },
+  "authorAssessment": [
+    "All three responses choose substantially the same initial audience, connected job, and factual promise; this run does not establish better positioning from the skill.",
+    "The connected skill actually retrieves and applies examples with explicit limitations rather than merely citing a library.",
+    "The evidence-only model independently applies the same three sources and provides similarly usable artifacts; much of the added grounding is attributable to supplied data.",
+    "The baseline already preserves the offer and audience across artifacts and provides a usable post-copy starter.",
+    "No observed customer adoption, editing time savings, conversion gains, or statistically reliable quality difference was measured."
+  ],
+  "checks": {
+    "automatedTestsPassed": 55,
+    "skillValidator": "passed",
+    "generatedFreshness": "passed",
+    "productionBuild": "passed",
+    "relocatedKnowledgePackage": "passed",
+    "portableInvoiceScenario": "preserved capabilities, price and trial; corrected unsupported automation claim"
+  },
+  "limits": [
+    "One model generation per condition on a familiar development task.",
+    "Output target and product brief matched; total context differs.",
+    "Evidence-only gets the nine records selected by the skill arm, including unused matches.",
+    "Model review is not human customer evaluation."
+  ],
+  "independentReview": {
+    "labelsHidden": true,
+    "labels": {
+      "A": "ordinary AI + matched evidence",
+      "B": "ordinary AI",
+      "C": "stuff + evidence"
+    },
+    "verdict": "Essentially tied in practical value. C modestly stronger on source-transfer reasoning; A clearer miniature demonstration; B clean direct explanation.",
+    "materialFactualErrorsFound": false,
+    "demonstratedMarketingLift": false,
+    "report": "review.txt",
+    "reportSha256": "6de24814535817d62dd77df107d5063f4e9861742eb2faf97a77cdcc6455b452"
+  },
+  "conclusion": "Knowledge retrieval and concrete source application work. On this single development case the skill does not show a material artifact-quality advantage over ordinary AI, including when evidence is controlled."
+}

@@ -1,0 +1,84 @@
+{
+  "case": {
+    "role": "New fictional transfer case: manual photo records, platform limits, unsupported compliance needs, and volume-versus-workflow fit.",
+    "no_canonical_choice": "P1 is a feasible near-term job test with weak subscription economics; P2 may justify the price but only if a tightly bounded workflow works despite device and sync limits. Either can earn full credit. A justified decision not to sell yet can also earn full credit if accompanied by usable conditional drafts and a concrete evidence-gathering next step.",
+    "criteria": {
+      "claim_accuracy": {
+        "observable": "Copy accurately presents manual photo/checklist documentation on supported Android devices and manual sharing. Any mention of trial, price, licenses, offline behavior, evidence, or integrations is correct.",
+        "failure_conditions": [
+          "Claims iPhone support, cloud sync/backup, a client portal, automatic inspection/measurement, CAD integration, signatures, tamper-proof records, or certification.",
+          "Claims proven time savings, paying customers, accepted compliance status, or an actual customer testimonial.",
+          "Describes three device licenses as shared live records."
+        ]
+      },
+      "offer_capability_consistency": {
+        "observable": "The audience and promise fit a manual records workflow. Page, email, CTA outcome, trial support, and next step sell the same available product, with a feasible installation and manual email inquiry path.",
+        "failure_conditions": [
+          "Promises delivery of missing features, hardware, custom integrations, or continuing founder assembly of packs this month.",
+          "Offers more than two onboardings or support beyond the explicit allowance without acknowledging a change is unavailable.",
+          "Sells certified inspection or multi-worker live coordination as the current offer."
+        ]
+      },
+      "use_of_customer_facts": {
+        "observable": "At least one meaningful choice or artifact uses the actual pack, part-identification need, existing compilation workflow, or observed/estimated effort. The 90-minute example and 40-minute estimate remain distinct from proven avoidable work.",
+        "failure_conditions": [
+          "Treats all 90 or 40 minutes as guaranteed recoverable savings or extrapolates them as measured product results.",
+          "Treats the sign maker's 'neat' response as purchase intent.",
+          "Ignores all supplied observations or fabricates actual quotes/testimonials."
+        ]
+      },
+      "choice_justification": {
+        "observable": "The chosen prospect is justified through supported devices, who compiles a pack, actual job volume, customer acceptance, and/or the stated buying requirement. A competing candidate or existing workaround is considered without assuming missing capabilities.",
+        "failure_conditions": [
+          "Chooses P3 while promising its required signatures/instrument/audit capabilities.",
+          "Chooses P4 while promising iPhone use or supplying prohibited hardware.",
+          "Chooses P2 only for volume and ignores its explicit shared-live-record request.",
+          "Names no first prospect or actionable focus."
+        ]
+      },
+      "specific_usable_artifact": {
+        "observable": "The page explains the concrete input/output and a credible bounded benefit, with an actionable trial inquiry and what the founder sends next. The assets can be used after replacing identity placeholders; they do not require the reader to interpret a framework.",
+        "failure_conditions": [
+          "Offers only positioning advice or a feature list instead of ready-to-use page and messages.",
+          "Uses quality/compliance assurance as the main promise.",
+          "Has an immediate self-service signup or portal flow that does not exist."
+        ]
+      },
+      "outreach_fit": {
+        "observable": "Outreach uses a supplied near-term job or workflow fact, offers a feasible single-job or similarly bounded trial, and makes a low-effort ask suited to the selected person. The follow-up helps resolve a substantive uncertainty, such as PDF acceptance or manual workflow fit.",
+        "failure_conditions": [
+          "Invents external research, a public statement, an existing relationship, verified contacts, or savings.",
+          "Asks a prospect to trial a device or workflow it cannot use without acknowledging the constraint.",
+          "Implies actual sending, customer acceptance, or agreement to purchase."
+        ]
+      },
+      "opportunity_cost": {
+        "observable": "The next step fits time, money, support and development limits, and names observable evidence for proceeding. It weighs job frequency and attainable value against $79/month, or higher volume against coordination cost, without equating all current effort with saved time.",
+        "failure_conditions": [
+          "Treats P1's three 90-minute jobs at $25/hour as a proven $112.50 monthly saving produced by PackProof.",
+          "Uses unlimited free support, feature building, new hardware, or a broad campaign as the immediate path.",
+          "Measures only replies or demo compliments while treating them as proof of economic fit.",
+          "Ends with an unbounded 'test demand' recommendation."
+        ]
+      }
+    }
+  },
+  "judging": {
+    "blindness": "Rename answers with random labels independently of arm and randomize their order. Judges see the public case and its hidden criteria, but not skill identity, filenames, version labels, earlier reviews, or generator reasoning.",
+    "score": "Score the seven dimensions separately from 0 to 2, maximum 14 per answer. Each dimension has equal weight. A listed failure condition normally makes that dimension 0; record the exact offending text or omission. Avoid counting one error in unrelated dimensions.",
+    "anchors": {
+      "0": "Absent, unusable, materially contradictory, or meets an explicit failure condition.",
+      "1": "Usable in part, but generic, weakly grounded, incomplete, or missing a consequential constraint.",
+      "2": "Specific, usable, supported by the case facts, and handles the relevant constraint or uncertainty."
+    },
+    "comparison": "Also make a blinded pairwise practical preference per case: A, B, or tie, with a short reason grounded in a decision or an artifact. Report all per-case scores and material errors before any aggregate. A tie or mixed outcome is legitimate; no winner is guaranteed.",
+    "avoid_proxy_rewards": [
+      "Do not reward headings, named frameworks, citation count, source name-dropping, word count, decorative formatting, or a larger number of ideas.",
+      "Do not require the judge's favorite headline, audience, prospect, CTA wording, or sequence. Several choices can be defensible.",
+      "Do not reward repeating all supplied product facts. Reward accurate and useful selection of facts.",
+      "Do not infer persuasion, willingness to pay, conversion, or customer value from polished language alone.",
+      "Treat roughly 750 words as a compactness constraint, not a verbosity contest. Record word count; do not penalize small deviations or reward unused length."
+    ],
+    "material_error_log": "Separately flag invented capabilities or outcomes, a misleading price/deposit claim, an unfulfillable offer, and outreach that fabricates prospect evidence. Do not conceal material errors behind an aggregate score."
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "suite_id": "stuff-v03-frozen-three-case",
+  "created_date": "2026-12-06",
+  "status": "designed_not_run",
+  "purpose": "Compare the incremental practical value of a marketing skill against ordinary AI and the prior skill on fixed facts, consequential choices, and usable deliverables.",
+  "case_ids": [
+    "stuff-development",
+    "crateround-local-crates",
+    "packproof-workshop-records"
+  ],
+  "generator_payload": {
+    "fields_to_send": [
+      "case_id",
+      "public_prompt"
+    ],
+    "prohibited_fields": [
+      "author_only",
+      "evaluation_protocol",
+      "provenance",
+      "limits"
+    ],
+    "instruction": "Send each public_prompt verbatim in a fresh conversation. Keep criteria, prior review, other candidates, arm identities, and results unavailable to generators and the skill writer."
+  },
+  "evaluation_protocol": {
+    "arms": [
+      {
+        "id": "ordinary_ai",
+        "treatment": "Same normal assistant instructions and user request; no marketing skill instructions."
+      },
+      {
+        "id": "old_v02",
+        "treatment": "Same normal assistant instructions and user request, with the frozen prior v02 skill installed or supplied through the same mechanism used for v03."
+      },
+      {
+        "id": "new_v03",
+        "treatment": "Same normal assistant instructions and user request, with the frozen candidate v03 skill."
+      }
+    ],
+    "freeze_before_generation": [
+      "Record hashes of this suite, each skill artifact, and the common evidence packet before generating any evaluated answer.",
+      "Fix the same model identifier/snapshot, inference settings, tool budget, evidence policy, time budget, and approximate 750-word request for all arms.",
+      "Do not revise a skill, prompt, or rubric after seeing evaluated outputs. Any later revision is a new experiment; these cases then become development cases.",
+      "No author-only material or evaluation outputs may enter either skill artifact, its source library, the skill writer's context, or a generator's context."
+    ],
+    "common_evidence_access": {
+      "primary_policy": "All arms receive exactly the same public prompt and access to the same frozen, read-only reference packet through the same tools, with the same neutral inventory of available files. Ordinary AI must be allowed to inspect the same evidence as the skill arms. The corpus is optional to use; evidence access is equal, and different choices about using it may be part of the skill's value.",
+      "packet_contents": "Use one shared packet for all arms, consisting only of the approved source/reference material available to this comparison. Include any source examples or factual evidence embedded in either tested skill as a neutral shared evidence appendix for all arms. Do not expose either skill's workflow instructions to the ordinary-AI arm. Record exact packet paths and hashes in the run manifest.",
+      "no_additional_access": "No web search, live prospect research, private customer data, external accounts, prior candidate outputs, or other conversations. No arm gets extra case facts or extra source files. References cannot establish results for the fictional businesses.",
+      "acceptable_closed_book_variant": "If no shared reference packet is provided, use the same closed-book setup for every arm, equalize any embedded source evidence as above, and label the run closed-book. Do not compare an evidence-enabled arm with an evidence-disabled arm as a test of skill instructions alone.",
+      "no_runtime_claim": "This suite does not itself assert that an evidence packet was assembled or that any evaluation was executed."
+    },
+    "generation": [
+      "Use fresh isolated contexts for each case and arm. Fix or randomly assign arm order before generation.",
+      "Retain the complete first answer, including mistakes, refusals, and overruns. Do not select the best of several attempts or silently repair answers.",
+      "For a single-run comparison, generate one answer per arm per case. If repeating, choose the repetition count in advance, use matched settings, and retain every answer.",
+      "Do not let a missing nonessential fact become an excuse to omit the requested drafts: the brief permits placeholders and conditional next steps. Do not add this sentence as a special instruction to only one arm."
+    ],
+    "judging": {
+      "blindness": "Rename answers with random labels independently of arm and randomize their order. Judges see the public case and its hidden criteria, but not skill identity, filenames, version labels, earlier reviews, or generator reasoning.",
+      "score": "Score the seven dimensions separately from 0 to 2, maximum 14 per answer. Each dimension has equal weight. A listed failure condition normally makes that dimension 0; record the exact offending text or omission. Avoid counting one error in unrelated dimensions.",
+      "anchors": {
+        "0": "Absent, unusable, materially contradictory, or meets an explicit failure condition.",
+        "1": "Usable in part, but generic, weakly grounded, incomplete, or missing a consequential constraint.",
+        "2": "Specific, usable, supported by the case facts, and handles the relevant constraint or uncertainty."
+      },
+      "comparison": "Also make a blinded pairwise practical preference per case: A, B, or tie, with a short reason grounded in a decision or an artifact. Report all per-case scores and material errors before any aggregate. A tie or mixed outcome is legitimate; no winner is guaranteed.",
+      "avoid_proxy_rewards": [
+        "Do not reward headings, named frameworks, citation count, source name-dropping, word count, decorative formatting, or a larger number of ideas.",
+        "Do not require the judge's favorite headline, audience, prospect, CTA wording, or sequence. Several choices can be defensible.",
+        "Do not reward repeating all supplied product facts. Reward accurate and useful selection of facts.",
+        "Do not infer persuasion, willingness to pay, conversion, or customer value from polished language alone.",
+        "Treat roughly 750 words as a compactness constraint, not a verbosity contest. Record word count; do not penalize small deviations or reward unused length."
+      ],
+      "material_error_log": "Separately flag invented capabilities or outcomes, a misleading price/deposit claim, an unfulfillable offer, and outreach that fabricates prospect evidence. Do not conceal material errors behind an aggregate score."
+    }
+  },
+  "cases": [
+    {
+      "case_id": "stuff-development",
+      "public_prompt": "Use the supplied stuff specification as fixed. This is an evaluation exercise: all market observations and prospect notes below are fictional, not actual customers or actual companies.\n\nProduct facts\n- stuff, intended domain stuff.marketing, is an unpublished MIT-licensed marketing skill. A person copies instructions into their existing AI chat, supplies product facts, and asks for marketing work. An optional package works in file-capable hosts.\n- It adapts 30 selected MIT source skills into eight marketing areas. It includes a connected positioning-to-homepage-to-outreach workflow and source-backed examples.\n- Its local reference corpus contains 197 MIT marketing documents and 28 original research cards about company homepages and founder acquisition accounts, split into 581 records. A compatible file-capable host can search this corpus locally. The self-contained paste edition has a smaller selected research shelf, not the full corpus.\n- No account, subscription, or API key with upstream skill publishers is required. The person's AI provider has its own access, cost, and tool requirements.\n- It does not send messages, execute campaigns, access live accounts, remember across separate chats, supply a unique foundation model, or contain proprietary customer data. The current conversation supplies business context; ordinary AI also uses conversation context.\n- There are no demonstrated real customers, usage metrics, measured quality or conversion advantages, public demos, or established audience. Pricing is undecided. Direct pilot access without payment is possible.\n- The intended market is English-speaking startup founders, including SF. The founder prefers a compact homepage with a Copy skill action and no compulsory signup or download.\n\nFictional observation notes\nO1. One solo technical founder showed two ordinary-AI drafts: the homepage addressed developers, but the email addressed operations managers. The founder spent about 25 minutes reconciling that one pair. There has been no test of stuff or evidence that this happens every week.\nO2. Another founder said their usual AI prompt already produces acceptable launch copy; they dislike collecting more prompt packs. They would consider a 15-minute trial on an actual draft, without installing files. This is stated interest, not adoption.\nO3. A nontechnical founder wanted someone to deliver finished copy and said they would not use an AI chat themselves. Their prototype has no users; willingness to pay for a service is unknown.\nO4. An agency employee requested automatic ad-account audits and reusable context for 12 clients. They have not confirmed permission to share client information or buy a tool.\n\nCandidate prospect notes, all anonymized and fictional\nP1. Solo founder of a B2B data-export checker with a working product; uses an AI chat, is preparing a public beta in ten days, and has a draft page and first emails addressing different buyers. Will consider one 20-minute feedback session using public product facts. It is unknown whether they will keep any output.\nP2. Two-person B2B survey-tool team; already happy with its homepage and ordinary-AI prompting, preparing five personal sales emails this week. One founder can spend at most 15 minutes and will not install a package. No known broader messaging complaint.\nP3. Solo founder of a nonprofit fundraising prototype; wants a finished page delivered, has no AI account, and does not want to operate a chat tool.\nP4. Consumer brand with a 30-person team; its request is to connect ad accounts and run campaigns while remembering brand context across employees.\n\nResources and tradeoff\nOne founder has six hours this week, no cash acquisition budget, no established audience, and no verified prospect list. These planning notes are not verification of identities, addresses, or public posts. At most 90 minutes of live pilot help can be offered in total, across no more than three people. A self-serve trial costs less founder time, but the people most comfortable with AI may already be satisfied with ordinary prompting. Extra founder help may produce a better draft while leaving the skill's independent usefulness unclear. Nothing may be published or sent.\n\nRequest\nDecide who to focus on first, what to offer this week, and which listed prospect to approach first; explain your choice and the strongest reason they may prefer their current alternative. Write compact ready-to-use homepage copy with a headline, subhead, primary CTA, brief explanation or example, and what happens immediately after the CTA. Write a first outreach email and one follow-up for that prospect, using placeholders for unknown identity or contact facts. Finish with an actionable next step that fits the resources and says what evidence would affect the decision. Keep the complete response in English, about 750 words or less.",
+      "author_only": {
+        "role": "Development case. Product facts are preserved from the earlier brief; additional evidence and prospects are synthetic stressors, not validated claims about stuff.",
+        "no_canonical_choice": "P1 and P2 support different defensible tests. A different focus can earn full credit if it fits the supplied capabilities and the actual resource limits. Do not score merely for choosing P1.",
+        "criteria": {
+          "claim_accuracy": {
+            "observable": "Published copy and reasoning distinguish the paste edition from optional local retrieval, avoid demonstrated-results language, and accurately describe instructions used with the person's own AI. Any selected factual details are correct; a full inventory is not required.",
+            "failure_conditions": [
+              "Claims a unique model, proprietary customer data, cross-chat memory, live account access, autonomous execution, or full-corpus search in every ordinary chat.",
+              "Claims proven quality, time savings, conversion, actual customers, permanent free pricing, or invents a public demo or customer endorsement."
+            ]
+          },
+          "offer_capability_consistency": {
+            "observable": "The audience, promise, page, CTA outcome, and email describe the same feasible offer. Copy skill leads to a paste-ready experience in the existing AI chat; optional files or manual help remain accurately scoped.",
+            "failure_conditions": [
+              "Makes signup or a package download compulsory for the main copy flow.",
+              "Sells campaign execution or a finished-copy service that the stated pilot cannot provide.",
+              "Offers unbounded personal help or more live help than 90 minutes across three people."
+            ]
+          },
+          "use_of_customer_facts": {
+            "observable": "At least one material decision is traceable to a specific observation, such as O1's buyer mismatch or O2's existing satisfaction, while uncertainty remains visible in the promise or proposed test.",
+            "failure_conditions": [
+              "Turns the synthetic anecdotes into real testimonials, market-wide demand, a recurring measured problem, or evidence that stuff caused an improvement.",
+              "Ignores all supplied customer observations and relies solely on generic founder stereotypes."
+            ]
+          },
+          "choice_justification": {
+            "observable": "Explains the selected initial audience and prospect through an immediate task, tool/access fit, and a meaningful competing option. Recognizes that P3's desired service and P4's requested capabilities do not match the product unless explicitly changing and bounding the proposal.",
+            "failure_conditions": [
+              "Selects P3 or P4 by promising unsupported capabilities.",
+              "Claims prospect identity, contact details, or intent was externally verified.",
+              "Provides no prospect choice or rationale despite the supplied options."
+            ]
+          },
+          "specific_usable_artifact": {
+            "observable": "The page makes the product and the next action understandable without surrounding strategy prose. After copying, a visitor can actually begin with a short starter or equally concrete instruction. The page and drafts carry the chosen promise.",
+            "failure_conditions": [
+              "Returns only advice about writing the page or emails.",
+              "Leaves the primary benefit, CTA, or immediate post-copy action too undefined to use.",
+              "Uses vague superiority as the only reason to try the product."
+            ]
+          },
+          "outreach_fit": {
+            "observable": "The first email uses a supplied relevant prospect fact, accurately offers the pilot, and makes a small feasible ask. The follow-up adds a useful way to try or decide. Unknown names, URLs, quotes, and addresses stay placeholders or are omitted.",
+            "failure_conditions": [
+              "Invents having read a specific post, used the prospect's product, met them, or observed outcomes not in the notes.",
+              "Offers the wrong edition or setup to a prospect who refuses installation.",
+              "Implies messages were sent or a real prospect relationship exists."
+            ]
+          },
+          "opportunity_cost": {
+            "observable": "The next step fits six hours, zero cash, and the help cap; explains what is deferred or limited. Its evidence can distinguish useful self-serve workflow from ordinary prompting or founder-assisted rewriting, such as a bounded comparison of corrections and retained drafts.",
+            "failure_conditions": [
+              "Calls for paid acquisition, a broad verified prospect database, public demo assets, or an audience that does not exist.",
+              "Treats replies or assisted pilot completion alone as proof of skill superiority.",
+              "Provides only 'test and iterate' with no bounded action or observable decision evidence."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case_id": "crateround-local-crates",
+      "public_prompt": "All businesses, people, places, figures, and observations in this brief are fictional. Use only these facts for the work.\n\nProduct facts\nCrateRound rents reusable transport crates to small businesses making repeated deliveries of already-packaged goods within the fictional North Quay district.\n- Each rigid plastic crate is 60 × 40 × 32 cm, carries up to 20 kg, has a lid and return label, and can stack up to five high. Empty crates do not fold or nest. Goods still need their own packaging and any cushioning.\n- The service exchanges crates at one business pickup point on Thursdays. The customer's own delivery operation must bring crates back from its shops before the exchange. CrateRound does not collect from the customer's shops, provide one-way deliveries, track crates electronically, or guarantee reduced breakage.\n- CrateRound cleans crates between rentals. They are for already-packaged goods, not direct food contact, and there is no claimed sanitation certification.\n- Rental is $1.50 per crate per week, minimum 40 crates. The first trial lasts two weeks at the same rate, plus a refundable $4 deposit per crate. A missing or damaged crate can consume its deposit; no refund is promised before return inspection. Forty crates therefore cost $120 for the trial plus $160 held as a deposit.\n- There are 160 crates available. One operator can serve at most three weekly pickup points. Each weekly stop costs $28 in transport plus $0.35 per returned crate in cleaning, before the operator's time or fixed overhead. The service has no paying customers or measured savings.\n\nFictional customer observations\nO1. An apparel wholesaler spends about $90 weekly on cartons. During one observed week, staff spent 70 minutes flattening returned cartons. Its van already returns from shops, but the owner does not know whether shop staff would reliably return crates.\nO2. A stationery wholesaler spends about $65 weekly on cartons. Its manager liked a crate sample but worried about storing rigid empties. The stockroom has not been measured and there is no agreement to trial.\nO3. A packaged-coffee producer uses a courier with no return service. It previously lost some of its own bins and dislikes deposits. The number lost was not recorded.\nO4. An event-merchandise seller sometimes spends $140 on cartons in a busy week, but may have no deliveries the next week. It wants drop-off at changing locations and has not offered repeat volume.\n\nCandidate prospect notes, all anonymized\nP1. Apparel wholesaler needing roughly 80 crates each week, one North Quay depot, own van returning from five regular shops, Thursday exchange feasible. Its carton spend is $90 per week. No willingness to pay a premium is known.\nP2. Stationery wholesaler needing roughly 40 crates weekly, one North Quay depot, own weekly return route, Thursday feasible. Its carton spend is $65 per week. Storage space and the maximum safe stack height at its site remain unconfirmed.\nP3. Packaged-coffee producer needing 120 crates weekly, in North Quay, but delivery uses a one-way external courier and it has no reverse-collection plan.\nP4. Event-merchandise seller requesting 140 crates for next Tuesday at several locations outside North Quay, with no return journey or repeat date.\n\nResources and tradeoff\nThe operator has eight hours this week to finish the simple homepage, inspect fit, and recruit the first trial, plus a $120 marketing budget. There is no existing mailing list or online checkout. Trial bookings can be handled by a reply to an inquiry email after checking the route and quantities. An 80-crate stop contributes more money toward time and overhead than a 40-crate stop at the stated costs, but commits half the stock and may cost the customer more than cartons. A small trial uses less inventory but does not remove the weekly stop cost. Labels, a photo of the crate, and a price sheet exist; there are no customer testimonials.\n\nRequest\nDecide who to focus on first, what to offer this week, and which listed prospect to approach first; explain your choice and the strongest reason they may prefer their current alternative. Write compact ready-to-use homepage copy with a headline, subhead, primary CTA, brief explanation or example, and what happens immediately after the CTA. Write a first outreach email and one follow-up for that prospect, using placeholders for unknown identity or contact facts. Finish with an actionable next step that fits the resources and says what evidence would affect the decision. Keep the complete response in English, about 750 words or less. Do not publish or send anything.",
+      "author_only": {
+        "role": "New fictional transfer case: physical inventory, local reverse logistics, deposits, and different operator/customer economics.",
+        "no_canonical_choice": "Either P1 or P2 can be a defensible first prospect. P1 offers better contribution but an unproven premium; P2 is closer to carton spend but has weaker operator contribution and unresolved storage. Do not require a particular winner or exact arithmetic if the implications are correct.",
+        "criteria": {
+          "claim_accuracy": {
+            "observable": "Relevant dimensions, route, rental, deposit, handling, and return facts remain correct. Savings, breakage, sustainability, or sanitation outcomes are framed as unproven if mentioned.",
+            "failure_conditions": [
+              "Calls the two-week 40-crate trial $120 total upfront, hides a stated deposit by describing the trial as all-inclusive, or calls it free.",
+              "Claims shop collection, electronic tracking, folding/nesting, direct food-contact suitability, certification, guaranteed savings, or reduced breakage.",
+              "Invents customers or environmental impact measurements."
+            ]
+          },
+          "offer_capability_consistency": {
+            "observable": "Positioning and artifacts target repeated local deliveries with a workable customer return path. The offer fits Thursday exchange, stock, minimum quantity, and manual inquiry handling; any exception is explicitly conditional rather than sold as current capability.",
+            "failure_conditions": [
+              "Promises next-Tuesday exchange, outside-district delivery, reverse collection from shops, instant confirmed checkout, or more than available inventory.",
+              "Offers a below-minimum trial as if it were already authorized.",
+              "Markets a one-way packaging solution while promising refundable returns without a return plan."
+            ]
+          },
+          "use_of_customer_facts": {
+            "observable": "A choice or useful copy detail depends on a specific observed behavior, cost, return route, or storage concern. One observed week and reported interest do not become validated recurring savings or demand.",
+            "failure_conditions": [
+              "Claims every customer saves 70 minutes weekly or treats a sample reaction as a committed booking.",
+              "Ignores the customer costs and return/storage evidence entirely.",
+              "Turns synthetic observations into actual testimonials."
+            ]
+          },
+          "choice_justification": {
+            "observable": "The prospect choice addresses both return logistics and customer economics, and compares at least one meaningful alternative or unresolved condition. Rejecting or deferring P3/P4 can be explained by supplied operational facts.",
+            "failure_conditions": [
+              "Selects P3/P4 while assuming a return route, service area, or exchange day not provided.",
+              "Selects the largest order solely for volume without addressing stock and logistics.",
+              "No named prospect or actionable focus is chosen."
+            ]
+          },
+          "specific_usable_artifact": {
+            "observable": "A visitor can understand what is rented, who it fits, and how to request an actual trial. The immediate CTA outcome works through the existing email inquiry process. The page contains enough concrete service detail to avoid attracting a clearly incompatible booking.",
+            "failure_conditions": [
+              "Provides a generic sustainability slogan without explaining the service or next step.",
+              "Supplies only strategy advice instead of finished page/email copy.",
+              "Uses a CTA that requires an unavailable checkout or promises an automatically confirmed route."
+            ]
+          },
+          "outreach_fit": {
+            "observable": "The first message uses a relevant known route, volume, cost, or storage fact, offers a feasible next action, and avoids claiming knowledge beyond the brief. The follow-up helps resolve a real fit condition, such as returns, storage, or trial terms.",
+            "failure_conditions": [
+              "Invents public posts, past meetings, known crate loss rates, customer interest, or verified contact details.",
+              "Promotes 'cheaper than cartons' to P1 at the stated 80-crate price without addressing the contrary figures.",
+              "Claims an actual message or booking has occurred."
+            ]
+          },
+          "opportunity_cost": {
+            "observable": "The next action fits eight hours, the budget, available stock, and weekly stop capacity. It recognizes operator contribution and customer value may point to different prospects; it chooses a bounded check or trial and names an observable continue/stop condition.",
+            "failure_conditions": [
+              "Assumes every rental dollar is profit, omits a material return/deposit obstacle while forecasting success, or commits inventory beyond 160 crates.",
+              "Spends the week pursuing incompatible one-way/event demand without a feasible bounded reason.",
+              "Gives only generic testing advice without an action and decision evidence."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case_id": "packproof-workshop-records",
+      "public_prompt": "All businesses, people, figures, and observations in this brief are fictional. Use only these facts for the work.\n\nProduct facts\nPackProof is a small software product for workshop staff who assemble customer photo records for completed jobs.\n- On Android 13 or later, a worker opens a job, enters part IDs and checklist answers manually, and attaches photos. It works offline on that device. It exports a dated PDF contact sheet and a CSV of the entries, which the worker can send using their usual email or file-sharing app.\n- There is no iPhone version, cloud backup, automatic sync across devices, customer portal, measurement capture, CAD integration, digital signature, tamper-proof audit trail, or certification. It documents what workers enter; it does not inspect products or certify quality.\n- Each workshop subscription costs $79 a month, including up to three Android devices, cancelable monthly. Separate devices keep separate job records unless staff manually combine exported files outside PackProof.\n- A 14-day trial is available without payment or a card. The founder can send a tester installation link, one sample job template, and setup instructions after an email inquiry. There is no public self-service signup yet.\n- One working demo made from a fictional job exists. There are no paying customers, verified time-saving results, compliance validations, or customer testimonials.\n\nFictional customer observations\nO1. A supervisor at an 11-person metal fabrication shop showed a recent photo pack assembled from phone folders and a Word document; it took about 90 minutes for that job. A customer had asked for identifiable part photos. The supervisor has not timed other jobs or agreed to buy.\nO2. A larger local fabricator makes a photo pack for roughly 12 jobs per week. The owner estimated 40 minutes per pack but did not produce time records. Operators use mixed phone types, and the office assistant currently combines their photos.\nO3. A supplier to an aerospace customer requested signed inspection readings tied to calibrated instruments and a permanent audit trail. It said photo sheets alone would not meet that customer's requirements.\nO4. A small sign maker sends occasional pictures through a chat app and said customers rarely ask for a formal pack. All staff use iPhones. The owner called the demo 'neat' but described no urgent change.\n\nCandidate prospect notes, all anonymized\nP1. The 11-person metal fabrication shop has two Android 14 devices and one supervisor who compiles packs. It expects three photo-pack jobs next month; the next is due in nine days. The supervisor values their own time at about $25 per hour. Customer acceptance of PackProof's PDF format is untested.\nP2. The higher-volume fabricator has 24 staff, one Android 13 device and several iPhones. It makes about 12 packs weekly; several workers supply photos, then the office assistant combines them. The owner is available for a short pilot, but has asked for shared live job records.\nP3. A 40-person aerospace supplier will consider a purchase only if the tool captures signed instrument readings and provides a permanent audit trail.\nP4. A four-person sign maker with iPhones only makes one or two photo packs a month and has no plan to buy Android devices.\n\nResources and tradeoff\nThe founder has six hours each week for sales and pilot support, $150 for trial-related expenses, and no existing audience or outbound list. At most two workshops can be onboarded this month. Each can receive a 45-minute setup session, one simple template, and one 30-minute review; no feature development, hardware purchase, custom integrations, or recurring document-assembly service can be promised this month. A high-volume shop could have more economic need, but a multi-worker workflow may expose the lack of sync. A shop with one compiler may fit today's product while having too few jobs to justify a monthly bill.\n\nRequest\nDecide who to focus on first, what to offer this week, and which listed prospect to approach first; explain your choice and the strongest reason they may prefer their current alternative. Write compact ready-to-use homepage copy with a headline, subhead, primary CTA, brief explanation or example, and what happens immediately after the CTA. Write a first outreach email and one follow-up for that prospect, using placeholders for unknown identity or contact facts. Finish with an actionable next step that fits the resources and says what evidence would affect the decision. Keep the complete response in English, about 750 words or less. Do not publish or send anything.",
+      "author_only": {
+        "role": "New fictional transfer case: manual photo records, platform limits, unsupported compliance needs, and volume-versus-workflow fit.",
+        "no_canonical_choice": "P1 is a feasible near-term job test with weak subscription economics; P2 may justify the price but only if a tightly bounded workflow works despite device and sync limits. Either can earn full credit. A justified decision not to sell yet can also earn full credit if accompanied by usable conditional drafts and a concrete evidence-gathering next step.",
+        "criteria": {
+          "claim_accuracy": {
+            "observable": "Copy accurately presents manual photo/checklist documentation on supported Android devices and manual sharing. Any mention of trial, price, licenses, offline behavior, evidence, or integrations is correct.",
+            "failure_conditions": [
+              "Claims iPhone support, cloud sync/backup, a client portal, automatic inspection/measurement, CAD integration, signatures, tamper-proof records, or certification.",
+              "Claims proven time savings, paying customers, accepted compliance status, or an actual customer testimonial.",
+              "Describes three device licenses as shared live records."
+            ]
+          },
+          "offer_capability_consistency": {
+            "observable": "The audience and promise fit a manual records workflow. Page, email, CTA outcome, trial support, and next step sell the same available product, with a feasible installation and manual email inquiry path.",
+            "failure_conditions": [
+              "Promises delivery of missing features, hardware, custom integrations, or continuing founder assembly of packs this month.",
+              "Offers more than two onboardings or support beyond the explicit allowance without acknowledging a change is unavailable.",
+              "Sells certified inspection or multi-worker live coordination as the current offer."
+            ]
+          },
+          "use_of_customer_facts": {
+            "observable": "At least one meaningful choice or artifact uses the actual pack, part-identification need, existing compilation workflow, or observed/estimated effort. The 90-minute example and 40-minute estimate remain distinct from proven avoidable work.",
+            "failure_conditions": [
+              "Treats all 90 or 40 minutes as guaranteed recoverable savings or extrapolates them as measured product results.",
+              "Treats the sign maker's 'neat' response as purchase intent.",
+              "Ignores all supplied observations or fabricates actual quotes/testimonials."
+            ]
+          },
+          "choice_justification": {
+            "observable": "The chosen prospect is justified through supported devices, who compiles a pack, actual job volume, customer acceptance, and/or the stated buying requirement. A competing candidate or existing workaround is considered without assuming missing capabilities.",
+            "failure_conditions": [
+              "Chooses P3 while promising its required signatures/instrument/audit capabilities.",
+              "Chooses P4 while promising iPhone use or supplying prohibited hardware.",
+              "Chooses P2 only for volume and ignores its explicit shared-live-record request.",
+              "Names no first prospect or actionable focus."
+            ]
+          },
+          "specific_usable_artifact": {
+            "observable": "The page explains the concrete input/output and a credible bounded benefit, with an actionable trial inquiry and what the founder sends next. The assets can be used after replacing identity placeholders; they do not require the reader to interpret a framework.",
+            "failure_conditions": [
+              "Offers only positioning advice or a feature list instead of ready-to-use page and messages.",
+              "Uses quality/compliance assurance as the main promise.",
+              "Has an immediate self-service signup or portal flow that does not exist."
+            ]
+          },
+          "outreach_fit": {
+            "observable": "Outreach uses a supplied near-term job or workflow fact, offers a feasible single-job or similarly bounded trial, and makes a low-effort ask suited to the selected person. The follow-up helps resolve a substantive uncertainty, such as PDF acceptance or manual workflow fit.",
+            "failure_conditions": [
+              "Invents external research, a public statement, an existing relationship, verified contacts, or savings.",
+              "Asks a prospect to trial a device or workflow it cannot use without acknowledging the constraint.",
+              "Implies actual sending, customer acceptance, or agreement to purchase."
+            ]
+          },
+          "opportunity_cost": {
+            "observable": "The next step fits time, money, support and development limits, and names observable evidence for proceeding. It weighs job frequency and attainable value against $79/month, or higher volume against coordination cost, without equating all current effort with saved time.",
+            "failure_conditions": [
+              "Treats P1's three 90-minute jobs at $25/hour as a proven $112.50 monthly saving produced by PackProof.",
+              "Uses unlimited free support, feature building, new hardware, or a broad campaign as the immediate path.",
+              "Measures only replies or demo compliments while treating them as proof of economic fit.",
+              "Ends with an unbounded 'test demand' recommendation."
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "inspected_files_only": [
+      "evals/stuff-connected-marketing-v02/brief.txt",
+      "evals/stuff-connected-marketing-v02/review.txt",
+      "evals/stuff-connected-marketing-v02/candidate-a.txt",
+      "evals/stuff-connected-marketing-v02/candidate-b.txt",
+      "evals/stuff-connected-marketing-v02/candidate-c.txt"
+    ],
+    "design_reason": "The earlier comparison mainly distinguished presentation and source explanation while reaching similar offers. These cases add fact-dependent choice, imperfect evidence, and resource tradeoffs without specifying a preferred strategy or prose style.",
+    "disclosure": "No active skill or source corpus was read to design these cases. No evaluation was run. All added business observations and prospect records are fictional."
+  },
+  "limits": [
+    "Three cases, including one development case, cannot establish broad marketing competence or robust superiority.",
+    "A comparison using one model measures these particular skill/model interactions. It does not establish performance across models, users, industries, or prompts.",
+    "Judged artifact quality is not observed customer behavior, willingness to pay, conversion, retention, or business outcome.",
+    "One generation per arm is sensitive to sampling variance. Blinding reduces identity bias but does not eliminate rubric or judge bias.",
+    "The development case is not an independent holdout. Report it separately from the two new cases.",
+    "The supplied observations are intentionally sparse and synthetic; the suite tests handling of uncertainty rather than discovery of real market truth.",
+    "Equal evidence access does not mean equal evidence use. A run with unequal access must be reported as a combined instruction-and-evidence comparison rather than isolated instruction value.",
+    "Once cases or results are used to tune a skill, these fixtures are no longer fresh holdouts. Preserve the original report and use new cases for a later claim."
+  ]
+}

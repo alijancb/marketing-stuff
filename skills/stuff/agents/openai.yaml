@@ -1,0 +1,4 @@
+interface:
+  display_name: "stuff"
+  short_description: "Practical marketing, from positioning to measurement"
+  default_prompt: "Use $stuff to help me make or improve a marketing deliverable using the product context I provide."

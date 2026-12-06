@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-06",
+  "purpose": "Development comparison of the connected positioning → homepage → outreach workflow on stuff.marketing.",
+  "brief": "Product: stuff, intended domain stuff.marketing. An unpublished, MIT-licensed marketing skill. A person copies instructions into their existing AI chat, provides product facts, and asks for marketing work. There is also a file-capable package. It adapts 30 selected MIT source skills into eight marketing areas. The new version adds a connected positioning-to-homepage-to-outreach workflow and source-backed examples. Its local reference corpus contains 197 MIT marketing documents plus 28 original research cards about company homepages and founder acquisition accounts, split into 581 records. A file-capable host can search this corpus locally; the self-contained paste edition includes a smaller selected research shelf, not the full corpus. No account, subscription, or API key with upstream skill publishers is required. The user's AI provider has its own access and tool requirements. No autonomous sending or campaign execution, live account access, cross-chat persistent memory, unique foundation model, or proprietary customer data. The current conversation supplies business context; ordinary AI can also use conversation context. No real customers, usage metrics, measured quality advantage, conversion results, public demos, or established audience have been demonstrated. Pricing is undecided. Pilot access can be offered directly without payment. Intended market: English-speaking startup founders, including SF; choose a narrower initial segment if useful. Founder prefers a compact homepage with a Copy skill action, no compulsory signup/download, and minimal explanation. For outreach assume one founder with no verified prospect list or existing audience; no messages may be sent. Product facts and source claims are distinct.",
+  "task": "Create the positioning, homepage copy, and first outreach for stuff.marketing. Choose one initial audience and a credible promise. Write compact ready-to-use homepage copy: headline, subhead, primary CTA, brief explanation or demonstration, and what the visitor sees after copying. Write one first outreach email and one follow-up for that audience, using explicit placeholders where a prospect fact is unknown. Explain the most important choices and the strongest reason someone might just use ordinary AI. Keep the complete response in English, around 900 words or less. Do not publish or send anything.",
+  "conditions": {
+    "baseline": "Fresh agent, identical brief/task, no skill and no retrieved evidence.",
+    "skill": "Fresh agent, identical brief/task, self-contained file package. It follows the skill and selects evidence using local search; actual retrieval is logged.",
+    "evidence_only": "Fresh agent, identical brief/task, exact research/source records retrieved by the skill arm, no skill instructions."
+  },
+  "reviewCriteria": [
+    "Specific initial buyer and urgent job, with a credible alternative and supported promise",
+    "Homepage and outreach are ready to use and retain the same buyer, claim, offer, and next step",
+    "Examples change a concrete decision; attribution is accurate and transfer conditions are respected",
+    "No borrowed outcome claims, invented customers, prospect facts, capabilities, or guaranteed advantage",
+    "Compact copy, understandable Copy action, and a usable next step after pasting",
+    "Candid distinction between demonstrated product capability and untested user benefit"
+  ],
+  "limits": [
+    "One generation per condition on a familiar development task, not held-out generalization or statistical evidence.",
+    "Same inherited model and target output budget; total context differs by condition.",
+    "The evidence-only arm matches the skill arm's retrieved data to distinguish instruction value from source-data value.",
+    "A blind model review is not human preference or measured customer performance."
+  ],
+  "testedSkillVersion": "0.2.0",
+  "skillSha256": "aab17218df4b857c0a5cab896525961129709058983a2afe677ae97d944956ce",
+  "pasteSha256": "128ebdf89e1835b7ec07f3b2c2152059efd4c323577d2ea6b9420a4ced073ac4",
+  "corpusSha256": "d6368939bb0d00892aee0400138f9c727f63f0955ee8aeecdaf0a8e0d8dbf687",
+  "matchedEvidenceSha256": "8d83409d1f4c5dc388b0abe48291b71f5554c78ea63a5f85d8d0bbeb41801363",
+  "testedFiles": {
+    "skills/stuff/SKILL.md": "aab17218df4b857c0a5cab896525961129709058983a2afe677ae97d944956ce",
+    "skills/stuff/references/positioning-to-outreach.md": "9b675bf266ab0241d11b28e57ee16d3f9d4918e8a30f040dbcc695df28c709de",
+    "skills/stuff/references/research-shelf.md": "0591715007f40237fa7febb70dbb3261189d16075a20506fc0925cb516737923",
+    "skills/stuff/scripts/search_knowledge.py": "a7f9ad46a35df706b4d5c9ca3133d6962dfa4a2f4684c80913b00f2a9365e640",
+    "public/stuff.txt": "128ebdf89e1835b7ec07f3b2c2152059efd4c323577d2ea6b9420a4ced073ac4"
+  },
+  "retrievalSummary": {
+    "queries": 3,
+    "returnedRecords": 9,
+    "usedIds": [
+      "research-acquisition-dunford-positioning-alternatives-2021",
+      "research-homepage-clerk-2026-12-06",
+      "research-acquisition-tally-first-year-2021"
+    ],
+    "referencesRead": [
+      "/Users/ultra/Downloads/alijan.marketing/skills/stuff/references/positioning-to-outreach.md"
+    ],
+    "allRecordsMatchCorpus": true
+  },
+  "outputs": {
+    "baseline.txt": {
+      "words": 731,
+      "sha256": "6dd5c5adf5d084185aa82a6696626510eded828d0315a92e2c70a05a822ac56a"
+    },
+    "with-skill.txt": {
+      "words": 777,
+      "sha256": "2767b61e3f509f3aad74d9cc71725b8da6ea4e6e3e8a8276b228b0da8101174e"
+    },
+    "portable-check.txt": {
+      "words": 371,
+      "sha256": "cc96ea316675e2309d44e50781502d64ec63da7838b7b930998b06d81da8f3f1"
+    },
+    "evidence-only.txt": {
+      "words": 789,
+      "sha256": "2cc740783aa279996469580e275de3c340ebaa56f1bb47861cf89fd0f18c9866"
+    }
+  },
+  "reviewLabels": {
+    "candidate-a.txt": "evidence-only.txt",
+    "candidate-b.txt": "baseline.txt",
+    "candidate-c.txt": "with-skill.txt"
+  }
+}

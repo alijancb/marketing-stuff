@@ -1,0 +1,310 @@
+[
+  {
+    "390": {
+      "title": "Design systems for agents",
+      "overflow": false,
+      "bodyFont": "16px / 24px mori, \"mori Fallback\", Arial, sans-serif",
+      "headings": [
+        {
+          "text": "Give agents consistent product taste!",
+          "font": "500 32px / 40px mori, \"mori Fallback\", Arial, sans-serif"
+        }
+      ],
+      "links": [
+        "Home",
+        "Systems",
+        "Skills",
+        "Vault"
+      ],
+      "inputs": [],
+      "text": "Skip to content\nHome\nSystems\nSkills\nVault\nRaycast\nChatGPT\nSpotify\nReddit\nDuolingo\nElevenLabs\nSuno\nGive agents consistent product taste!\n\nFree, installable design systems for agents.\nEach one installs with one command.\n\nSee the systems\nGet the skills\n\nBy Arlan Marat"
+    },
+    "1440": {
+      "title": "Design systems for agents",
+      "overflow": false,
+      "bodyFont": "16px / 24px mori, \"mori Fallback\", Arial, sans-serif",
+      "headings": [
+        {
+          "text": "Give agents consistent product taste!",
+          "font": "500 32px / 40px mori, \"mori Fallback\", Arial, sans-serif"
+        }
+      ],
+      "links": [
+        "Home",
+        "Systems",
+        "Skills",
+        "Vault"
+      ],
+      "inputs": [],
+      "text": "Skip to content\nHome\nSystems\nSkills\nVault\nVercel\nFigma\nGitHub\nSupabase\nCursor\nNotion\nDuolingo\nGive agents consistent product taste!\n\nFree, installable design systems for agents.\nEach one installs with one command.\n\nSee the systems\nGet the skills\n\nBy Arlan Marat"
+    },
+    "name": "design-home",
+    "url": "https://design.how/"
+  },
+  {
+    "390": {
+      "title": "Design systems for agents",
+      "overflow": false,
+      "bodyFont": "16px / 24px mori, \"mori Fallback\", Arial, sans-serif",
+      "headings": [
+        {
+          "text": "Skills",
+          "font": "500 21px / 28px mori, \"mori Fallback\", Arial, sans-serif"
+        },
+        {
+          "text": "Skills",
+          "font": "500 14px / 24px mori, \"mori Fallback\", Arial, sans-serif"
+        },
+        {
+          "text": "Full tutorial",
+          "font": "500 14px / 24px mori, \"mori Fallback\", Arial, sans-serif"
+        },
+        {
+          "text": "Get the skills",
+          "font": "500 15px / 24px mori, \"mori Fallback\", Arial, sans-serif"
+        },
+        {
+          "text": "Directory",
+          "font": "500 14px / 24px mori, \"mori Fallback\", Arial, sans-serif"
+        }
+      ],
+      "links": [
+        "Home",
+        "Systems",
+        "Skills",
+        "Vault"
+      ],
+      "inputs": [
+        {
+          "type": "email",
+          "placeholder": "you@goodtaste.com"
+        },
+        {
+          "type": "text",
+          "placeholder": ""
+        }
+      ],
+      "text": "Skip to content\nHome\nSystems\nSkills\nVault\nSkills\nnpx blah@blah add blahs://blah.blah\nSkills\ndesign-system-boss\nRuns the others\nbuild-design-system\nBuilds a system\nmigrate-design-system\nMigrates onto it\ntoken-mapping\nMaps values to tokens\ncomponent-docs\nDocuments a component\nui-review\nReviews a screen\nmake-font\nMakes your own font\nmake-motion\nMakes a motion graphics video\nmake-logo\nMakes your own logo\nFull tutorial\n\nBlah blah blah blah blah blah\n\nBlah blah\nBlah\nBlah .blah\n\nGet the skills\n\nEnter your email to unlock them. I’ll email you when new design systems come out.\n\nEmail\nUnlock skills\n\nUnsubscribe anytime\n\nDirectory\nCompany design systems\n90\nUI libraries\n40\nIcon libraries\n17\n\nBy Arlan Marat"
+    },
+    "1440": {
+      "title": "Design systems for agents",
+      "overflow": false,
+      "bodyFont": "16px / 24px mori, \"mori Fallback\", Arial, sans-serif",
+      "headings": [
+        {
+          "text": "Skills",
+          "font": "500 21px / 28px mori, \"mori Fallback\", Arial, sans-serif"
+        },
+        {
+          "text": "Skills",
+          "font": "500 14px / 24px mori, \"mori Fallback\", Arial, sans-serif"
+        },
+        {
+          "text": "Full tutorial",
+          "font": "500 14px / 24px mori, \"mori Fallback\", Arial, sans-serif"
+        },
+        {
+          "text": "Get the skills",
+          "font": "500 15px / 24px mori, \"mori Fallback\", Arial, sans-serif"
+        },
+        {
+          "text": "Directory",
+          "font": "500 14px / 24px mori, \"mori Fallback\", Arial, sans-serif"
+        }
+      ],
+      "links": [
+        "Home",
+        "Systems",
+        "Skills",
+        "Vault"
+      ],
+      "inputs": [
+        {
+          "type": "email",
+          "placeholder": "you@goodtaste.com"
+        },
+        {
+          "type": "text",
+          "placeholder": ""
+        }
+      ],
+      "text": "Skip to content\nHome\nSystems\nSkills\nVault\nSkills\nnpx blah@blah add blahs://blah.blah\nSkills\ndesign-system-boss\nRuns the others\nbuild-design-system\nBuilds a system\nmigrate-design-system\nMigrates onto it\ntoken-mapping\nMaps values to tokens\ncomponent-docs\nDocuments a component\nui-review\nReviews a screen\nmake-font\nMakes your own font\nmake-motion\nMakes a motion graphics video\nmake-logo\nMakes your own logo\nFull tutorial\n\nBlah blah blah blah blah blah\n\nBlah blah\nBlah\nBlah .blah\n\nGet the skills\n\nEnter your email to unlock them. I’ll email you when new design systems come out.\n\nEmail\nUnlock skills\n\nUnsubscribe anytime\n\nDirectory\nCompany design systems\n90\nUI libraries\n40\nIcon libraries\n17\n\nBy Arlan Marat"
+    },
+    "name": "design-skills",
+    "url": "https://design.how/skills"
+  },
+  {
+    "390": {
+      "title": "marketing.how — funnels for tech, AI & crypto start-ups",
+      "overflow": false,
+      "bodyFont": "15px / 22.5px Geist, ui-sans-serif, system-ui, -apple-system, Arial, sans-serif",
+      "headings": [
+        {
+          "text": "Marketing toolsfor cracked marketeers",
+          "font": "600 38px / 38.76px Geist, ui-sans-serif, system-ui, -apple-system, Arial, sans-serif"
+        }
+      ],
+      "links": [
+        "",
+        "Home",
+        "Funnels",
+        "Builder",
+        "Copy",
+        "Calendar",
+        "Design",
+        "Posts",
+        "Guides",
+        "Models",
+        "Resources",
+        "Contact"
+      ],
+      "inputs": [],
+      "text": "Home\nFunnels\nBuilder\nCopy\nCalendar\nDesign\nPosts\nGuides\nModels\nResources\nContact\nwaitlist · Muse\nAD\nteaser post\nPAGE\nwaitlist page\nAFTER\nreferral page\nEMAIL\n5 to launch\nSIGNUPS\n1,282 / 3,200\nMarketing tools\nfor cracked marketeers\n\nbuilding venture backed tech start‑ups\n\nSee the funnels\nContact\nby\nJack Haldorsson\n&\nShann Holmberg"
+    },
+    "1440": {
+      "title": "marketing.how — funnels for tech, AI & crypto start-ups",
+      "overflow": false,
+      "bodyFont": "15px / 22.5px Geist, ui-sans-serif, system-ui, -apple-system, Arial, sans-serif",
+      "headings": [
+        {
+          "text": "Marketing toolsfor cracked marketeers",
+          "font": "600 72px / 73.44px Geist, ui-sans-serif, system-ui, -apple-system, Arial, sans-serif"
+        }
+      ],
+      "links": [
+        "",
+        "Home",
+        "Funnels",
+        "Builder",
+        "Copy",
+        "Calendar",
+        "Design",
+        "Posts",
+        "Guides",
+        "Models",
+        "Resources",
+        "Contact"
+      ],
+      "inputs": [],
+      "text": "Home\nFunnels\nBuilder\nCopy\nCalendar\nDesign\nPosts\nGuides\nModels\nResources\nContact\nwaitlist · Muse\nAD\nteaser post\n2.1% ctr\nPAGE\nwaitlist page\n41% opt-in\nAFTER\nreferral page\n1 in 5 share\nEMAIL\n5 to launch\nday 0–14\nSIGNUPS\n1,279 / 3,200\nMarketing tools\nfor cracked marketeers\n\nbuilding venture backed tech start‑ups\n\nSee the funnels\nContact\nby\nJack Haldorsson\n&\nShann Holmberg"
+    },
+    "name": "how-home",
+    "url": "https://how.marketing/"
+  },
+  {
+    "390": {
+      "title": "marketing.how — funnels for tech, AI & crypto start-ups",
+      "overflow": false,
+      "bodyFont": "15px / 22.5px Geist, ui-sans-serif, system-ui, -apple-system, Arial, sans-serif",
+      "headings": [
+        {
+          "text": "Funnels",
+          "font": "500 20px / 30px Geist, ui-sans-serif, system-ui, -apple-system, Arial, sans-serif"
+        }
+      ],
+      "links": [
+        "",
+        "Home",
+        "Funnels",
+        "Builder",
+        "Copy",
+        "Calendar",
+        "Design",
+        "Posts",
+        "Guides",
+        "Models",
+        "Resources",
+        "Contact"
+      ],
+      "inputs": [],
+      "text": "Home\nFunnels\nBuilder\nCopy\nCalendar\nDesign\nPosts\nGuides\nModels\nResources\nContact\nPOST\nthe post\nPROFILE\nX profile\nPAGE\nlanding page\nEMAIL\n5 emails\nFunnels\n\nProven funnels for tech, AI and crypto start-ups, each shown on an example start-up.\n\nAll\nTech\nAI\nCrypto\nAI · PRE-LAUNCH\n5 STEPS\nTEASER\nPROFILE\nPAGE\nAFTER\nEMAIL\n\ne.g. Muse, turns voice notes into finished blog posts\n\nThe waitlist\nCollect demand before the product exists, and let early signups pull in their friends.\nAI · PRODUCT-LED\n7 STEPS\nTEASER\nPOST\nPAGE\nFORM\nAFTER\nEMAIL\nPAY\n\ne.g. Pilot, writes and runs your end-to-end tests with AI\n\nThe free trial\nSend people straight into the product, then use the trial days to reach the first win.\nTECH · SALES-LED\n6 STEPS\nTEASER\nPOST\nPAGE\nCALL\nAFTER\nEMAIL\n\ne.g. Vault, gets you SOC 2 compliant on autopilot\n\nThe demo call\nFor higher price points: qualify on the form, book on the spot, show up warm.\nTECH · CONTENT-LED\n5 STEPS\nTEASER\nPOST\nPAGE\nAFTER\nEMAIL\n\ne.g. Beacon, finds and cuts waste in your cloud bill\n\nThe lead magnet\nGive away something useful, then earn the right to pitch over a week of emails.\n🔒 Unlock free\nAI · EDUCATION-LED\n6 STEPS\nTEASER\nPOST\nPAGE\nAFTER\nEMAIL\nPAY\n\ne.g. Relay AI, builds support agents from your help docs\n\nThe live demo\nA live session that teaches, then shows the product doing the thing. Ends with an offer.\n🔒 Unlock free\nTECH · LAUNCH\n7 STEPS\nTEASER\nPOST\nPROFILE\nPAGE\nFORM\nAFTER\nEMAIL\n\ne.g. Shellby, is a terminal that understands plain English\n\nThe launch day\nTurn one big day on Product Hunt or X into signups that stick around.\n🔒 Unlock free\nAI · LAUNCH\n6 STEPS\nTEASER\nPOST\nPOST\nPAGE\nAFTER\nEMAIL\n\ne.g. Clipt, turns long videos into viral shorts\n\nThe viral launch\nOne launch video built to be shared, with a comment-to-get-access loop that feeds the algorithm.\n🔒 Unlock free\nAI · GO-TO-MARKET\n6 STEPS\nTEASER\nEMAIL\nPAGE\nCALL\nAFTER\nPAY\n\ne.g. Pipeline, logs every sales call into your CRM automatically\n\nThe GTM motion\nA B2B go-to-market play: pick one segment, reach it outbound, land a paid pilot, turn it into a contract.\n🔒 Unlock free\nAI · CREATOR-LED\n6 STEPS\nTEASER\nCREATOR\nPAGE\nFORM\nAFTER\nEMAIL\n\ne.g. Lens, fixes any photo in one tap with AI\n\nThe creator funnel\nCreators your audience already trusts show the product in action, each with their own link and perk.\n🔒 Unlock free\nCRYPTO · EXCHANGE GROWTH\n7 STEPS\nTEASER\nPOST\nPROFILE\nPAGE\nFORM\nAFTER\nEMAIL\n\ne.g. Kairo, lets you trade perps with zero gas fees\n\nThe trading competition\nA prize pool and a public leaderboard that turn signups into deposits and trading volume.\n🔒 Unlock free\nCRYPTO · ON-CHAIN\n7 STEPS\nTEASER\nPOST\nPROFILE\nPAGE\nFORM\nAFTER\nEMAIL\n\ne.g. Harbor, earns real yield on your stablecoins\n\nThe DeFi funnel\nFrom a thread on crypto Twitter to a connected wallet and a first deposit, with points that bring people back.\n🔒 Unlock free\nCRYPTO · COMMUNITY-LED\n7 STEPS\nTEASER\nPOST\nPROFILE\nPAGE\nAFTER\nEMAIL\nPAY\n\ne.g. Forge, helps web3 teams ship audited smart contracts faster\n\nThe community funnel\nGrow a free community around the problem your product solves, then turn its members into users.\n🔒 Unlock free\nCRYPTO · VIRAL LOOP\n6 STEPS\nTEASER\nPOST\nPAGE\nAFTER\nFORM\nEMAIL\n\ne.g. Trailmap, maps your whole on-chain history\n\nThe social card\nGive people a personal card about themselves that's fun to share, like Spotify Wrapped. Every share brings in new users.\nby\nJack Haldorsson\n&\nShann Holmberg"
+    },
+    "1440": {
+      "title": "marketing.how — funnels for tech, AI & crypto start-ups",
+      "overflow": false,
+      "bodyFont": "15px / 22.5px Geist, ui-sans-serif, system-ui, -apple-system, Arial, sans-serif",
+      "headings": [
+        {
+          "text": "Funnels",
+          "font": "500 20px / 30px Geist, ui-sans-serif, system-ui, -apple-system, Arial, sans-serif"
+        }
+      ],
+      "links": [
+        "",
+        "Home",
+        "Funnels",
+        "Builder",
+        "Copy",
+        "Calendar",
+        "Design",
+        "Posts",
+        "Guides",
+        "Models",
+        "Resources",
+        "Contact"
+      ],
+      "inputs": [],
+      "text": "Home\nFunnels\nBuilder\nCopy\nCalendar\nDesign\nPosts\nGuides\nModels\nResources\nContact\nPOST\nthe post\nPROFILE\nX profile\nPAGE\nlanding page\nEMAIL\n5 emails\nFunnels\n\nProven funnels for tech, AI and crypto start-ups, each shown on an example start-up.\n\nAll\nTech\nAI\nCrypto\nAI · PRE-LAUNCH\n5 STEPS\nTEASER\nPROFILE\nPAGE\nAFTER\nEMAIL\n\ne.g. Muse, turns voice notes into finished blog posts\n\nThe waitlist\nCollect demand before the product exists, and let early signups pull in their friends.\nAI · PRODUCT-LED\n7 STEPS\nTEASER\nPOST\nPAGE\nFORM\nAFTER\nEMAIL\nPAY\n\ne.g. Pilot, writes and runs your end-to-end tests with AI\n\nThe free trial\nSend people straight into the product, then use the trial days to reach the first win.\nTECH · SALES-LED\n6 STEPS\nTEASER\nPOST\nPAGE\nCALL\nAFTER\nEMAIL\n\ne.g. Vault, gets you SOC 2 compliant on autopilot\n\nThe demo call\nFor higher price points: qualify on the form, book on the spot, show up warm.\nTECH · CONTENT-LED\n5 STEPS\nTEASER\nPOST\nPAGE\nAFTER\nEMAIL\n\ne.g. Beacon, finds and cuts waste in your cloud bill\n\nThe lead magnet\nGive away something useful, then earn the right to pitch over a week of emails.\n🔒 Unlock free\nAI · EDUCATION-LED\n6 STEPS\nTEASER\nPOST\nPAGE\nAFTER\nEMAIL\nPAY\n\ne.g. Relay AI, builds support agents from your help docs\n\nThe live demo\nA live session that teaches, then shows the product doing the thing. Ends with an offer.\n🔒 Unlock free\nTECH · LAUNCH\n7 STEPS\nTEASER\nPOST\nPROFILE\nPAGE\nFORM\nAFTER\nEMAIL\n\ne.g. Shellby, is a terminal that understands plain English\n\nThe launch day\nTurn one big day on Product Hunt or X into signups that stick around.\n🔒 Unlock free\nAI · LAUNCH\n6 STEPS\nTEASER\nPOST\nPOST\nPAGE\nAFTER\nEMAIL\n\ne.g. Clipt, turns long videos into viral shorts\n\nThe viral launch\nOne launch video built to be shared, with a comment-to-get-access loop that feeds the algorithm.\n🔒 Unlock free\nAI · GO-TO-MARKET\n6 STEPS\nTEASER\nEMAIL\nPAGE\nCALL\nAFTER\nPAY\n\ne.g. Pipeline, logs every sales call into your CRM automatically\n\nThe GTM motion\nA B2B go-to-market play: pick one segment, reach it outbound, land a paid pilot, turn it into a contract.\n🔒 Unlock free\nAI · CREATOR-LED\n6 STEPS\nTEASER\nCREATOR\nPAGE\nFORM\nAFTER\nEMAIL\n\ne.g. Lens, fixes any photo in one tap with AI\n\nThe creator funnel\nCreators your audience already trusts show the product in action, each with their own link and perk.\n🔒 Unlock free\nCRYPTO · EXCHANGE GROWTH\n7 STEPS\nTEASER\nPOST\nPROFILE\nPAGE\nFORM\nAFTER\nEMAIL\n\ne.g. Kairo, lets you trade perps with zero gas fees\n\nThe trading competition\nA prize pool and a public leaderboard that turn signups into deposits and trading volume.\n🔒 Unlock free\nCRYPTO · ON-CHAIN\n7 STEPS\nTEASER\nPOST\nPROFILE\nPAGE\nFORM\nAFTER\nEMAIL\n\ne.g. Harbor, earns real yield on your stablecoins\n\nThe DeFi funnel\nFrom a thread on crypto Twitter to a connected wallet and a first deposit, with points that bring people back.\n🔒 Unlock free\nCRYPTO · COMMUNITY-LED\n7 STEPS\nTEASER\nPOST\nPROFILE\nPAGE\nAFTER\nEMAIL\nPAY\n\ne.g. Forge, helps web3 teams ship audited smart contracts faster\n\nThe community funnel\nGrow a free community around the problem your product solves, then turn its members into users.\n🔒 Unlock free\nCRYPTO · VIRAL LOOP\n6 STEPS\nTEASER\nPOST\nPAGE\nAFTER\nFORM\nEMAIL\n\ne.g. Trailmap, maps your whole on-chain history\n\nThe social card\nGive people a personal card about themselves that's fun to share, like Spotify Wrapped. Every share brings in new users.\nby\nJack Haldorsson\n&\nShann Holmberg"
+    },
+    "name": "how-funnels",
+    "url": "https://how.marketing/#/funnels"
+  },
+  {
+    "390": {
+      "title": "All Agent Skills | Marketing Skills for Agents",
+      "overflow": true,
+      "bodyFont": "16px / 24px Inter, \"Inter Fallback\", \"Inter Variable\", ui-sans-serif, system-ui, sans-serif",
+      "headings": [
+        {
+          "text": "All 945 marketing agent skills",
+          "font": "500 36px / 40px Inter, \"Inter Fallback\", \"Inter Variable\", ui-sans-serif, system-ui, sans-serif"
+        },
+        {
+          "text": "Skills by topic",
+          "font": "15px / 22px \"Geist Mono\", \"Geist Mono Fallback\", ui-monospace, monospace"
+        },
+        {
+          "text": "Every skill A–Z",
+          "font": "15px / 22px \"Geist Mono\", \"Geist Mono Fallback\", ui-monospace, monospace"
+        }
+      ],
+      "links": [
+        "Learn",
+        "Compare",
+        "Submit",
+        "Index"
+      ],
+      "inputs": [],
+      "text": "MARKETING SKILLS\nLEARN\nCOMPARE\nSUBMIT\nINDEX\n\nIndex\n\nAll 945 marketing agent skills\n\nThis is the complete index of every agent skill in the directory, grouped by topic and listed A–Z. Each skill is a SKILL.md file you can install into Cursor, Claude Code, or Profound. Every entry links to its summary, install command, and source repository.\n\nNew to skills? Read how skills differ from rules and MCP servers or how to install one.\n\nSKILLS BY TOPIC\nSEO 126\n/Digital-marketing-pro:programmatic-SEO\n🚀 Skill: programmatic-SEO-pro (v1.0.0)\n30X SEO competitor pages\nAEO\nAEO audit\nAEO GEO optimizer\nAEO operator 2026\nAEO optimization\nAEO optimizer\nAEO/GEO intelligence\nAI citability scoring skill\nAI citation mix strategist\nAI crawler access analysis skill\nAI search / GEO optimization (may 2026)\nAI SEO\nAI SEO\nAI SEO\nAI SEO\nAI SEO skill\nAudit website AEO/GEO skill\nBlog GEO: AI citation optimization audit\nBrand mention scanner skill\nCanonical NotFair workflow\nClaude code discoverability auditor\nCommittee skill\nCompetitor keyword analysis\nDataForSEO: live SEO data (extension)\nDiagnose SEO\nDirectory submissions\nEtsy SEO tags\nFind keywords\nFirecrawl SEO audit\nFLOW framework: find · leverage · optimize · win\nFull website SEO audit\nGEO AEO optimization\nGEO audit orchestration skill\nGEO client report generator\nGEO content quality & e-e-a-t assessment\nGEO monthly delta report generator\nGEO PDF report generator (pandoc pipeline)\nGEO platform optimizer\nGEO proposal generator\nGEO prospect manager\nGEO schema & structured data\nGEO technical SEO audit\nGEO-SEO analysis tool — Claude code skill (february 2026)\nGeolocate from pixels\nGoogle SEO APIs\nHandoff skill\nImage optimization analysis\nImprove AEO GEO\nInternational AEO strategist\nKeyword research\nKeyword research & clustering\nLlms.txt standard analysis and generation skill\nMetadata optimization\nMulti domain brand SEO\nNuxt SEO\nOpenSEO coach\nOpenSEO web content\nPaseo advisor\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO analysis & planning\nProgrammatic SEO skill\nSchema\nSemantic HTML and SEO\nSend email programmatically\nSEO\nSEO & AEO amplifier\nSEO & AEO strategy\nSEO AEO best practices\nSEO AEO blog writer\nSEO AEO content cluster\nSEO AEO content quality auditor\nSEO AEO GEO\nSEO AEO internal linking\nSEO AEO keyword research\nSEO AEO landing page writer\nSEO AEO meta description generator\nSEO AEO schema generator\nSEO audit\nSEO backlinks\nSEO cluster\nSEO competitor\nSEO competitor pages\nSEO content\nSEO content brief\nSEO drift\nSEO ecommerce\nSEO fundamentals\nSEO hreflang\nSEO image gen: AI image generation for SEO assets (extension)\nSEO local\nSEO local business\nSEO maps\nSEO monitoring\nSEO optimizer\nSEO page\nSEO plan\nSEO programmatic\nSEO schema\nSEO sitemap\nSEO SXO\nSEO writing\nSEO-AEO blog writer\nSEO-AEO content cluster\nSEO-AEO content quality auditor\nSEO-AEO internal linking\nSEO-AEO keyword research\nSEO-AEO landing page writer\nSEO-AEO meta description generator\nSEO-AEO schema generator\nSEO-AI-crawlers (m14)\nSEO/GEO optimization skill\nSite architecture\nSocial post writer SEO\nTechnical SEO audit\nCRO 86\n/Digital-marketing-pro:landing-page-audit\n/Digital-marketing-pro:webinar-plan\nA/B test setup\nA/B test store listing\nAa conversion funnel analysis\nAd to landing page auditor\nAwwwards landing page\nChallenge funnel\nClickFunnels\nConversion audit\nConversion copywriting\nConversion diagnostic kit\nConversio"
+    },
+    "1440": {
+      "title": "All Agent Skills | Marketing Skills for Agents",
+      "overflow": false,
+      "bodyFont": "16px / 24px Inter, \"Inter Fallback\", \"Inter Variable\", ui-sans-serif, system-ui, sans-serif",
+      "headings": [
+        {
+          "text": "All 945 marketing agent skills",
+          "font": "500 56px / 64px Inter, \"Inter Fallback\", \"Inter Variable\", ui-sans-serif, system-ui, sans-serif"
+        },
+        {
+          "text": "Skills by topic",
+          "font": "16px / 24px \"Geist Mono\", \"Geist Mono Fallback\", ui-monospace, monospace"
+        },
+        {
+          "text": "Every skill A–Z",
+          "font": "16px / 24px \"Geist Mono\", \"Geist Mono Fallback\", ui-monospace, monospace"
+        }
+      ],
+      "links": [
+        "Learn",
+        "Compare",
+        "Submit",
+        "Index"
+      ],
+      "inputs": [],
+      "text": "MARKETING SKILLS\nLEARN\nCOMPARE\nSUBMIT\nINDEX\n\nIndex\n\nAll 945 marketing agent skills\n\nThis is the complete index of every agent skill in the directory, grouped by topic and listed A–Z. Each skill is a SKILL.md file you can install into Cursor, Claude Code, or Profound. Every entry links to its summary, install command, and source repository.\n\nNew to skills? Read how skills differ from rules and MCP servers or how to install one.\n\nSKILLS BY TOPIC\nSEO 126\n/Digital-marketing-pro:programmatic-SEO\n🚀 Skill: programmatic-SEO-pro (v1.0.0)\n30X SEO competitor pages\nAEO\nAEO audit\nAEO GEO optimizer\nAEO operator 2026\nAEO optimization\nAEO optimizer\nAEO/GEO intelligence\nAI citability scoring skill\nAI citation mix strategist\nAI crawler access analysis skill\nAI search / GEO optimization (may 2026)\nAI SEO\nAI SEO\nAI SEO\nAI SEO\nAI SEO skill\nAudit website AEO/GEO skill\nBlog GEO: AI citation optimization audit\nBrand mention scanner skill\nCanonical NotFair workflow\nClaude code discoverability auditor\nCommittee skill\nCompetitor keyword analysis\nDataForSEO: live SEO data (extension)\nDiagnose SEO\nDirectory submissions\nEtsy SEO tags\nFind keywords\nFirecrawl SEO audit\nFLOW framework: find · leverage · optimize · win\nFull website SEO audit\nGEO AEO optimization\nGEO audit orchestration skill\nGEO client report generator\nGEO content quality & e-e-a-t assessment\nGEO monthly delta report generator\nGEO PDF report generator (pandoc pipeline)\nGEO platform optimizer\nGEO proposal generator\nGEO prospect manager\nGEO schema & structured data\nGEO technical SEO audit\nGEO-SEO analysis tool — Claude code skill (february 2026)\nGeolocate from pixels\nGoogle SEO APIs\nHandoff skill\nImage optimization analysis\nImprove AEO GEO\nInternational AEO strategist\nKeyword research\nKeyword research & clustering\nLlms.txt standard analysis and generation skill\nMetadata optimization\nMulti domain brand SEO\nNuxt SEO\nOpenSEO coach\nOpenSEO web content\nPaseo advisor\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO\nProgrammatic SEO analysis & planning\nProgrammatic SEO skill\nSchema\nSemantic HTML and SEO\nSend email programmatically\nSEO\nSEO & AEO amplifier\nSEO & AEO strategy\nSEO AEO best practices\nSEO AEO blog writer\nSEO AEO content cluster\nSEO AEO content quality auditor\nSEO AEO GEO\nSEO AEO internal linking\nSEO AEO keyword research\nSEO AEO landing page writer\nSEO AEO meta description generator\nSEO AEO schema generator\nSEO audit\nSEO backlinks\nSEO cluster\nSEO competitor\nSEO competitor pages\nSEO content\nSEO content brief\nSEO drift\nSEO ecommerce\nSEO fundamentals\nSEO hreflang\nSEO image gen: AI image generation for SEO assets (extension)\nSEO local\nSEO local business\nSEO maps\nSEO monitoring\nSEO optimizer\nSEO page\nSEO plan\nSEO programmatic\nSEO schema\nSEO sitemap\nSEO SXO\nSEO writing\nSEO-AEO blog writer\nSEO-AEO content cluster\nSEO-AEO content quality auditor\nSEO-AEO internal linking\nSEO-AEO keyword research\nSEO-AEO landing page writer\nSEO-AEO meta description generator\nSEO-AEO schema generator\nSEO-AI-crawlers (m14)\nSEO/GEO optimization skill\nSite architecture\nSocial post writer SEO\nTechnical SEO audit\nCRO 86\n/Digital-marketing-pro:landing-page-audit\n/Digital-marketing-pro:webinar-plan\nA/B test setup\nA/B test store listing\nAa conversion funnel analysis\nAd to landing page auditor\nAwwwards landing page\nChallenge funnel\nClickFunnels\nConversion audit\nConversion copywriting\nConversion diagnostic kit\nConversio"
+    },
+    "name": "skills-index",
+    "url": "https://skills.marketing/skills"
+  }
+]

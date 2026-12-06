@@ -1,0 +1,36 @@
+---
+import '../styles/tokens.css';
+import '../styles/global.css';
+interface Props { title: string; description: string; reading?: boolean; noindex?: boolean }
+const { title, description, reading = false, noindex = false } = Astro.props;
+const pathname = Astro.url.pathname;
+const canonical = new URL(pathname, Astro.site);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header container">
+      <a class="wordmark" href="/" aria-label="alijan.marketing">alijan<span>.marketing</span></a>
+      <nav aria-label="Main navigation">
+        <a href="/" aria-current={pathname === '/' || pathname.startsWith('/skills/') ? 'page' : undefined}>Skills</a>
+        <a href="/about/" aria-current={pathname === '/about/' ? 'page' : undefined}>About</a>
+      </nav>
+    </header>
+    <main id="main" class:list={['container', { reading }]} tabindex="-1"><slot /></main>
+    <footer class="site-footer container">
+      <span>By Alijan</span>
+      <div><a href="/about/">About</a><a href="/about/#sources">Sources & attribution</a></div>
+    </footer>
+  </body>
+</html>

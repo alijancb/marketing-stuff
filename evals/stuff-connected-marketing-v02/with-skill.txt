@@ -1,0 +1,88 @@
+**Position to test**
+
+Start with English-speaking solo B2B SaaS founders who have a working MVP, no marketer, and need a homepage and first prospect emails. Their immediate alternative is asking ordinary AI to write each asset.
+
+Promise: **Draft your positioning, homepage, and first outreach from one shared brief.** stuff packages the questions, sequence, and attributed examples for that job. The audience is a hypothesis; there is no customer evidence yet.
+
+**Homepage copy**
+
+For solo B2B SaaS founders
+
+**One brief. Your homepage and first prospect emails.**
+
+Turn your product facts into a clear position, homepage copy, and outreach drafts. stuff is a marketing workflow you paste into the AI chat you already use.
+
+**[Copy skill]**
+
+Try the pilot without payment. No stuff signup or download required. Your AI provider’s access and tool requirements still apply.
+
+**How it works**
+
+Add your product facts. Choose a buyer and a supported promise. Draft the page and emails around those same decisions, with missing facts marked for review.
+
+You review the drafts and decide what to publish or send.
+
+**After copying**
+
+Show this confirmation after a successful copy:
+
+> Copied. Paste the skill into your AI chat, then send this starter with your details:
+>
+> “Use what you already know in this conversation. Here are the missing facts:
+> Product and capabilities: [facts]
+> Likely buyer and problem: [facts or hypothesis]
+> What they use today: [alternative or unknown]
+> Evidence we can honestly claim: [evidence or none yet]
+> Offer and next action: [details]
+>
+> Help me choose one audience and promise. Then draft a compact homepage, one prospect email, and one follow-up using the same brief. Label assumptions and leave placeholders for missing evidence.”
+
+Keep the skill text selectable if copying fails. The button should copy the self-contained paste edition, including its selected research shelf. The complete locally searchable corpus belongs to the optional file package.
+
+**First outreach email**
+
+Subject: First outreach for [Product]
+
+Hi [First name],
+
+I saw [verified public statement about preparing to launch or seek initial B2B customers, with source].
+
+I’m building stuff for solo founders handling their own marketing. You paste the workflow into your existing AI chat, add your product facts, and work through one position, a short homepage, and first prospect emails from the same brief.
+
+I’m offering a pilot without payment to see whether those drafts are useful in real launch work. I’d ask what you kept, changed, or discarded.
+
+Want to try it on [Product]? Reply “try it” and I’ll send the paste-ready skill and starter. No call needed.
+
+[Founder name]
+
+**Follow-up email**
+
+Subject: Re: First outreach for [Product]
+
+Hi [First name],
+
+Here’s the starting brief for the stuff pilot:
+
+“[Product] helps [buyer] with [problem]. They currently use [alternative]. Our supported difference is [fact]. We want prospects to [next action].”
+
+Unknowns can stay unknown; the workflow marks them for review before drafting the page and emails. You don’t need a finished positioning document to begin.
+
+If that fits what you’re working on, reply “try it” and I’ll send the skill. The pilot requires no payment.
+
+[Founder name]
+
+Before using either draft, verify the recipient’s situation and replace every placeholder. Proposed timing: one follow-up after four business days; stop after a reply or decline. No prospect list has been verified and nothing has been sent.
+
+**Why these choices**
+
+The narrow launch task gives founders something concrete to try. Leading with eight marketing areas or corpus size would make the first action less clear. Pilot access is the offer; future pricing remains undecided.
+
+These decisions draw on bundled local research cards, not live verification:
+
+- [April Dunford’s positioning method](https://aprildunford.substack.com/p/a-quickstart-guide-to-positioning) starts with actual alternatives. It informed the comparison with ordinary AI and the bounded promise. It is a framework, not validation of this segment.
+- [Clerk’s homepage](https://clerk.com/) connects a copy-to-agent action to a specific task. That informed the after-copy starter. Clerk has a working authentication product; its setup path was not tested in the source card, and no conversion advantage transfers to stuff.
+- [Tally’s founder account](https://blog.tally.so/year-1-how-we-bootstrapped-tally-to-11k-users-and-5k-mrr/) describes researched, manual recruitment and frequent nonresponses. That informed the relevant-trigger email and feedback pilot. Tally sold form software and invested substantial founder labor; its outcomes do not predict ours. Start with a small manually verified group, not an assumed audience.
+
+**Why someone might just use ordinary AI**
+
+They can. Ordinary AI already uses conversation context and can follow this sequence when asked. stuff’s proposed value is reusable organization and curated references. Better quality, less editing, and time savings remain unproven. For pilot feedback, compare it with each founder’s usual prompt using the same facts and AI; record factual corrections and which drafts they actually adopt.

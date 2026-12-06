@@ -1,0 +1,132 @@
+[
+  {
+    "query": "sales enablement objection discovery disqualify",
+    "results": [
+      {
+        "id": "mit-b0658f4917e0e1c60124f58b",
+        "title": "Sales & Revenue Operations",
+        "sourceIds": [
+          "gtm/sales-and-revenue-operations"
+        ]
+      },
+      {
+        "id": "mit-3ebde1e3a7b116f7bf59ae26",
+        "title": "Sales Enablement",
+        "sourceIds": [
+          "corey/sales-enablement"
+        ]
+      },
+      {
+        "id": "mit-2afd0c3c7edd09cc825b590a",
+        "title": "Sales Enablement",
+        "sourceIds": [
+          "corey/sales-enablement"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "competitor profiling evidence observed inferred",
+    "results": [
+      {
+        "id": "mit-e780e3f5c571d7bc37dd87d9",
+        "title": "Competitor Profiling",
+        "sourceIds": [
+          "corey/competitor-profiling"
+        ]
+      },
+      {
+        "id": "mit-c62f4b2837d6e8b15d4e581e",
+        "title": "AEO and GEO Content Patterns",
+        "sourceIds": [
+          "corey/ai-seo"
+        ]
+      },
+      {
+        "id": "mit-b838099bf298625da0a148ed",
+        "title": "Profile Templates",
+        "sourceIds": [
+          "corey/competitor-profiling"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "brand messaging positioning category tradeoffs",
+    "results": [
+      {
+        "id": "mit-0ba4cfa77a143573e04f07e1",
+        "title": "Rubric (1\u20135)",
+        "sourceIds": [
+          "gtm/brand-messaging-and-positioning"
+        ]
+      },
+      {
+        "id": "mit-dbd1efc1ba6ee73c6aa12004",
+        "title": "Workflow (Expanded)",
+        "sourceIds": [
+          "gtm/brand-messaging-and-positioning"
+        ]
+      },
+      {
+        "id": "mit-30be884eb4401088cfbe43b9",
+        "title": "Brand Messaging and Positioning",
+        "sourceIds": [
+          "gtm/brand-messaging-and-positioning"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "sales revenue operations ICP qualification",
+    "results": [
+      {
+        "id": "mit-f3b853b7607b2d854099940c",
+        "title": "Sales & Revenue Operations",
+        "sourceIds": [
+          "gtm/sales-and-revenue-operations"
+        ]
+      },
+      {
+        "id": "mit-f7302ceedbebae13cb82645f",
+        "title": "B2B Prospecting Reference",
+        "sourceIds": [
+          "corey/prospecting"
+        ]
+      },
+      {
+        "id": "mit-97e647a811cdff27488e2129",
+        "title": "Marketing Operations Stack \u2014 Skills + MCPs per AARRR Stage",
+        "sourceIds": [
+          "corey/marketing-plan"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "user onboarding first session activation",
+    "results": [
+      {
+        "id": "mit-55e58c9b141c629c83de64d2",
+        "title": "User Onboarding",
+        "sourceIds": [
+          "gtm/user-onboarding"
+        ]
+      },
+      {
+        "id": "mit-59cdb8c58cac966c400f32e4",
+        "title": "User Onboarding",
+        "sourceIds": [
+          "gtm/user-onboarding"
+        ]
+      },
+      {
+        "id": "mit-95beea8e79e33a49ec3f89a1",
+        "title": "INTAKE (User Onboarding)",
+        "sourceIds": [
+          "gtm/user-onboarding"
+        ]
+      }
+    ]
+  }
+]

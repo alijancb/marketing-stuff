@@ -1,0 +1,78 @@
+Start with **technical solo founders of English-language B2B SaaS products who have a working product and are preparing their first public launch**. Recruit founders whose immediate task is writing a landing page and choosing one way to reach prospective customers. SF startup communities can be recruiting locations; geography alone is a weak segment.
+
+Assumption: these founders already use an AI assistant but lack a repeatable marketing process. Test that assumption before expanding to general marketers.
+
+Position stuff as **a reusable marketing workflow for the AI chat you already use**. Its proposed advantage is connecting decisions: the audience and positioning chosen in one task should guide the landing page, outreach, and next experiment. “Thirty skills in one” describes its construction, not the customer benefit.
+
+The strongest reason to use ordinary AI instead: a founder can paste a product description and ask for marketing help immediately. Stuff introduces a long instruction block without providing unique data, integrations, execution, or proven better results. It earns its place only if users get more usable work with less correction across connected tasks.
+
+**Ready-to-use homepage copy**
+
+> **Get your product’s marketing moving.**
+>
+> Copy one marketing skill into your AI chat. Work from the same product context as you shape your positioning, write your page, and plan your next experiment.
+>
+> **[Copy the skill]**
+>
+> No signup or download. Use your existing AI account.
+>
+> **One brief. Connected work.**
+>
+> Paste the skill, describe your product, and give it a task. Keep working in the same conversation so the next task builds on the decisions you’ve already made.
+>
+> **[See a worked example]**
+>
+> A sample product brief, the resulting positioning, and a landing-page draft—with the assumptions left visible.
+>
+> Eight methods covering research, copy, content, voice, acquisition, lifecycle, measurement, and ad-export audits.
+>
+> Open source · MIT licensed · [Sources and credits]
+>
+> Works within your chat. No automatic campaign execution or built-in memory between conversations. Your AI provider’s requirements still apply.
+
+After copying, show:
+
+> **Copied. Paste into your AI chat, then add:**
+>
+> “My product is ___. It helps ___ do ___. We’re launching ___. Help me choose one audience and write our first landing page. Ask for missing facts before drafting.”
+
+Keep package downloads and source details secondary. Do not describe it as universally compatible until tested. Do not imply that the unsettled commercial model is permanently free.
+
+For the demonstration, publish a clearly labeled **fictional B2B SaaS example**, including its actual input and an unedited output from a recorded run. Add a second task in the same conversation: an outreach message based on the positioning. Point out assumptions and edits still needed. Avoid polished examples presented as typical results.
+
+During the pilot, privately compare stuff against an ordinary prompt using the same founder brief, AI model, and deliverables. Alternate which version participants see first. Ask which output they would use and why before revealing the method. This tests a proposed benefit; it does not establish a benchmark.
+
+**The first 14 days**
+
+Budget 60–90 minutes daily. Seek a small number of relevant conversations, not a launch spike. Offer direct access without payment during the pilot; this is a testing arrangement, not a final pricing commitment.
+
+- **Day 1:** Write the audience definition and a one-page tracking sheet: founder, launch task, source, session date, adopted output, corrections, return use, objection. Identify ten potential participants through existing contacts or public founder discussions.
+- **Day 2:** Make the copy flow work reliably. Run the complete fictional example in the AI environment you intend to demonstrate. Check copied formatting and disclose the tested environment.
+- **Day 3:** Send three individually relevant invitations. Spend the remaining time finding additional founders with a visible, current launch task.
+- **Day 4:** Send three more invitations. Hold one short session if available; otherwise improve recruitment specificity.
+- **Day 5:** Observe one or two trials. Have founders bring their real product description and current page. Let them operate the chat; record where they hesitate.
+- **Day 6:** Run matched ordinary-AI comparisons for completed trials. Collect judgments before explaining which output used stuff.
+- **Day 7:** Fix the largest repeated onboarding problem. Avoid expanding the skill because one participant requested a feature.
+- **Day 8:** Invite three more founders using the clearest task language learned so far. Follow up once with earlier nonresponders.
+- **Day 9:** Run another observed trial. Ask earlier participants what they actually used, requesting a link or excerpt when available.
+- **Day 10:** Publish the labeled worked example on the site. Share it in one relevant community only where its rules permit; offer a useful demonstration rather than a generic launch announcement.
+- **Day 11:** Observe another trial. Test whether users can move from positioning to copy without the founder explaining the workflow.
+- **Day 12:** Ask previous participants about another task they needed this week. Record whether they already returned independently before offering help.
+- **Day 13:** Review applied outputs and corrections. Ask what would make them choose stuff next time and whether they would miss it if unavailable.
+- **Day 14:** Make the continue/change/stop decision. Document evidence and unresolved questions before planning more development.
+
+Outreach draft:
+
+> Hey [name]—I saw you’re preparing [product] for launch. I’m testing stuff, a copyable marketing workflow for your existing AI chat. Would you try it on your actual landing page in a 20-minute session? I’m looking for where it helps and where ordinary AI is enough. Pilot access is free; no signup.
+
+Demo opening:
+
+> Bring the product description you already have. We’ll choose one audience, draft the page’s opening, then write an outreach message from that positioning. Please interrupt whenever it invents something or needs too much explanation.
+
+Follow-up:
+
+> Did any part make it into your page, outreach, or planning? An excerpt is enough. If you didn’t use it, what stopped you? Have you used the skill again without my help?
+
+A recruited tester agrees to participate. A completed trial produces an output. A meaningful user applies an output to real work; stronger evidence is returning independently for another task. Copy clicks and compliments do not establish usefulness.
+
+Precommit to provisional decision gates: continue if several independent participants apply outputs and at least two return without prompting, with a clear recurring advantage over ordinary AI. Change the audience, onboarding, or scope if value appears only in one task or requires founder coaching. Stop this positioning if five completed, relevant trials show no consistent preference or adoption advantage over ordinary AI. If recruitment produces too few trials, the result is inconclusive—change recruitment before declaring the product ineffective.

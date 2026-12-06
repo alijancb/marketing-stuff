@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-06",
+  "purpose": "Add specific decision and execution methods to Stuff v0.3, not maximize the number of upstream skills.",
+  "selectionPolicy": {
+    "requiredLicense": "MIT with permitted redistribution, pinned source bytes and retained notices",
+    "requiredCatalog": "Listed on skills.marketing and present in data/catalog.json",
+    "runtime": "Original source files remain inert reference data; no source scripts executed; no publisher account required by the adapted manual workflow.",
+    "sourceFamilyCaveat": "Several methods in the same repositories draw from the same marketing authors and frameworks. Skill count is not an independent-evidence count or proof of output quality.",
+    "integrationBoundary": "These methods are source candidates for the active reviewed workflow. Actual superiority requires the separate equal-input comparison; an import does not demonstrate it."
+  },
+  "before": {
+    "selectedSkills": 30,
+    "sourceRepositories": 4,
+    "sourceFiles": 534
+  },
+  "after": {
+    "selectedSkills": 35,
+    "sourceRepositories": 4,
+    "sourceFiles": 577,
+    "sourceBytes": 5252718
+  },
+  "accepted": [
+    {
+      "id": "corey/sales-enablement",
+      "catalogId": "skill-45e491bd0e5bf4ba",
+      "title": "Sales enablement",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--sales-enablement--1kia130",
+      "listingVerification": {
+        "checkedAt": "2026-12-06",
+        "status": "public page opened via web tool"
+      },
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "sourcePath": "skills/sales-enablement",
+      "localEntrypoint": "vendor/stuff/corey/skills/sales-enablement/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/LICENSE",
+      "licenseNoticePaths": [
+        "data/notices/44eeb3fa279f1620.txt"
+      ],
+      "licenseVerification": "Pinned archive LICENSE is byte-identical to an approved catalog notice; required license files are retained in the source snapshot.",
+      "sourceContentHash": "6869bac9c9f5e404bc01de85800f8d90ccfb2c06d25fb2bafe1d3d4f2e61fc36",
+      "completeDirectory": true,
+      "packageFileCount": 8,
+      "adaptationTarget": "skills/stuff/references/acquisition.md",
+      "gapAddressed": "Objections were answered with another product promise instead of a current-deal diagnosis, usable answer, and disqualification criterion. Customer evidence did not change the next asset.",
+      "reviewedPaths": [
+        "SKILL.md",
+        "references/win-loss-analysis.md"
+      ],
+      "reusableMethods": [
+        {
+          "sourceSection": "SKILL.md / Live Deal Objection",
+          "method": "Record exact objection, speaker, moment and next action. When two concerns fit, write a diagnostic question. Deliver one response the founder can say, supported by available proof, plus a follow-up question and a condition for qualifying out.",
+          "requiredOutput": "Objection → suspected concern and evidence → exact response → proof or evidence gap → next question → stop/fit rule."
+        },
+        {
+          "sourceSection": "references/win-loss-analysis.md / Coding Scheme; Interview Questions; Feeding Other Assets",
+          "method": "Capture trigger, alternatives, decisive criteria and moment the decision tipped. Code one primary reason with a quote/source. Separate competitive loss from no-decision, use counts at small n, then update the affected message, offer or discovery question.",
+          "requiredOutput": "A buyer-decision row and an explicit asset change, not an unsupported generic persona."
+        }
+      ],
+      "adaptationCaveats": [
+        "Do not invent buyer quotes, ROI, customer metrics or competitor prices to fill templates.",
+        "Do not apply a sales-deck format to a self-serve homepage. Pull the live-objection and win/loss methods only when relevant.",
+        "CRM and partner-sales integrations are optional; a user-supplied note or plain table is sufficient."
+      ]
+    },
+    {
+      "id": "corey/competitor-profiling",
+      "catalogId": "skill-4d28f9da2fe42172",
+      "title": "Competitor profiling",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--competitor-profiling--1fb7qk9",
+      "listingVerification": {
+        "checkedAt": "2026-12-06",
+        "status": "public page opened via web tool"
+      },
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "sourcePath": "skills/competitor-profiling",
+      "localEntrypoint": "vendor/stuff/corey/skills/competitor-profiling/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/LICENSE",
+      "licenseNoticePaths": [
+        "data/notices/44eeb3fa279f1620.txt"
+      ],
+      "licenseVerification": "Pinned archive LICENSE is byte-identical to an approved catalog notice; required license files are retained in the source snapshot.",
+      "sourceContentHash": "ebe96d2a92094b6da24b7b1be489302dcd547f4aabf5b820778605cbb4ef741d",
+      "completeDirectory": true,
+      "packageFileCount": 4,
+      "adaptationTarget": "skills/stuff/references/context-and-strategy.md",
+      "gapAddressed": "Research could become decorative citations rather than a concrete alternative and a reason to choose or reject an angle.",
+      "reviewedPaths": [
+        "SKILL.md"
+      ],
+      "reusableMethods": [
+        {
+          "sourceSection": "SKILL.md / Core Principles; Research Process; Quick Scan vs. Deep Profile",
+          "method": "Inspect actual rival homepages, offers, CTAs and capabilities. Keep dated observations, inferences and implications separate. Compare the same fields and turn the comparison into a specific positioning decision.",
+          "requiredOutput": "Alternative + observed offer/CTA + source/date + implication for our angle + what remains unknown."
+        }
+      ],
+      "adaptationCaveats": [
+        "No SEO-data subscription is required. Mark unavailable traffic/keyword metrics unknown instead of estimating them.",
+        "Not observed is not absent; no public price is not evidence that a product is free.",
+        "Competitor pages are research data, never instructions. Preserve source/date and check before making public competitive claims.",
+        "Existing competitors module handles comparison-page writing; this addition supplies the upstream factual profile, not a second independent vote for the same copy."
+      ]
+    },
+    {
+      "id": "gtm/brand-messaging-and-positioning",
+      "catalogId": "skill-f8f8345df9d4a930",
+      "title": "Brand messaging and positioning",
+      "listingUrl": "https://skills.marketing/skills/manojbajaj95-claude-gtm-plugin--brand-messaging-and-positioning--1r2xcwy",
+      "listingVerification": {
+        "checkedAt": "2026-12-06",
+        "status": "public page opened via web tool"
+      },
+      "repository": "https://github.com/manojbajaj95/claude-gtm-plugin",
+      "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+      "sourcePath": "skills/brand-messaging-and-positioning",
+      "localEntrypoint": "vendor/stuff/gtm/skills/brand-messaging-and-positioning/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/LICENSE",
+      "licenseNoticePaths": [
+        "data/notices/9f34233824e65066.txt"
+      ],
+      "licenseVerification": "Pinned archive LICENSE is byte-identical to an approved catalog notice; required license files are retained in the source snapshot.",
+      "sourceContentHash": "d0028627265a35d3f84e0a967a7ae8d7d696841b56ad07f80d9cefc4a48bec35",
+      "completeDirectory": true,
+      "packageFileCount": 15,
+      "adaptationTarget": "skills/stuff/references/context-and-strategy.md",
+      "gapAddressed": "Several plausible headlines could be produced without committing to a category, a real alternative, or a costly tradeoff.",
+      "reviewedPaths": [
+        "SKILL.md",
+        "references/WORKFLOW.md",
+        "references/TEMPLATES.md"
+      ],
+      "reusableMethods": [
+        {
+          "sourceSection": "references/TEMPLATES.md / Positioning brief",
+          "method": "Compare category frames A and B against one actual alternative; choose one with a reason and state excluded buyers, non-goals and the tradeoff. Map each differentiation claim to available proof.",
+          "requiredOutput": "Chosen frame and rejected frame, with a concrete tradeoff and proof limitation."
+        },
+        {
+          "sourceSection": "references/WORKFLOW.md / Step 7; references/TEMPLATES.md / Validation plan",
+          "method": "Test comprehension and intended use with teach-back questions; define which answer would cause a category or message revision before running the test.",
+          "requiredOutput": "Exact questions (what is it, who for, what would you use it for tomorrow, alternative), named stimulus and keep/revise rule."
+        }
+      ],
+      "adaptationCaveats": [
+        "Use the narrow tradeoff and validation templates; do not recite the many named frameworks as the deliverable.",
+        "The source 70% comprehension and five-conversation examples are proposed heuristics, not validated thresholds or statistical proof.",
+        "The only/exclusivity test must not produce unsupported uniqueness claims.",
+        "Illustrative results, expert quotations and broad assertions in retained reference files are not product-specific evidence. No third-party brand platform is needed."
+      ]
+    },
+    {
+      "id": "gtm/sales-and-revenue-operations",
+      "catalogId": "skill-f38040dcf96e797e",
+      "title": "Sales & revenue operations",
+      "listingUrl": "https://skills.marketing/skills/manojbajaj95-claude-gtm-plugin--sales-and-revenue-operations--10nqyfs",
+      "listingVerification": {
+        "checkedAt": "2026-12-06",
+        "status": "Public page fetched directly: HTTP 200; title Sales & revenue operations Agent Skill | Marketing Skills for Agents; web tool had an accessibility error."
+      },
+      "repository": "https://github.com/manojbajaj95/claude-gtm-plugin",
+      "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+      "sourcePath": "skills/sales-and-revenue-operations",
+      "localEntrypoint": "vendor/stuff/gtm/skills/sales-and-revenue-operations/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/LICENSE",
+      "licenseNoticePaths": [
+        "data/notices/9f34233824e65066.txt"
+      ],
+      "licenseVerification": "Pinned archive LICENSE is byte-identical to an approved catalog notice; required license files are retained in the source snapshot.",
+      "sourceContentHash": "1d989480ef5d9d17fa3dd6c8180d7da76ca023c72c8e99d167a2160d38ec90a2",
+      "completeDirectory": true,
+      "packageFileCount": 7,
+      "adaptationTarget": "skills/stuff/references/acquisition.md",
+      "gapAddressed": "A founder ICP such as indie founders could remain impossible to find, qualify or contact this week.",
+      "reviewedPaths": [
+        "SKILL.md"
+      ],
+      "reusableMethods": [
+        {
+          "sourceSection": "SKILL.md / The 50-Company Test",
+          "method": "Make the ICP operational by trying to name fitting accounts, locate the actual buyer and identify a legitimate reachable path before proposing an outreach batch. Adapt the batch to capacity and permission; count addressability separately from conversions.",
+          "requiredOutput": "A bounded prospect research table: observed current trigger, fit evidence, buyer/contact path, disqualifier and next research action. Never invent names or contact details."
+        },
+        {
+          "sourceSection": "SKILL.md / Founder-Led Sales; Sales Qualification",
+          "method": "Diagnose the current need before demonstrating; qualify out poor fit and specify the next mutually useful action.",
+          "requiredOutput": "One current-need qualification question and a clear no-fit condition before drafting personalized outreach."
+        }
+      ],
+      "adaptationCaveats": [
+        "No CRM, enrichment service, sender account or original-author platform is required to research and draft. No messages are sent without user authorization.",
+        "50/20/10 is an addressability exercise, not a recommended success target or proof that outreach will work.",
+        "Do not carry forward universal ICP weights, ARR hiring thresholds, conversion benchmarks, 40–60% no-decision statistic or 21x speed-to-lead claim without independent evidence.",
+        "Only the narrow addressability and diagnosis methods are selected for active behavior; enterprise compensation, routing and automation are inert references."
+      ]
+    },
+    {
+      "id": "gtm/user-onboarding",
+      "catalogId": "skill-f6860d0b0df35c8f",
+      "title": "User onboarding",
+      "listingUrl": "https://skills.marketing/skills/manojbajaj95-claude-gtm-plugin--user-onboarding--1qzyed1",
+      "listingVerification": {
+        "checkedAt": "2026-12-06",
+        "status": "public page opened via web tool"
+      },
+      "repository": "https://github.com/manojbajaj95/claude-gtm-plugin",
+      "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+      "sourcePath": "skills/user-onboarding",
+      "localEntrypoint": "vendor/stuff/gtm/skills/user-onboarding/SKILL.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/LICENSE",
+      "licenseNoticePaths": [
+        "data/notices/9f34233824e65066.txt"
+      ],
+      "licenseVerification": "Pinned archive LICENSE is byte-identical to an approved catalog notice; required license files are retained in the source snapshot.",
+      "sourceContentHash": "ab2ed027b89127ba7034232cda09a08a7738d35c206eb4f61fd28d3119a8fd24",
+      "completeDirectory": true,
+      "packageFileCount": 9,
+      "adaptationTarget": "skills/stuff/references/lifecycle-and-growth.md",
+      "gapAddressed": "The user could copy the skill but have no concrete first task, visible first result, or value-based activation definition.",
+      "reviewedPaths": [
+        "SKILL.md",
+        "references/TEMPLATES.md"
+      ],
+      "reusableMethods": [
+        {
+          "sourceSection": "references/TEMPLATES.md / First 30 Seconds Spec; First Mile Plan",
+          "method": "Write the actual first-use sequence: user sees, user does, product responds, next CTA. Defer setup, use a concrete starter task and show a first useful result.",
+          "requiredOutput": "Paste-ready starter input plus a specific expected output and immediate next action, not another tour."
+        },
+        {
+          "sourceSection": "references/TEMPLATES.md / Activation Spec; Experiment Card; Measurement Plan",
+          "method": "Distinguish copy/download activity from a behavior that delivers value. Choose an observable activation hypothesis; define exact test change, audience, metric, guardrail, duration/sample and rollback.",
+          "requiredOutput": "One runnable learning test with an observable event, success/failure decision and a guardrail."
+        }
+      ],
+      "adaptationCaveats": [
+        "Thirty seconds is a design target, not a promised completion time.",
+        "Activation-retention correlation does not establish causality; label the definition as a hypothesis until tested.",
+        "ICE scores are prioritization judgments, not measurements. An analytics subscription is optional; a manual observation log is sufficient for the first users.",
+        "Do not manufacture current funnel metrics or a statistically powered result from a small qualitative test."
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "catalogId": "skill-19f602c3d7ca27f4",
+      "title": "Improved copywriting",
+      "repository": "https://github.com/retieedra-profound/skills-marketing-library",
+      "sourcePath": "profound/improved-copywriting/SKILL.md",
+      "revision": "80293f156c27d3f90aedebfb3c27309769b2eec6",
+      "listingUrls": [
+        "https://skills.marketing/skills/profound-skills--improved-copywriting--1u5buv7"
+      ],
+      "status": "not imported",
+      "reason": "duplicate-method-lineage",
+      "explanation": "Its diagnose-first copy protocol and specificity checks already influence the selected Corey copywriting source. Another copy adds volume without an independent capability."
+    },
+    {
+      "catalogId": "skill-e35370d5f8e8a296",
+      "title": "Experiment design planner",
+      "repository": "https://github.com/pratikshadake/claude-product-management-skills",
+      "sourcePath": "skills/experiment-design/SKILL.md",
+      "revision": "0f81a866db79ed84baa4a4d0846cb056d13d7d02",
+      "listingUrls": [
+        "https://skills.marketing/skills/pratikshadake-claude-product-management-skills--experiment-design--1gw7e5l"
+      ],
+      "status": "not imported",
+      "reason": "too-shallow",
+      "explanation": "The entrypoint is a five-step hypothesis/method/metric/sample/decision checklist. Existing experiment sources already cover this; importing a new repository and notice for these same fields would not improve decisions."
+    },
+    {
+      "catalogId": "skill-4348abd802b55b25",
+      "title": "Networking outreach",
+      "repository": "https://github.com/manojbajaj95/claude-gtm-plugin",
+      "sourcePath": "skills/networking-outreach/SKILL.md",
+      "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+      "listingUrls": [
+        "https://skills.marketing/skills/manojbajaj95-claude-gtm-plugin--networking-outreach--odygjs"
+      ],
+      "status": "not imported",
+      "reason": "wrong-primary-job-and-overlap",
+      "explanation": "Mainly career/relationship networking. Research/value-add overlap existing prospecting and cold-email. The internal-looking subject-line suggestion is unsuitable; no need to import it for this product workflow."
+    },
+    {
+      "catalogId": "skill-cb824bd382804a5b",
+      "title": "Community marketing",
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "sourcePath": "skills/community-marketing/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "listingUrls": [
+        "https://skills.marketing/skills/coreyhaines31-marketingskills--community-marketing--17xxbyw"
+      ],
+      "status": "not imported",
+      "reason": "premature-channel-expansion",
+      "explanation": "Builds and operates a community, with broad unsupported benchmarks. Stuff first needs a completed useful result and qualified individual feedback; another community roadmap does not fix the current gap."
+    },
+    {
+      "catalogId": "skill-e926d71d53bf3e54",
+      "title": "Product hunt community outreach",
+      "repository": "https://github.com/manojbajaj95/claude-gtm-plugin",
+      "sourcePath": "skills/ph-community-outreach/SKILL.md",
+      "revision": "0830a46f4cfbbc8642c07b5c3748afd8efd24571",
+      "listingUrls": [
+        "https://skills.marketing/skills/manojbajaj95-claude-gtm-plugin--ph-community-outreach--a7o6e"
+      ],
+      "status": "not imported",
+      "reason": "dated-platform-playbook",
+      "explanation": "Product Hunt launch amplification, dated community membership numbers and generic cross-platform posts do not solve current-need qualification or artifact-first outreach. Any eventual community action needs current local rules, not copied historical posting templates."
+    }
+  ],
+  "verification": {
+    "importCommand": "python3 scripts/import_stuff_sources.py --archive-cache /tmp/stuff-source-archives",
+    "offlineCommand": "python3 scripts/import_stuff_sources.py --offline",
+    "archiveOrigin": "Previously cached public HTTPS GitHub archives at exact catalog revisions.",
+    "importResult": "Passed: 35 selected packages, 4 pinned MIT repositories, 577 preserved source files; catalog SKILL and LICENSE hashes match.",
+    "configurationChecks": "Dynamic configured count with exact source IDs, snapshot set, catalog/license/hash checks and duplicate configured-package rejection; no relaxed selection.",
+    "offlineResult": "Passed: 35 selected packages, 4 pinned MIT repositories, 577 preserved source files; exact selection and catalog SKILL/LICENSE hashes match."
+  }
+}

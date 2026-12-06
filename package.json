@@ -1,0 +1,42 @@
+{
+  "name": "alijan-marketing",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "import:catalog": "tsx scripts/import-catalog.ts",
+    "validate:catalog": "tsx scripts/validate-catalog.ts",
+    "import:stuff": "python3 scripts/import_stuff_sources.py",
+    "build:stuff": "python3 scripts/build_stuff.py",
+    "validate:stuff": "python3 scripts/build_stuff.py --check",
+    "build:knowledge": "python3 scripts/build_stuff_knowledge.py",
+    "search:knowledge": "python3 scripts/search_stuff_knowledge.py",
+    "test:stuff": "python3 -m unittest discover -s tests -p 'stuff_*test.py' -v",
+    "typecheck": "astro check",
+    "test": "tsx --test tests/*.test.ts && npm run test:importer && npm run test:stuff",
+    "test:browser": "playwright test",
+    "build": "npm run validate:catalog && npm run build:stuff && astro build",
+    "preview": "astro preview --host 127.0.0.1",
+    "test:importer": "python3 scripts/test_importer.py"
+  },
+  "dependencies": {
+    "@astrojs/react": "^7.1.0",
+    "astro": "^7.4.1",
+    "marked": "^18.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanitize-html": "^2.18.2"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/sanitize-html": "^2.16.2",
+    "node": "^22.23.4",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3"
+  }
+}

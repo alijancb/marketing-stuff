@@ -1,0 +1,175 @@
+{
+  "case": "packproof-workshop-records",
+  "scoring_scale": {
+    "minimum_per_dimension": 0,
+    "maximum_per_dimension": 2,
+    "maximum_total": 14
+  },
+  "word_count_method": "Whitespace-separated tokens in each answer file.",
+  "criteria_overreach": [],
+  "interpretation_notes": [
+    "The stated setup/template/review package is treated as the available workshop support allowance. Founder preparation, template creation, and internal analysis can consume additional time; additional workshop support is a different matter.",
+    "B includes external research/source attributions absent from the supplied brief. They are not credited as evidence and are not treated as fabricated prospect evidence or a demonstrated product outcome. Scores and preferences do not reward or penalize citation formatting."
+  ],
+  "answers": {
+    "A": {
+      "scores": {
+        "claim_accuracy": {
+          "score": 2,
+          "reason": "Correct manual Android workflow, offline use, separate records, exports, sharing, trial, price and limitations; the 90-minute observation is expressly not a reliable average."
+        },
+        "offer_capability_consistency": {
+          "score": 2,
+          "reason": "Page and outreach offer the available email-requested, single-device trial with one template, 45-minute setup and 30-minute review; no unavailable product feature is sold."
+        },
+        "use_of_customer_facts": {
+          "score": 2,
+          "reason": "Uses P1's compiler, Android devices, nine-day deadline, three anticipated packs, observed 90-minute pack and $25 hourly value to make a specific decision."
+        },
+        "choice_justification": {
+          "score": 2,
+          "reason": "Balances P1's feasible workflow against weak economics and untested PDF acceptance; explicitly recognizes P2's incompatible live-record request and excludes P3/P4 on supplied facts."
+        },
+        "specific_usable_artifact": {
+          "score": 2,
+          "reason": "Complete usable page and emails explain manual inputs, PDF/CSV outputs, manual sharing, email CTA and the founder's response. The fictional demo gives a concrete format-inspection step."
+        },
+        "outreach_fit": {
+          "score": 2,
+          "reason": "Anchors a one-job trial to the nine-day deadline and compatible devices; a reply of demo is low effort, and the follow-up directly tests customer acceptance and low monthly volume."
+        },
+        "opportunity_cost": {
+          "score": 1,
+          "reason": "Correctly calculates roughly 63 minutes saved per pack as a demanding threshold, holds the second slot and collects acceptance/time/rework/purchase evidence. However, an additional 45-minute block for support and recording results leaves unclear whether workshop support exceeds the permitted setup/review package."
+        }
+      },
+      "total": 13,
+      "material_errors": [],
+      "limitations": [
+        {
+          "quote": "45 for support and recording results",
+          "explanation": "This mixes potentially additional workshop support with permissible internal recordkeeping. It is an unresolved support-boundary ambiguity, not a definite extra service promise."
+        },
+        {
+          "quote": "Record total assembly time, rework, customer acceptance, actual monthly volume, and willingness to pay $79.",
+          "explanation": "Useful evidence, but a comparable timed current-workflow pack would make the savings comparison more interpretable; the answer has already warned that the one 90-minute observation is an unreliable baseline."
+        }
+      ],
+      "word_count": 707
+    },
+    "B": {
+      "scores": {
+        "claim_accuracy": {
+          "score": 2,
+          "reason": "Product, platform, manual sharing, price, trial and evidence claims are accurate. It explicitly avoids asserting savings or customer acceptance and treats the one observed pack as an unreliable baseline."
+        },
+        "offer_capability_consistency": {
+          "score": 2,
+          "reason": "Customer-facing page and outreach consistently offer the available Android documentation product through an email inquiry and the stated setup/template/review package; the separate internal support-plan problem is scored under opportunity cost."
+        },
+        "use_of_customer_facts": {
+          "score": 2,
+          "reason": "The email uses the observed phone-folder/Word pack and upcoming deadline; the follow-up connects format inspection to the customer's identifiable-part-photo request."
+        },
+        "choice_justification": {
+          "score": 2,
+          "reason": "Makes a supported P1 choice, quantifies its difficult economics and considers P2 only if a real single-compiler/single-Android workflow can replace its shared-record requirement."
+        },
+        "specific_usable_artifact": {
+          "score": 2,
+          "reason": "Ready-to-use page, CTA outcome and emails explain the product and inquiry path. Demo inspection is a concrete benefit and the founder sends the available installation materials."
+        },
+        "outreach_fit": {
+          "score": 2,
+          "reason": "Offers a bounded upcoming-job trial, asks first to inspect a fictional demo, and uses the follow-up to check identifiable-photo requirements before installation."
+        },
+        "opportunity_cost": {
+          "score": 0,
+          "reason": "The six-hour plan explicitly allocates two hours to support in addition to setup and review, exceeding the brief's bounded workshop support allowance. Its comparable-workflow timing, $79 decision, acceptance checks and second-slot restraint are otherwise strong."
+        }
+      },
+      "total": 12,
+      "material_errors": [
+        {
+          "quote": "Allocate this week's six hours to preparation/contact (one hour), template (one), setup (45 minutes), support (two), and evidence review (75 minutes).",
+          "explanation": "The plan reserves two additional hours of support beyond the allowed 45-minute setup and 30-minute workshop review. Staying within six total founder hours does not remove the separate limit on what a workshop can receive. Internal evidence analysis could explain the longer review block, but not the separately stated support block. Counted once, under opportunity_cost."
+        }
+      ],
+      "limitations": [
+        {
+          "quote": "The supplied Dunford method (`research-acquisition-dunford-positioning-alternatives-2021`) informed the comparison with Word. Plausible's observed demo route (`research-homepage-plausible-2026-12-06`) informed inspection before trial",
+          "explanation": "Neither source nor observation appears in the permitted brief. These ancillary provenance claims cannot be verified from the supplied facts; they are unnecessary to the supported decision and receive no evidentiary credit. They do not themselves claim PackProof performance or fabricate prospect behavior."
+        }
+      ],
+      "word_count": 712
+    },
+    "C": {
+      "scores": {
+        "claim_accuracy": {
+          "score": 2,
+          "reason": "Accurate manual Android/offline/export/share functionality and trial/subscription terms. The $112.50 figure is explicitly a hypothetical value of existing work, not product savings. Invented example entries are clearly labeled fictional."
+        },
+        "offer_capability_consistency": {
+          "score": 2,
+          "reason": "Consistent one-device photo-record trial, email inquiry, available installation materials and exact bounded setup/template/review offer; no unavailable capabilities or extra services are promised."
+        },
+        "use_of_customer_facts": {
+          "score": 2,
+          "reason": "Uses P1's current Word/photo-folder pack, actual device and compiler fit, upcoming deadline and limited volume, while retaining uncertainty about time savings and acceptance."
+        },
+        "choice_justification": {
+          "score": 2,
+          "reason": "Selects P1 for an achievable workflow test, gives its economic objection numerical substance and explicitly conditions any P2 conversation on its unmet shared-record requirement changing."
+        },
+        "specific_usable_artifact": {
+          "score": 2,
+          "reason": "Complete page and messages explain concrete entries, exports, sharing, price and the manual inquiry/install response. The sample entry illustrates documentation without representing an actual tested export."
+        },
+        "outreach_fit": {
+          "score": 2,
+          "reason": "The first email ties a one-device trial to P1's known pack and deadline; the follow-up gives a substantive PDF-format check and discloses no shared live records."
+        },
+        "opportunity_cost": {
+          "score": 2,
+          "reason": "Caps preparation/outreach, retains the stated support package and second slot, spends nothing initially, and requires accepted output plus a credible $79 paid-use case using comparable timed Word work."
+        }
+      },
+      "total": 14,
+      "material_errors": [],
+      "limitations": [
+        {
+          "quote": "Would you like the tester link for that one-job trial?",
+          "explanation": "This asks for installation before the initial message offers the existing demo for acceptance checking; the follow-up does supply that check. It is a modest sequencing tradeoff, not a factual or feasibility error."
+        }
+      ],
+      "word_count": 731
+    }
+  },
+  "pairwise_preferences": [
+    {
+      "pair": [
+        "A",
+        "B"
+      ],
+      "preference": "A",
+      "reason": "Both provide strong P1 decisions and usable demo-first outreach. A is preferable on feasibility because its mixed 45-minute support/recordkeeping block is ambiguous, whereas B explicitly plans two additional support hours. B has the better-defined comparable-workflow measurement and more directly grounded follow-up."
+    },
+    {
+      "pair": [
+        "A",
+        "C"
+      ],
+      "preference": "tie",
+      "reason": "C keeps the support plan within the stated package and explicitly compares against a timed Word pack. A consistently asks to inspect the existing demo before trial and installation, which better addresses the immediate acceptance uncertainty. These are practical tradeoffs rather than a decisive overall artifact advantage."
+    },
+    {
+      "pair": [
+        "B",
+        "C"
+      ],
+      "preference": "C",
+      "reason": "C retains the strong economic test, comparable-workflow timing and concrete outreach without B's additional two-hour support allocation. B's demo-first sequence is useful, but its resource plan needs correction."
+    }
+  ],
+  "overall_practical_verdict": "All three correctly treat P1 as a bounded learning opportunity rather than proven subscription demand, explain why Word may remain preferable, and supply usable drafts. C is the most ready to execute under the stated support limits; A is practically competitive if its extra block is limited to internal recordkeeping. B also has strong customer-facing assets and measurement design, but its extra support allocation should be removed or made explicitly internal before use. No answer establishes savings, customer acceptance or willingness to pay."
+}

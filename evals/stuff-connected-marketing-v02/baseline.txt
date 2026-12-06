@@ -1,0 +1,75 @@
+**Positioning**
+
+Start with solo technical founders of B2B SaaS products preparing their first launch, before they have a marketer. They need to decide what to say and carry that decision into a homepage and a small set of personal outreach emails.
+
+stuff is an MIT-licensed marketing instruction kit for the AI chat they already use. Its promise: turn one product brief into connected positioning, homepage copy, and a first outreach draft. It promises a usable starting point, not customers or higher conversion.
+
+**Homepage copy**
+
+**Your first homepage and outreach, built around one clear position.**
+
+Paste stuff into your AI chat. Add the facts about your product. Work through positioning, homepage copy, and your first outreach email in one connected sequence.
+
+**[Copy skill]**
+
+No stuff account or download required. Use with your existing AI provider; its access requirements apply.
+
+**One brief. Three connected drafts.**
+
+1. **Positioning:** Choose a specific buyer, the problem you address, and a credible reason to choose you.
+2. **Homepage:** Turn that position into a headline, explanation, and next step.
+3. **Outreach:** Use the same buyer, problem, and promise in a personal first email and follow-up.
+
+Review each step before moving on. Supply your own product facts and evidence; examples are references, not proof of your results.
+
+MIT licensed. The paste edition includes selected source-backed examples. An optional file package provides a larger, locally searchable reference library.
+
+**What visitors see after copying**
+
+**Copied. Bring your product facts.**
+
+Open your AI chat, paste the skill, then send a brief like this:
+
+> My product is [name]. It helps [specific buyer] do [job]. Today, they use [alternative or workaround]. We work differently because [concrete difference]. Our evidence so far is [actual evidence, or “none yet”]. We’re preparing [launch or next milestone]. Help me choose a position, then use it to draft my homepage and first outreach. Ask for essential missing facts and label assumptions.
+
+Keep the work in this conversation so your drafts share the same context. Review the copy and verify claims before using it.
+
+**First outreach email**
+
+Subject: Positioning → homepage → first email for [Product]
+
+Hi [First name],
+
+I saw [specific public launch post or product page, with a verified detail]. If you’re still working on the homepage and first customer emails for [Product], I’m building something for that stage.
+
+stuff is a marketing skill you paste into your existing AI chat. It guides you from product facts to a position, then carries that position into homepage and outreach drafts.
+
+I’m offering direct pilot access at no cost. No stuff signup is needed.
+
+Would you like the paste-in instructions to try on [Product]? Reply “send it” and I’ll share them.
+
+[Founder name]
+
+**Follow-up email**
+
+Subject: Re: Positioning → homepage → first email for [Product]
+
+Hi [First name],
+
+One useful way to try stuff: bring your current headline and the first email you’d send a potential customer. Use it to work through whether both describe the same buyer, problem, and reason to care.
+
+You review the drafts; it doesn’t send messages or run campaigns.
+
+If that fits what you’re working on, reply “send it” and I’ll share the pilot instructions. If the timing’s off, no need to reply.
+
+[Founder name]
+
+**Why these choices**
+
+The initial audience has a concrete, near-term job: explain a new product and start conversations. Leading with eight marketing areas or the number of source documents would make visitors interpret the inventory themselves. The connected sequence is easier to understand and try.
+
+“Copy skill” delivers the product’s central experience immediately. The next screen removes uncertainty about what to do with copied instructions. The file package stays secondary because local corpus search requires a compatible host and adds setup.
+
+For outreach, manually identify a small group of founders with public evidence that they are preparing or announcing a launch. Replace every prospect placeholder with a verified fact. Send the follow-up only after an unanswered first email, roughly five business days later. These are drafts; nothing has been sent.
+
+The strongest reason to use ordinary AI is that it can already use conversation context and produce all these drafts. A founder who briefs it well and manages the sequence may need nothing else. stuff’s case is the convenience of a reusable workflow and selected references. There is no demonstrated quality or conversion advantage yet; the pilot should establish whether founders find that structure useful enough to keep using.

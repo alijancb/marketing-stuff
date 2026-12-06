@@ -1,0 +1,42 @@
+[
+  {
+    "id": "strategy-gtm",
+    "label": "Strategy & GTM"
+  },
+  {
+    "id": "brand-positioning",
+    "label": "Brand & Positioning"
+  },
+  {
+    "id": "copywriting-content",
+    "label": "Copywriting & Content"
+  },
+  {
+    "id": "social-creators",
+    "label": "Social & Creators"
+  },
+  {
+    "id": "paid-ads",
+    "label": "Paid Ads"
+  },
+  {
+    "id": "seo-ai-search",
+    "label": "SEO & AI Search"
+  },
+  {
+    "id": "email-lifecycle",
+    "label": "Email & Lifecycle"
+  },
+  {
+    "id": "cro-landing-pages",
+    "label": "CRO & Landing Pages"
+  },
+  {
+    "id": "growth-launches",
+    "label": "Growth & Launches"
+  },
+  {
+    "id": "analytics-research",
+    "label": "Analytics & Research"
+  }
+]

@@ -1,0 +1,56 @@
+Focus and offer
+
+Approach P1 first: the 11-person fabrication shop with two Android 14 devices, one compiler, and a photo-pack job due in nine days. Focus initially on workshops where one person assembles customer-requested, identifiable part photos on one Android device. Position PackProof as photo-record software, with phone folders plus Word as the alternative.
+
+Offer a founder-assisted, 14-day trial for that upcoming job: no payment or card, one simple template, a 45-minute setup, and a 30-minute review. Use one device throughout. First show the fictional-job demo and check whether the customer would accept that PDF format.
+
+P1 is the best workflow test, but a weakly established subscription opportunity. Its strongest reason to keep Word is that three anticipated packs next month may not justify $79, especially while the replacement format is untested. At $25/hour, the subscription needs about 3.2 hours of monthly savings—63 minutes per pack across three packs. The single observed 90-minute job is not a reliable average; even if representative, that is a demanding reduction.
+
+P2 has greater volume but specifically wants shared live records, which PackProof lacks. Consider it only if a workable single-device process is acceptable without ongoing founder assembly work. P3 requires capabilities the product does not provide. P4 lacks both compatible devices and urgency. Keep the second onboarding slot uncommitted.
+
+Homepage copy
+
+Headline: Build customer photo packs from the workshop floor.
+
+Subhead: For workshop staff who assemble completed-job photo records: enter part IDs and checklist answers, attach photos, and export a dated PDF contact sheet plus a CSV. Works offline on Android 13 or later.
+
+Primary CTA: Email for a 14-day trial
+
+Example: Open a job, type a part ID, answer your checklist, and attach its photos. Export the contact sheet and entries, then send them using your usual email or file-sharing app. Ask to see our working demo, made from a fictional job.
+
+Trial details: No payment or card required. This month’s assisted trial includes one simple template, a 45-minute setup session, and a 30-minute review. After the trial, a workshop subscription is $79/month for up to three Android devices, cancelable monthly.
+
+Before you try it: There is no iPhone version, cloud backup, or automatic sync. Each device keeps separate records; combining exports happens outside PackProof. PackProof records what workers enter. It does not capture measurements, inspect products, or certify quality.
+
+Immediately after the CTA: Your email app opens a draft to [Founder email]. Tell us your Android version and next photo-pack deadline. The founder replies to arrange the trial and provide a tester installation link, sample job template, and setup instructions. There is no instant signup.
+
+First outreach email
+
+To: [Supervisor email]
+Subject: Try your next photo pack on one Android?
+
+Hi [Supervisor name],
+
+For [Workshop]’s photo-pack job due in nine days, would you consider testing PackProof on one of your Android 14 devices?
+
+You can manually add part IDs, checklist answers, and photos, then export a dated PDF contact sheet and CSV. It works offline; records don’t sync between devices.
+
+I can show you a fictional-job demo first so you can check the format. The 14-day trial needs no card and includes a 45-minute setup, one simple template, and a 30-minute review. We’d time the actual work; I don’t yet have verified savings results. Continued use costs $79/month.
+
+Reply “demo” if you’d like to look before deciding.
+
+[Founder name]
+
+Follow-up, three business days later
+
+Subject: Re: Try your next photo pack on one Android?
+
+Hi [Supervisor name],
+
+Is the upcoming job still a useful test? The first check is whether its customer accepts PackProof’s PDF format. If you’d like to see the fictional-job demo, reply “demo.” Keeping your current process may make more sense at three packs a month; the trial would help establish that.
+
+[Founder name]
+
+Next step
+
+This week, prepare the demo and approach P1. Budget 30 minutes for preparation/outreach, 45 for setup, 30 for review, and 45 for support and recording results; retain three hours for contingencies and qualification. Spend none of the $150 initially. Record total assembly time, rework, customer acceptance, actual monthly volume, and willingness to pay $79. An accepted pack and meaningful savings justify another trial; rejection, little savings, or no purchase intent should change the target before using the second slot.

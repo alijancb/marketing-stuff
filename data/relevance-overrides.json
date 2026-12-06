@@ -1,0 +1,334 @@
+{
+  "https://skills.marketing/skills/manojbajaj95-claude-gtm-plugin--issue-reporting--1l8yj4e": {
+    "action": "exclude",
+    "reason": "Generates GitHub bug reports about skill activation and advice; this is skill maintenance rather than a marketing workflow."
+  },
+  "https://skills.marketing/skills/manojbajaj95-claude-gtm-plugin--skill-navigator--a0s9xj": {
+    "action": "exclude",
+    "reason": "Recommends which agent skill to invoke; this is agent navigation rather than a marketing task."
+  },
+  "https://skills.marketing/skills/andymccutcheon-skills--wrap-it-up--d9r0ff": {
+    "action": "exclude",
+    "reason": "Writes working-session logs, codebase documentation, and handoff files rather than marketing outputs."
+  },
+  "https://skills.marketing/skills/wispr-flow-claude-skills--wispr-flow-session-end--12sjnn6": {
+    "action": "exclude",
+    "reason": "Captures session summaries and agent memory in a knowledge base rather than marketing work."
+  },
+  "https://skills.marketing/skills/wispr-flow-claude-skills--wispr-flow-session-start--1t8yck7": {
+    "action": "exclude",
+    "reason": "Initializes daily agent sessions and loads tickets and saved context rather than marketing work."
+  },
+  "https://skills.marketing/skills/kostja94-marketing-skills--masonry--tesyj7": {
+    "action": "exclude",
+    "reason": "Explains masonry UI layouts for varying-height content, with no marketing-specific task."
+  },
+  "https://skills.marketing/skills/haskaomni-serenity-skill--bayesian-intrinsic-growth-valuation--r89zsg": {
+    "action": "exclude",
+    "reason": "Values company investments using growth probabilities, valuation multiples, market capitalization, and share prices."
+  },
+  "https://skills.marketing/skills/microsoft-power-platform-skills--add-datasource--m0jch7": {
+    "action": "exclude",
+    "reason": "Adds arbitrary data sources and connectors to Power Apps code applications; no marketing-specific workflow."
+  },
+  "https://skills.marketing/skills/nexscope-ai-ecommerce-skills--tiktok-shop-fulfillment--1jnxx2t": {
+    "action": "exclude",
+    "reason": "Configures TikTok Shop fulfillment, shipping templates, and logistics rather than marketing."
+  },
+  "https://skills.marketing/skills/nexscope-ai-ecommerce-skills--tiktok-shop-inventory--1by4fqb": {
+    "action": "exclude",
+    "reason": "Manages TikTok Shop stock, demand forecasting, and fulfillment inventory rather than customer acquisition or campaign planning."
+  },
+  "https://skills.marketing/skills/nexscope-ai-ecommerce-skills--tiktok-shop-shipping--1lwbmlr": {
+    "action": "exclude",
+    "reason": "Configures shipping carriers, delivery expectations, and templates rather than marketing."
+  },
+  "https://skills.marketing/skills/datadrivenconstruction-ddc-skills-for-ai-agents-in-construction--retention-tracker--1vnzeh4": {
+    "action": "exclude",
+    "reason": "Tracks construction-project retainage payments; retention means withheld contract money, not customer retention."
+  },
+  "https://skills.marketing/skills/wshaddix-dotnet-skills--dotnet-messaging-patterns--1sm76x0": {
+    "action": "exclude",
+    "reason": "Describes durable messaging in .NET event-driven software architectures; messaging is not marketing communication."
+  },
+  "https://skills.marketing/skills/patricio0312rev-skills--data-retention-archiving-planner--1g9mxvg": {
+    "action": "exclude",
+    "reason": "Manages database/data lifecycle retention and archiving rather than customer retention."
+  },
+  "https://skills.marketing/skills/finsilabs-awesome-ecommerce-skills--data-retention-policies--krms1k": {
+    "action": "exclude",
+    "reason": "Defines storage, archiving, and deletion periods for data categories rather than customer retention."
+  },
+  "https://skills.marketing/skills/finsilabs-awesome-ecommerce-skills--demand-forecasting--e61tnt": {
+    "action": "exclude",
+    "reason": "Forecasts stock requirements and reorder timing from sales, seasonality, and lead times; this is inventory operations."
+  },
+  "https://skills.marketing/skills/dembrandt-dembrandt-skills--micro-interactions--rehbod": {
+    "action": "exclude",
+    "reason": "Describes UI micro-interaction behavior without a marketing or conversion-specific workflow."
+  },
+  "https://skills.marketing/skills/dembrandt-dembrandt-skills--scroll-areas--uycr0d": {
+    "action": "exclude",
+    "reason": "Explains nested scrolling containers, panels, drawers, and modal overflow rather than marketing."
+  },
+  "https://skills.marketing/skills/launchdarkly-agent-skills--launchdarkly-flag-cleanup--1c95dsw": {
+    "action": "exclude",
+    "reason": "Removes feature flags from application code while preserving behavior; software maintenance rather than marketing launches."
+  },
+  "https://skills.marketing/skills/launchdarkly-agent-skills--launchdarkly-flag-command--d7qe1x": {
+    "action": "exclude",
+    "reason": "Standardizes software feature-flag commands; no marketing launch or campaign workflow."
+  },
+  "https://skills.marketing/skills/launchdarkly-agent-skills--launchdarkly-flag-create--mwq6fs": {
+    "action": "exclude",
+    "reason": "Introduces feature flags in application code; software configuration rather than marketing launches."
+  },
+  "https://skills.marketing/skills/launchdarkly-agent-skills--launchdarkly-flag-discovery--17cb9ye": {
+    "action": "exclude",
+    "reason": "Audits a software feature-flag landscape in LaunchDarkly rather than marketing performance."
+  },
+  "https://skills.marketing/skills/launchdarkly-agent-skills--launchdarkly-flag-targeting--rfm023": {
+    "action": "exclude",
+    "reason": "Changes software feature-flag targeting rules rather than marketing audience targeting or campaign delivery."
+  },
+  "https://skills.marketing/skills/launchdarkly-agent-skills--launchdarkly-guarded-rollout--1tl6gtx": {
+    "action": "exclude",
+    "reason": "Configures guarded software rollouts in LaunchDarkly rather than product marketing launch plans."
+  },
+  "https://skills.marketing/skills/andymccutcheon-skills--boot-up--sa27j7": {
+    "action": "exclude",
+    "reason": "Restores agent session context and codebase state rather than performing a marketing task."
+  },
+  "https://skills.marketing/skills/affaan-m-ecc--growth-log--195kdnw": {
+    "action": "exclude",
+    "reason": "Records technical learning after debugging, failures, and rollbacks; growth refers to personal/agent learning."
+  },
+  "https://skills.marketing/skills/addyosmani-agent-skills--shipping-and-launch--ddige3": {
+    "action": "exclude",
+    "reason": "Prepares production deployment, tests, monitoring, security checks, and rollback plans; launch refers to shipping software."
+  },
+  "https://skills.marketing/skills/getpaseo-paseo--paseo-handoff--27l5ed": {
+    "action": "exclude",
+    "reason": "Hands a generic task to another agent with context rather than performing marketing work."
+  },
+  "https://skills.marketing/skills/getpaseo-paseo--paseo-committee--108ukeu": {
+    "action": "exclude",
+    "reason": "Orchestrates generic multi-agent root-cause analysis and planning rather than a marketing-specific task."
+  },
+  "https://skills.marketing/skills/getpaseo-paseo--paseo-advisor--r8gdsj": {
+    "action": "exclude",
+    "reason": "Starts a generic second-opinion agent for the current task rather than a marketing-specific task."
+  },
+  "https://skills.marketing/skills/refoundai-lenny-skills--pm-career-growth--evtpl0": {
+    "action": "exclude",
+    "reason": "Plans a product manager career from junior roles to executive leadership rather than customer or business growth."
+  },
+  "https://skills.marketing/skills/membranedev-application-skills--bloom-growth--n4o9wo": {
+    "action": "exclude",
+    "reason": "Integrates an employee performance, development, goals, and HR feedback tool named Bloom Growth."
+  },
+  "https://skills.marketing/skills/resend-resend-skills--agent-email-inbox--1b2lkyk": {
+    "action": "exclude",
+    "reason": "Builds secure inbound-email processing and agent action systems; this is software security/integration, not email marketing."
+  },
+  "https://skills.marketing/skills/octagonai-skills--cash-flow-growth--alu1q1": {
+    "action": "exclude",
+    "reason": "Retrieves year-over-year cash-flow statement metrics rather than marketing growth."
+  },
+  "https://skills.marketing/skills/octagonai-skills--financial-growth--fxegxu": {
+    "action": "exclude",
+    "reason": "Retrieves financial-statement growth measures including EPS and free cash flow rather than marketing growth."
+  },
+  "https://skills.marketing/skills/octagonai-skills--income-statement-growth--18bk2ng": {
+    "action": "exclude",
+    "reason": "Retrieves income-statement growth measures rather than marketing acquisition or retention."
+  },
+  "https://skills.marketing/skills/octagonai-skills--balance-sheet-growth--41hbg5": {
+    "action": "exclude",
+    "reason": "Retrieves balance-sheet growth measures for assets, liabilities, and equity rather than marketing growth."
+  },
+  "https://skills.marketing/skills/neo4j-contrib-neo4j-skills--neo4j-aura-graph-analytics-skill--1kbt49j": {
+    "action": "exclude",
+    "reason": "Runs Neo4j Aura Graph Analytics sessions, projections, algorithms, and database client workloads; no marketing-specific analysis."
+  },
+  "https://skills.marketing/skills/agentteamhq-agentteam-email--at-email-cli--145d7ah": {
+    "action": "exclude",
+    "reason": "Operates an agent mailbox through CLI commands for reading, archiving, and replies rather than campaigns or lifecycle marketing."
+  },
+  "https://skills.marketing/skills/motherduckdb-agent-skills--motherduck-pricing-roi--28x1ru": {
+    "action": "exclude",
+    "reason": "Estimates MotherDuck compute/storage workload costs and technical plan fit rather than product pricing strategy."
+  },
+  "https://skills.marketing/skills/catalystbyzoho-agent-skills--catalyst-pricing--qtseu8": {
+    "action": "exclude",
+    "reason": "Estimates Catalyst cloud functions and storage bills using service rates and GB-seconds rather than product pricing strategy."
+  },
+  "https://skills.marketing/skills/get-convex-agent-skills--convex-launch-readiness--1rbn8h8": {
+    "action": "exclude",
+    "reason": "Audits Convex backend authorization, code, limits, and logs; launch readiness means software quality."
+  },
+  "https://skills.marketing/skills/vtex-skills--sales-app-extensibility--su6rbv": {
+    "action": "exclude",
+    "reason": "Builds and deploys extensions for the VTEX Sales App; application development rather than sales or marketing strategy."
+  },
+  "https://skills.marketing/skills/syncfusion-maui-ui-components-skills--syncfusion-maui-funnel-charts--10magld": {
+    "action": "exclude",
+    "reason": "Implements a Syncfusion .NET MAUI funnel chart component; funnel is a chart type rather than a customer-conversion workflow."
+  },
+  "https://skills.marketing/skills/syncfusion-maui-toolkit-ui-components-skills--syncfusion-maui-toolkit-funnel-charts--1wubndb": {
+    "action": "exclude",
+    "reason": "Implements a Syncfusion .NET MAUI funnel chart component; funnel is a chart type rather than a customer-conversion workflow."
+  },
+  "https://skills.marketing/skills/useosint-skills--what-an-email-reveals--1rm8bz6": {
+    "action": "exclude",
+    "reason": "Investigates email identities, breach exposure, fraud, and message-header provenance rather than email campaigns."
+  },
+  "https://skills.marketing/skills/useosint-skills--pattern-of-life-from-socials--fq0jtz": {
+    "action": "exclude",
+    "reason": "Profiles an individual’s associates, routines, and locations for threat or litigation investigations rather than audience research."
+  },
+  "https://skills.marketing/skills/useosint-skills--geolocate-from-pixels--ei4vhy": {
+    "action": "exclude",
+    "reason": "Geolocates and dates visual media from physical clues rather than marketing or audience research."
+  },
+  "https://skills.marketing/skills/manojbajaj95-claude-gtm-plugin--slide-outline--1u5qok": {
+    "action": "review",
+    "reason": "General-purpose presentation outlining can support marketing collateral, but the description is not marketing-specific."
+  },
+  "https://skills.marketing/skills/pratikshadake-claude-product-management-skills--assumption-mapper--1yacagi": {
+    "action": "review",
+    "reason": "Product assumption validation is adjacent to market research; retain pending a closer look at marketing applications."
+  },
+  "https://skills.marketing/skills/pratikshadake-claude-product-management-skills--outcome-definition--1ir1jj5": {
+    "action": "review",
+    "reason": "General product outcome definition may support GTM measurement, but no marketing-specific use is established."
+  },
+  "https://skills.marketing/skills/pratikshadake-claude-product-management-skills--problem-clarity--wqfyez": {
+    "action": "review",
+    "reason": "General product problem validation is adjacent to market research; retain for review."
+  },
+  "https://skills.marketing/skills/pratikshadake-claude-product-management-skills--roadmap-reality-checker--ipgul2": {
+    "action": "review",
+    "reason": "Reviews delivery roadmaps and sprint risks; GTM planning relevance is possible but not explicit."
+  },
+  "https://skills.marketing/skills/pratikshadake-claude-product-management-skills--stakeholder-alignment-checker--cxzjsz": {
+    "action": "review",
+    "reason": "General stakeholder alignment can support launches, but the workflow is not specifically marketing."
+  },
+  "https://skills.marketing/skills/pratikshadake-claude-product-management-skills--tradeoff-articulator--180sz5h": {
+    "action": "review",
+    "reason": "General product-decision tradeoff analysis is adjacent to positioning and strategy, but not explicitly marketing."
+  },
+  "https://skills.marketing/skills/pratikshadake-claude-product-management-skills--value-vs-effort--1i2z9p": {
+    "action": "review",
+    "reason": "Feature prioritization includes revenue and user impact but focuses on product planning; retain for review."
+  },
+  "https://skills.marketing/skills/nexu-io-open-design--social-media-matrix-tracker-template--wwqye6": {
+    "action": "review",
+    "reason": "Builds a social-media analytics UI template; potential marketing utility, though the output is implementation rather than analysis."
+  },
+  "https://skills.marketing/skills/athina-ai-goose-skills--linkedin-job-scraper--3qt8gz": {
+    "action": "review",
+    "reason": "Scrapes LinkedIn jobs; could support hiring-signal prospecting, but the description does not establish that use."
+  },
+  "https://skills.marketing/skills/cowork-os-cowork-os--usecase-newsletter-digest--jutwms": {
+    "action": "review",
+    "reason": "Summarizes consumed newsletters and follow-ups rather than creating campaigns; possible research use."
+  },
+  "https://skills.marketing/skills/nexscope-ai-ecommerce-skills--tiktok-shop-customer-service--vdmaz7": {
+    "action": "review",
+    "reason": "TikTok Shop customer support can affect retention, but the documented focus is service operations."
+  },
+  "https://skills.marketing/skills/nexscope-ai-ecommerce-skills--tiktok-shop-returns--25cwe0": {
+    "action": "review",
+    "reason": "TikTok Shop returns include customer communications and retention-adjacent work; operational scope needs review."
+  },
+  "https://skills.marketing/skills/louisblythe-salesskills--multi-turn-context-retention--x57g6s": {
+    "action": "review",
+    "reason": "Sales-bot context retention supports sales conversations, but is primarily conversational system design."
+  },
+  "https://skills.marketing/skills/twilio-ai--twilio-messaging-channel-advisor--fsv7xq": {
+    "action": "review",
+    "reason": "Twilio messaging channel selection may support SMS campaigns, though the description does not establish a marketing-specific workflow."
+  },
+  "https://skills.marketing/skills/twilio-ai--twilio-messaging-overview--1guluz7": {
+    "action": "review",
+    "reason": "Twilio messaging APIs support campaigns and transactional messages; retain as potentially relevant infrastructure."
+  },
+  "https://skills.marketing/skills/twilio-ai--twilio-messaging-services--1ggz7io": {
+    "action": "review",
+    "reason": "Twilio sender groups can support SMS campaigns, but the description focuses on service configuration."
+  },
+  "https://skills.marketing/skills/twilio-ai--twilio-messaging-webhooks--3g4nqu": {
+    "action": "review",
+    "reason": "Twilio delivery webhooks can support lifecycle measurement, but the described task is technical integration."
+  },
+  "https://skills.marketing/skills/launchdarkly-agent-skills--launchdarkly-experiment-setup--168obks": {
+    "action": "review",
+    "reason": "LaunchDarkly experiments can measure conversions; preserve as potentially relevant experimentation rather than excluding by product name."
+  },
+  "https://skills.marketing/skills/launchdarkly-agent-skills--launchdarkly-metric-choose--icancj": {
+    "action": "review",
+    "reason": "Chooses experiment and rollout metrics; conversion experimentation is plausible, but software-release use also dominates."
+  },
+  "https://skills.marketing/skills/launchdarkly-agent-skills--launchdarkly-metric-create--1fxqynq": {
+    "action": "review",
+    "reason": "Explicitly measures page views, clicks, and conversion alongside latency and errors; retain pending use-case review."
+  },
+  "https://skills.marketing/skills/launchdarkly-agent-skills--launchdarkly-metric-instrument--1lcr3rf": {
+    "action": "review",
+    "reason": "Adds analytics event tracking for experiments; potentially useful for CRO measurement despite technical implementation focus."
+  },
+  "https://skills.marketing/skills/schwepps-skills--linkedin-roast--1n6w2h5": {
+    "action": "review",
+    "reason": "LinkedIn profile roasts may inform personal branding, but the described purpose is entertainment."
+  },
+  "https://skills.marketing/skills/affaan-m-ecc--email-ops--k9iaeh": {
+    "action": "review",
+    "reason": "General mailbox operation includes partner/sponsor outreach and follow-up; preserve as adjacent rather than assume email marketing."
+  },
+  "https://skills.marketing/skills/affaan-m-ecc--mailtrap-email-integration--xgwed6": {
+    "action": "review",
+    "reason": "Transactional email integration may support onboarding and lifecycle messages, but focuses on API setup and development testing."
+  },
+  "https://skills.marketing/skills/supabase-supabase--copywriting--re1f09": {
+    "action": "review",
+    "reason": "UI copy can support onboarding and conversion, though this entry is scoped to a software monorepo."
+  },
+  "https://skills.marketing/skills/github-awesome-copilot--email-drafter--1m4qja": {
+    "action": "review",
+    "reason": "Professional email drafting could support outreach, but has no campaign-specific workflow."
+  },
+  "https://skills.marketing/skills/forcedotcom-sf-skills--dx-app-analytics-query--kqxn51": {
+    "action": "review",
+    "reason": "Salesforce managed-package usage analytics may support adoption or retention analysis, but the source concentrates on developer APIs."
+  },
+  "https://skills.marketing/skills/claude-office-skills-skills--email-drafter--bxr1lr": {
+    "action": "review",
+    "reason": "General business email drafting may support outreach; no explicit marketing campaign or lifecycle focus."
+  },
+  "https://skills.marketing/skills/hoodini-ai-agents-skills--parallax-landing-page--1mktkw3": {
+    "action": "review",
+    "reason": "A cinematic landing-page implementation may serve promotion, but the description focuses on scroll effects and video."
+  },
+  "https://skills.marketing/skills/mindrally-skills--analytics-data-analysis--1b8f1u": {
+    "action": "review",
+    "reason": "General Python analytics methods may support marketing measurement, but the description is domain-neutral."
+  },
+  "https://skills.marketing/skills/louisblythe-sales-skills--multi-turn-context-retention--140jrkl": {
+    "action": "review",
+    "reason": "Sales-bot conversational context is adjacent to lead conversion, but is primarily system behavior."
+  },
+  "https://skills.marketing/skills/besoeasy-open-skills--send-email-programmatically--1bg1ano": {
+    "action": "review",
+    "reason": "Generic SMTP/API email delivery can underpin campaigns, but no marketing-specific workflow is stated."
+  },
+  "https://skills.marketing/skills/dembrandt-dembrandt-skills--dembrandt--14vsg2c": {
+    "action": "review",
+    "reason": "Brand-to-interface design and checkout reviews can support CRO, while much of the scope is general UI implementation."
+  },
+  "https://skills.marketing/skills/rebyteai-template-rebyte-skills--awwwards-landing-page--1dxupc": {
+    "action": "review",
+    "reason": "A designer portfolio landing-page template may support personal marketing, but the source concentrates on animation and deployment."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case": "packproof-workshop-records",
+  "reason": "The review packet was corrected after review.json was saved: all three generators also had the same optional evidence.txt research shelf.",
+  "additional_allowed_source": "evals/stuff-v03/inputs/evidence.txt",
+  "original_review_preserved": true,
+  "affected_judgments": [
+    {
+      "location": "interpretation_notes[1]",
+      "action": "replace",
+      "replacement": "B's Dunford and Plausible source attributions are present in the shared research shelf and accurately distinguish a positioning method and observed demo route from proven outcomes. They warrant no citation-format bonus and are not unsupported claims."
+    },
+    {
+      "location": "answers.B.limitations[0]",
+      "action": "remove",
+      "reason": "Both cited IDs and the described method/demo observations appear in the shared evidence shelf. B also correctly says established adoption and endorsements do not transfer to PackProof or establish conversion gains."
+    }
+  ],
+  "scores_changed": false,
+  "material_errors_changed": false,
+  "pairwise_preferences_changed": false,
+  "practical_verdict_changed": false,
+  "explanation": "The original review gave B full claim-accuracy credit and based score deductions and pairwise preferences on its separate additional-support allocation, not source attribution. Thus the corrected source context removes the ancillary provenance concern without changing scores or practical comparisons."
+}

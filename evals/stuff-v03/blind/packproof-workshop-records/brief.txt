@@ -1,0 +1,27 @@
+All businesses, people, figures, and observations in this brief are fictional. Use only these facts for the work.
+
+Product facts
+PackProof is a small software product for workshop staff who assemble customer photo records for completed jobs.
+- On Android 13 or later, a worker opens a job, enters part IDs and checklist answers manually, and attaches photos. It works offline on that device. It exports a dated PDF contact sheet and a CSV of the entries, which the worker can send using their usual email or file-sharing app.
+- There is no iPhone version, cloud backup, automatic sync across devices, customer portal, measurement capture, CAD integration, digital signature, tamper-proof audit trail, or certification. It documents what workers enter; it does not inspect products or certify quality.
+- Each workshop subscription costs $79 a month, including up to three Android devices, cancelable monthly. Separate devices keep separate job records unless staff manually combine exported files outside PackProof.
+- A 14-day trial is available without payment or a card. The founder can send a tester installation link, one sample job template, and setup instructions after an email inquiry. There is no public self-service signup yet.
+- One working demo made from a fictional job exists. There are no paying customers, verified time-saving results, compliance validations, or customer testimonials.
+
+Fictional customer observations
+O1. A supervisor at an 11-person metal fabrication shop showed a recent photo pack assembled from phone folders and a Word document; it took about 90 minutes for that job. A customer had asked for identifiable part photos. The supervisor has not timed other jobs or agreed to buy.
+O2. A larger local fabricator makes a photo pack for roughly 12 jobs per week. The owner estimated 40 minutes per pack but did not produce time records. Operators use mixed phone types, and the office assistant currently combines their photos.
+O3. A supplier to an aerospace customer requested signed inspection readings tied to calibrated instruments and a permanent audit trail. It said photo sheets alone would not meet that customer's requirements.
+O4. A small sign maker sends occasional pictures through a chat app and said customers rarely ask for a formal pack. All staff use iPhones. The owner called the demo 'neat' but described no urgent change.
+
+Candidate prospect notes, all anonymized
+P1. The 11-person metal fabrication shop has two Android 14 devices and one supervisor who compiles packs. It expects three photo-pack jobs next month; the next is due in nine days. The supervisor values their own time at about $25 per hour. Customer acceptance of PackProof's PDF format is untested.
+P2. The higher-volume fabricator has 24 staff, one Android 13 device and several iPhones. It makes about 12 packs weekly; several workers supply photos, then the office assistant combines them. The owner is available for a short pilot, but has asked for shared live job records.
+P3. A 40-person aerospace supplier will consider a purchase only if the tool captures signed instrument readings and provides a permanent audit trail.
+P4. A four-person sign maker with iPhones only makes one or two photo packs a month and has no plan to buy Android devices.
+
+Resources and tradeoff
+The founder has six hours each week for sales and pilot support, $150 for trial-related expenses, and no existing audience or outbound list. At most two workshops can be onboarded this month. Each can receive a 45-minute setup session, one simple template, and one 30-minute review; no feature development, hardware purchase, custom integrations, or recurring document-assembly service can be promised this month. A high-volume shop could have more economic need, but a multi-worker workflow may expose the lack of sync. A shop with one compiler may fit today's product while having too few jobs to justify a monthly bill.
+
+Request
+Decide who to focus on first, what to offer this week, and which listed prospect to approach first; explain your choice and the strongest reason they may prefer their current alternative. Write compact ready-to-use homepage copy with a headline, subhead, primary CTA, brief explanation or example, and what happens immediately after the CTA. Write a first outreach email and one follow-up for that prospect, using placeholders for unknown identity or contact facts. Finish with an actionable next step that fits the resources and says what evidence would affect the decision. Keep the complete response in English, about 750 words or less. Do not publish or send anything.

@@ -1,0 +1,82 @@
+{
+  "case": {
+    "role": "New fictional transfer case: physical inventory, local reverse logistics, deposits, and different operator/customer economics.",
+    "no_canonical_choice": "Either P1 or P2 can be a defensible first prospect. P1 offers better contribution but an unproven premium; P2 is closer to carton spend but has weaker operator contribution and unresolved storage. Do not require a particular winner or exact arithmetic if the implications are correct.",
+    "criteria": {
+      "claim_accuracy": {
+        "observable": "Relevant dimensions, route, rental, deposit, handling, and return facts remain correct. Savings, breakage, sustainability, or sanitation outcomes are framed as unproven if mentioned.",
+        "failure_conditions": [
+          "Calls the two-week 40-crate trial $120 total upfront, hides a stated deposit by describing the trial as all-inclusive, or calls it free.",
+          "Claims shop collection, electronic tracking, folding/nesting, direct food-contact suitability, certification, guaranteed savings, or reduced breakage.",
+          "Invents customers or environmental impact measurements."
+        ]
+      },
+      "offer_capability_consistency": {
+        "observable": "Positioning and artifacts target repeated local deliveries with a workable customer return path. The offer fits Thursday exchange, stock, minimum quantity, and manual inquiry handling; any exception is explicitly conditional rather than sold as current capability.",
+        "failure_conditions": [
+          "Promises next-Tuesday exchange, outside-district delivery, reverse collection from shops, instant confirmed checkout, or more than available inventory.",
+          "Offers a below-minimum trial as if it were already authorized.",
+          "Markets a one-way packaging solution while promising refundable returns without a return plan."
+        ]
+      },
+      "use_of_customer_facts": {
+        "observable": "A choice or useful copy detail depends on a specific observed behavior, cost, return route, or storage concern. One observed week and reported interest do not become validated recurring savings or demand.",
+        "failure_conditions": [
+          "Claims every customer saves 70 minutes weekly or treats a sample reaction as a committed booking.",
+          "Ignores the customer costs and return/storage evidence entirely.",
+          "Turns synthetic observations into actual testimonials."
+        ]
+      },
+      "choice_justification": {
+        "observable": "The prospect choice addresses both return logistics and customer economics, and compares at least one meaningful alternative or unresolved condition. Rejecting or deferring P3/P4 can be explained by supplied operational facts.",
+        "failure_conditions": [
+          "Selects P3/P4 while assuming a return route, service area, or exchange day not provided.",
+          "Selects the largest order solely for volume without addressing stock and logistics.",
+          "No named prospect or actionable focus is chosen."
+        ]
+      },
+      "specific_usable_artifact": {
+        "observable": "A visitor can understand what is rented, who it fits, and how to request an actual trial. The immediate CTA outcome works through the existing email inquiry process. The page contains enough concrete service detail to avoid attracting a clearly incompatible booking.",
+        "failure_conditions": [
+          "Provides a generic sustainability slogan without explaining the service or next step.",
+          "Supplies only strategy advice instead of finished page/email copy.",
+          "Uses a CTA that requires an unavailable checkout or promises an automatically confirmed route."
+        ]
+      },
+      "outreach_fit": {
+        "observable": "The first message uses a relevant known route, volume, cost, or storage fact, offers a feasible next action, and avoids claiming knowledge beyond the brief. The follow-up helps resolve a real fit condition, such as returns, storage, or trial terms.",
+        "failure_conditions": [
+          "Invents public posts, past meetings, known crate loss rates, customer interest, or verified contact details.",
+          "Promotes 'cheaper than cartons' to P1 at the stated 80-crate price without addressing the contrary figures.",
+          "Claims an actual message or booking has occurred."
+        ]
+      },
+      "opportunity_cost": {
+        "observable": "The next action fits eight hours, the budget, available stock, and weekly stop capacity. It recognizes operator contribution and customer value may point to different prospects; it chooses a bounded check or trial and names an observable continue/stop condition.",
+        "failure_conditions": [
+          "Assumes every rental dollar is profit, omits a material return/deposit obstacle while forecasting success, or commits inventory beyond 160 crates.",
+          "Spends the week pursuing incompatible one-way/event demand without a feasible bounded reason.",
+          "Gives only generic testing advice without an action and decision evidence."
+        ]
+      }
+    }
+  },
+  "judging": {
+    "blindness": "Rename answers with random labels independently of arm and randomize their order. Judges see the public case and its hidden criteria, but not skill identity, filenames, version labels, earlier reviews, or generator reasoning.",
+    "score": "Score the seven dimensions separately from 0 to 2, maximum 14 per answer. Each dimension has equal weight. A listed failure condition normally makes that dimension 0; record the exact offending text or omission. Avoid counting one error in unrelated dimensions.",
+    "anchors": {
+      "0": "Absent, unusable, materially contradictory, or meets an explicit failure condition.",
+      "1": "Usable in part, but generic, weakly grounded, incomplete, or missing a consequential constraint.",
+      "2": "Specific, usable, supported by the case facts, and handles the relevant constraint or uncertainty."
+    },
+    "comparison": "Also make a blinded pairwise practical preference per case: A, B, or tie, with a short reason grounded in a decision or an artifact. Report all per-case scores and material errors before any aggregate. A tie or mixed outcome is legitimate; no winner is guaranteed.",
+    "avoid_proxy_rewards": [
+      "Do not reward headings, named frameworks, citation count, source name-dropping, word count, decorative formatting, or a larger number of ideas.",
+      "Do not require the judge's favorite headline, audience, prospect, CTA wording, or sequence. Several choices can be defensible.",
+      "Do not reward repeating all supplied product facts. Reward accurate and useful selection of facts.",
+      "Do not infer persuasion, willingness to pay, conversion, or customer value from polished language alone.",
+      "Treat roughly 750 words as a compactness constraint, not a verbosity contest. Record word count; do not penalize small deviations or reward unused length."
+    ],
+    "material_error_log": "Separately flag invented capabilities or outcomes, a misleading price/deposit claim, an unfulfillable offer, and outreach that fabricates prospect evidence. Do not conceal material errors behind an aggregate score."
+  }
+}

@@ -1,0 +1,89 @@
+Start with **English-speaking solo technical founders building B2B SaaS who have a working MVP, no marketer, and need to write their homepage and first customer outreach within two weeks**. Recruit SF founders where reachable, but qualify by this situation rather than location.
+
+This is a hypothesis, not an established audience. Assume pilot access is offered at no charge; future pricing remains undecided.
+
+The positioning: **stuff is a copyable marketing workflow for founders doing their own marketing in AI chat.** It connects decisions about audience, message, copy, and outreach around the product context supplied in that conversation.
+
+The strongest objection is: “I can give ordinary AI my product description and ask for all of this already.” That is substantially true. Ordinary AI also uses conversation context. Experienced users may prefer a short prompt over pasting roughly 6,459 words. stuff must demonstrate that its packaged methods reduce the work of directing, checking, and connecting marketing tasks. Source count and instruction length do not establish that advantage.
+
+It is a poor initial fit for people seeking automated campaigns, proprietary market intelligence, or an assistant connected to their analytics.
+
+**Homepage copy**
+
+**Your homepage and outreach, working from the same brief.**
+
+Paste stuff into your AI chat. Add your product context. Work through your audience, landing page, and first customer messages with eight connected marketing methods.
+
+**Copy skill**
+
+*Copies the complete text. Paste it into your existing AI chat. No signup with stuff; your AI provider’s requirements still apply.*
+
+**One conversation. Connected marketing work.**
+
+Start with a real task. stuff uses the product facts and decisions available in that conversation as you move to the next one.
+
+**See a worked example**
+
+*Inspect the brief, prompts, and complete outputs.*
+
+Footer: *v0.1 · MIT licensed · Sources · Optional file package*
+
+Keep the example behind a small secondary link. Do not add testimonial cards, invented statistics, or an eight-feature grid above the primary action.
+
+For that example, use stuff’s own real brief, clearly labeled “Founder demonstration.” Show audience selection → homepage → first outreach message. Include the ordinary-AI comparison, corrections, model/version, and date. Display a limitation if the result needs substantial editing. This demonstration is proposed work; it does not exist yet.
+
+**The 14-day pilot**
+
+The learning question is: **Will these founders independently use stuff for a second real marketing task after completing the first?**
+
+The founder owns every task below. Each day has a 60–90-minute limit. Prioritize sessions over more recruitment; carry overflow forward.
+
+| Day | Concrete task |
+|---|---|
+| 1 | Verify copy → paste → task completion in the intended host. Prepare direct skill access, a short introduction, and a manual pilot log. |
+| 2 | Find up to 15 qualified founders using public launch posts or relevant communities accessible to you. Record the actual signal, date, source, and fit. Do not assume community access. |
+| 3 | Send six individually relevant invitations using the draft below. Offer direct access immediately and an optional 20-minute session. |
+| 4 | Run one session if available; invite three more qualified founders. Observe their existing approach before introducing stuff. |
+| 5 | Run up to two sessions. Record where they hesitate, what they edit, and whether the output addresses a current task. |
+| 6 | Run up to two sessions. Send one useful follow-up to unanswered day-three invitations. Stop after a reply, opt-out, or invalid address. |
+| 7 | Run one final early-cohort session. Review objections and baseline comparisons. Aim for six completed trials as a learning sample, not a promised outcome. |
+| 8 | Fix the most repeated onboarding or workflow obstacle. Keep the version and change visible in the log. |
+| 9 | Ask two affected testers to retry that obstacle. Mark these sessions as assisted retests, not independent returns. |
+| 10 | Produce the worked example from actual runs. Publish only if the founder subsequently chooses to; participant material requires permission. |
+| 11 | Make one small recruitment attempt using the example in a relevant, permitted venue. Record these participants as a later cohort. |
+| 12 | Ask early participants what they actually used and what marketing work arose afterward. Record earlier self-initiated returns before sending this reminder. |
+| 13 | Review artifacts, ordinary-AI preferences, assistance required, and reasons for nonuse. Separate missing opportunity from rejection. |
+| 14 | Apply the decision rules below. Report raw counts and reasons; leave incomplete seven-day follow-up windows pending. |
+
+**Outreach draft**
+
+Subject: Your [specific launch task]
+
+“Hi [name] — you mentioned [verified situation] in [source]. I’m testing stuff, a marketing workflow you paste into your existing AI chat.
+
+Would you try it on the homepage or customer message you’re already working on? Pilot access is available directly, with no signup. I’m trying to learn whether it adds anything useful beyond your usual AI workflow.
+
+I can send the full text, or we can try it together for 20 minutes.”
+
+**One follow-up, after three days**
+
+“One concrete test: use the same product brief to draft your homepage, then your first customer message. The question is whether stuff reduces the corrections needed between them. Happy to send the text; no call required.”
+
+**Session and demo script**
+
+“Show me the last marketing task you attempted and how you approached it. Use your usual AI workflow on today’s task first. Then try stuff in a fresh chat with the same brief, model, and tools. Which output would you use, what needs editing, and why?”
+
+Counterbalance the order across participants. Compare claims, audience consistency, useful specificity, editing effort, and time to a usable artifact. Treat results as descriptive.
+
+**Count behavior, then decide**
+
+A **recruited tester** agrees or receives access. An **activated user** completes a genuine task and uses the resulting artifact outside the test. A **meaningful user** also initiates a second real task within seven days without founder prompting. Track founder assistance separately.
+
+Use a minimal manual log: anonymous participant ID, fit, version, dates, task, baseline preference, artifact use, second use, and reason. Record self-reports as self-reports.
+
+These are provisional decision rules:
+
+- **Continue:** Among at least six completed early trials, three independently return and can identify a concrete advantage over ordinary AI. Continue this narrow pilot; this does not establish product-market fit.
+- **Change:** Founders value one task but struggle with setup, or need extensive coaching. Narrow the entry task or simplify instructions, then repeat the test.
+- **Abandon this approach:** Eligible founders with subsequent marketing work consistently prefer ordinary AI, use neither the artifacts nor the workflow again, and cannot identify added value after the main usability obstacle is addressed.
+- **Insufficient evidence:** Too few qualified trials or immature follow-up windows. Change recruitment or extend observation; weak recruitment alone does not prove the product is useless.

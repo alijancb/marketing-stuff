@@ -1,0 +1,17 @@
+{
+  "stuff-development": {
+    "A": "old_v02",
+    "B": "ordinary_ai",
+    "C": "new_v03"
+  },
+  "crateround-local-crates": {
+    "A": "ordinary_ai",
+    "B": "new_v03",
+    "C": "old_v02"
+  },
+  "packproof-workshop-records": {
+    "A": "ordinary_ai",
+    "B": "old_v02",
+    "C": "new_v03"
+  }
+}

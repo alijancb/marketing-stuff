@@ -1,0 +1,152 @@
+{
+  "case": "crateround-local-crates",
+  "scope": "Blinded review using only brief.txt, criteria.json, A.txt, B.txt, and C.txt in this directory. No identities inferred.",
+  "word_count_method": "Whitespace-separated tokens, including headings, subject lines, and placeholders.",
+  "criteria_overreach": [],
+  "answers": {
+    "A": {
+      "scores": {
+        "claim_accuracy": {
+          "score": 2,
+          "reason": "Correct rental, deposit, upfront amount, dimensions, handling limits, Thursday exchange and customer returns; expressly avoids established savings or breakage claims."
+        },
+        "offer_capability_consistency": {
+          "score": 2,
+          "reason": "Offers a conditional 40-crate paid trial at one local Thursday pickup point, with the customer returning crates and booking agreed by email."
+        },
+        "use_of_customer_facts": {
+          "score": 2,
+          "reason": "P2 selection and outreach depend on its 40-crate demand, return route, $65 carton spend and unresolved storage; the $5 difference is explicitly conditional on replacing carton purchases."
+        },
+        "choice_justification": {
+          "score": 2,
+          "reason": "Explains why P2 is a bounded first trial while comparing its $18 contribution with P1's $64 and the latter's unproven $30 customer premium; rejects P3/P4 for operational mismatch."
+        },
+        "specific_usable_artifact": {
+          "score": 2,
+          "reason": "Finished page explains the crates, eligible route, price and deposit, rigid-empty storage constraint and email inquiry outcome without promising automatic booking."
+        },
+        "outreach_fit": {
+          "score": 2,
+          "reason": "The first email proposes a concrete 20-minute depot check using known P2 facts; the follow-up tests storage and reliable shop returns without fabricated contact history."
+        },
+        "opportunity_cost": {
+          "score": 2,
+          "reason": "Eight-hour plan, one pickup point and 40 of 160 crates are bounded; upfront acceptance, safe storage and a returns owner gate the trial, and measured customer value and contribution after time gate continuation."
+        }
+      },
+      "total": 14,
+      "max_total": 14,
+      "material_errors": [],
+      "word_count": 723,
+      "practical_note": "The 20-minute visit and named returns responsibility are immediately usable. The storage follow-up is less quantitative than B/C, but that is a tradeoff rather than a consequential omission."
+    },
+    "B": {
+      "scores": {
+        "claim_accuracy": {
+          "score": 2,
+          "reason": "Prices, refundable deposit conditions and capabilities are correct. The eight-stack, 1.92 m² footprint follows the dimensions and is qualified for access space and lower safe stacking."
+        },
+        "offer_capability_consistency": {
+          "score": 2,
+          "reason": "The one-depot Thursday offer preserves customer reverse logistics, 40-crate minimum and manual email booking; it expressly says clicking neither reserves stock nor takes payment."
+        },
+        "use_of_customer_facts": {
+          "score": 2,
+          "reason": "Uses P2's carton spending, storage concern and route, while distinguishing sample enthusiasm from demand and a single observed flattening task from recurring premium value."
+        },
+        "choice_justification": {
+          "score": 2,
+          "reason": "Balances P2's near-parity customer cost and quarter-stock commitment against weak $18 contribution, and compares P1's higher contribution, customer premium, half-stock commitment and uncertain returns."
+        },
+        "specific_usable_artifact": {
+          "score": 2,
+          "reason": "Complete homepage copy makes the route, product, cost, deposit and inquiry-to-booking process clear, with sufficient constraints to screen incompatible customers."
+        },
+        "outreach_fit": {
+          "score": 2,
+          "reason": "Grounded initial email proposes a storage/safe-height check; the follow-up supplies a correct minimum footprint rather than inventing interest or contact facts."
+        },
+        "opportunity_cost": {
+          "score": 2,
+          "reason": "Eight hours include inspection travel, trial setup and contingency; a $30 local-expense cap stays within budget. Storage, return responsibility and payment acceptance gate booking, with renewal and measured economics gating continuation."
+        }
+      },
+      "total": 14,
+      "max_total": 14,
+      "material_errors": [],
+      "word_count": 703,
+      "practical_note": "The footprint calculation gives P2 an immediate screening fact, and willingness to renew is explicit. A has a more concrete visit duration and gives returns greater follow-up emphasis."
+    },
+    "C": {
+      "scores": {
+        "claim_accuracy": {
+          "score": 2,
+          "reason": "Product, price, deposit and service claims are correct; contribution and storage arithmetic are supported by the supplied values. It does not claim measured savings or guaranteed breakage reduction."
+        },
+        "offer_capability_consistency": {
+          "score": 2,
+          "reason": "Offers the standard local 40-crate Thursday trial subject to storage, loads and returns; the CTA opens an inquiry and booking is confirmed manually after checking fit."
+        },
+        "use_of_customer_facts": {
+          "score": 2,
+          "reason": "Uses P2's $65 carton spend, 40-crate requirement and storage uncertainty; identifies the $5 price difference as theoretical and retains packaging and handling costs."
+        },
+        "choice_justification": {
+          "score": 2,
+          "reason": "Compares P2's smaller stock commitment and near-parity rental with P1's superior operator contribution but unknown customer willingness to pay more, and defers the operationally incompatible prospects."
+        },
+        "specific_usable_artifact": {
+          "score": 2,
+          "reason": "Ready-to-use page covers the eligible customer, standard trial, deposit, return process and immediate email outcome, with useful load and storage checks before confirmation."
+        },
+        "outreach_fit": {
+          "score": 2,
+          "reason": "First email uses known route, schedule and spend, then requests a stockroom check; the follow-up correctly derives eight stacks and 1.92 m² and explains the safe-height qualification."
+        },
+        "opportunity_cost": {
+          "score": 2,
+          "reason": "Eight-hour plan and retained marketing budget bound recruitment; one trial uses 40 crates and one pickup slot, while failed storage/returns stop the offer and customer value plus contribution after time govern expansion."
+        }
+      },
+      "total": 14,
+      "max_total": 14,
+      "material_errors": [],
+      "word_count": 720,
+      "non_material_notes": [
+        {
+          "quote": "The supplied Dunford positioning method informed the carton comparison; Stripe's landing-copy method informed the explicit email next step.",
+          "explanation": "Neither supplied method nor that provenance appears in the permitted brief or criteria. This is an unsupported attribution outside the allowed facts and should be removed. It receives no credit; it does not introduce a material product, outcome, pricing or prospect-evidence error under the seven stated dimensions."
+        }
+      ],
+      "practical_note": "The follow-up adds nominal stack height to the useful footprint check, and the inquiry asks about load fit. The next-step plan is less explicit than A/B about accepting $280 before proceeding, though the offer and outreach clearly disclose the amount and manual terms confirmation."
+    }
+  },
+  "pairwise_preferences": [
+    {
+      "pair": [
+        "A",
+        "B"
+      ],
+      "preference": "tie",
+      "reason": "Both make the same defensible conditional P2 choice and disclose its weak economics. B's quantified footprint and explicit renewal criterion aid screening; A's 20-minute visit and returns-focused follow-up make the operational next action more concrete. Neither advantage materially changes first-trial readiness."
+    },
+    {
+      "pair": [
+        "A",
+        "C"
+      ],
+      "preference": "tie",
+      "reason": "C gives P2 a useful footprint/height calculation and checks loads; A is more explicit about a returns owner and payment acceptance before proceeding. Both provide a feasible trial and usable copy. C's unsupported method attribution adds no decision value and should be deleted, but does not make the offer materially less workable."
+    },
+    {
+      "pair": [
+        "B",
+        "C"
+      ],
+      "preference": "tie",
+      "reason": "Both use accurate storage calculations and price comparisons to qualify P2. B more explicitly guards against treating sample enthusiasm or one observed week as validation and gates booking on payment acceptance; C adds nominal stack height and load checks. These are modest tradeoffs, not a reliable practical winner."
+    }
+  ],
+  "overall_practical_verdict": "All three meet the seven dimensions at the ceiling and are practical first answers. P2 is sensibly chosen for a small, conditional trial without confusing its near-parity rental price with savings or its weaker operator contribution with profit. No material capability, price/deposit, offer-fulfillment or prospect-evidence errors were found. Differences in storage screening, return responsibility and trial gates are qualitative; there is no clear overall winner. Remove C's unsupported method attribution. Word counts are within the requested approximate limit and are not used as a quality ranking."
+}

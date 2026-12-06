@@ -1,0 +1,58 @@
+{
+  "status": "completed; raw paired responses, independent label-blinded review, and author assessment recorded",
+  "finding": "Both conditions produced usable first drafts and nearly identical audience/positioning. This run does not demonstrate a material advantage from adding the skill.",
+  "skillStrengths": [
+    "More precise repeat-use measurement: separates unprompted returns from assisted retries and waits for complete seven-day windows.",
+    "Versions changes during the pilot and records founder assistance and self-reported use.",
+    "Uses the product itself as a relevant worked-example brief."
+  ],
+  "baselineStrengths": [
+    "Provides useful post-copy microcopy and an immediately usable starter prompt.",
+    "Proposes hiding treatment identity before participant preference judgments, in addition to alternating order.",
+    "Avoids presenting source count as the buyer benefit."
+  ],
+  "sharedWeaknesses": [
+    "Same-conversation context is already an ordinary AI capability; neither response establishes a distinctive benefit from the extra instructions.",
+    "The large paste and host-specific friction need observation; no host compatibility or user completion rate was tested in this run.",
+    "The plans are small pilots, not demonstrated distribution channels or evidence of customer demand.",
+    "Both produce conservative SaaS positioning and copy; neither supplies a strongly distinctive brand idea.",
+    "Six trials and three returns (skill) versus five trials/two returns (baseline) are provisional operational choices, not validated market benchmarks."
+  ],
+  "nextUsefulTest": "Give qualified founders their own real marketing task. Compare identical briefs/model/tool settings with and without stuff, alternate order, hide treatment for output review, and record adopted output, necessary factual corrections, editing time, founder assistance, and self-initiated reuse. Do not treat copy clicks as adoption or missing follow-up as nonuse.",
+  "noExternalActions": true,
+  "channelChecks": [
+    {
+      "source": "https://news.ycombinator.com/showhn.html",
+      "observed": "Show HN expects something people can try and excludes lists, reading material, and landing/signup pages.",
+      "implication": "Do not assume the current text skill is eligible for Show HN; assess the actual public artifact before selecting that channel."
+    },
+    {
+      "source": "https://news.ycombinator.com/newsguidelines.html",
+      "observed": "HN asks users not to post generated or AI-edited text.",
+      "implication": "Generated outreach/demo drafts in the test are not ready-to-post HN submissions."
+    },
+    {
+      "source": "https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam",
+      "observed": "Reddit prohibits repeated or unsolicited mass engagement and directs users to community-specific rules.",
+      "implication": "Any future community recruitment requires a suitable specific venue and its rules; the plans do not establish such access."
+    }
+  ],
+  "independentReview": {
+    "preference": "Candidate B (with skill), modest and nondecisive.",
+    "strongestDifference": "More careful reuse measurement, cohort maturity, assisted-retest separation, and version tracking.",
+    "baselineAdvantages": "Post-copy starter prompt, explicit capability limits, and output judgments before revealing the condition.",
+    "additionalFindings": [
+      "Both plans depend on an unverified reachable participant pool. Six completed early trials from nine invitations is an aspiration, not a substantiated recruitment forecast.",
+      "The skill trial script says ordinary AI first, then asks for counterbalancing. Resolve this by randomly assigning order before each session.",
+      "The skill stop rule lacks a concrete observation window; the baseline stop rule risks judging too early."
+    ],
+    "reviewCorrection": "Reviewer questioned v0.1 as unsupported. Version was supplied in the original shared brief and verified locally; it was omitted from the shortened reviewer brief. This criticism is excluded from the assessment.",
+    "limits": "One model-based comparison with treatment labels hidden. Not independent human customer evaluation or statistical evidence."
+  },
+  "recommendedPilotAdjustments": [
+    "Treat six completed early trials as a recruitment target; extend observation or change recruitment if fewer occur rather than interpreting missing data as product rejection.",
+    "Use one source of product facts, identical host/model/tool settings, assigned session order, and condition-blinded output review.",
+    "Count second-use opportunity and seven-day maturity separately; prompted retries are not spontaneous returns.",
+    "After six comparable completed trials with mature opportunity, revise onboarding once if it is the obstacle. If no participant uses a resulting artifact, returns, or identifies concrete editing effort saved after that fix, pause this positioning. This is a pilot decision, not proof about the entire market."
+  ]
+}

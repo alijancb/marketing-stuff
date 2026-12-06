@@ -1,0 +1,53 @@
+Focus first on solo B2B founders who already use AI, have a working product approaching launch, and need their homepage and first emails to address the same buyer. Approach P1 first: the beta deadline, conflicting drafts, and willingness to spend 20 minutes make this the clearest job to test. This is a hypothesis from fictional notes, not an established market.
+
+Offer a no-payment, 20-minute pilot using public product facts and the paste edition: ten minutes operating it independently, then ten minutes reviewing what happened. Aim for a revised homepage opening and first email. Record founder assistance separately. Start with P1; reserve capacity for at most two additional participants, with total live help capped at 90 minutes.
+
+Their strongest alternative is one clearer instruction to their existing AI, followed by manual edits. Ordinary AI already uses conversation context; stuff has no demonstrated quality or time advantage. Its connected positioning-to-copy workflow must earn the extra setup effort. P2 is a secondary comparison candidate, but satisfaction with current prompting weakens urgency. P3 wants a service; P4 needs execution and persistent context that stuff does not supply. O1’s single 25-minute repair does not establish recurring demand.
+
+Homepage draft:
+
+**Give your homepage and first emails the same buyer.**
+
+stuff is a marketing skill you paste into your existing AI chat. Bring your product facts and drafts, then work through positioning, homepage copy, and outreach in one connected workflow.
+
+**[Copy skill]**
+
+Pilot access requires no payment, signup, or download. Your AI provider’s access requirements and charges still apply.
+
+Start with one pair of drafts. Establish the buyer, problem, and supported promise; then ask for revisions to both. Review the results before using them. stuff adapts MIT-licensed marketing methods and includes source-backed examples. It drafts work; it does not send messages or run campaigns.
+
+Immediately after clicking: “Skill copied. Paste it into your AI chat, then add your product facts and drafts.” Show this starter beside the confirmation:
+
+“My product is [facts]. Here are my homepage and first email: [drafts]. Identify any audience mismatch. Help me choose one buyer, then revise both around the same supported promise. Flag assumptions.”
+
+Initial email draft — recipient: [verified name and address]
+
+Subject: A homepage/email check before your beta
+
+Hi [Name],
+
+If you’re still preparing [Product]’s beta, are your page and first emails speaking to the same buyer?
+
+I’m developing stuff, instructions you paste into your existing AI chat to work through positioning and both drafts together. I’d like to test whether it adds anything beyond your usual prompting.
+
+Would you try it in one 20-minute feedback session, using only public product facts? There’s no payment or installation. You’d operate it first, then we’d compare the drafts and discuss what you would actually keep.
+
+[Founder name]
+
+Follow-up draft — three business days later, only without a reply:
+
+Subject: A small check for the two drafts
+
+Hi [Name],
+
+One check you can use immediately: underline who each draft addresses, the problem it names, and the promise it makes. Do the two versions agree?
+
+That’s the pair we’d examine in the stuff pilot. If your usual AI already resolves it easily, that’s useful feedback too. Would the 20-minute trial be useful before your beta?
+
+[Founder name]
+
+Stop this sequence after any reply, opt-out, or invalid address.
+
+The supplied Clerk card (`research-homepage-clerk-2026-12-06`) informed the task-specific copy confirmation and starter. Its established authentication product differs substantially; the transferable observation is a concrete next action, not proven conversion performance. The supplied Zapier card (`research-acquisition-zapier-specific-pain-interview`) informed the conditional opening: confirm that the need still exists. Its custom implementation and single reported sale do not validate this skill’s offer.
+
+Next, prepare the pilot worksheet and clipboard flow in 60 minutes, keeping everything unsent and unpublished. Proposed six-hour allocation: preparation 60 minutes, future prospect verification/recruitment 90, up to three pilots 60, comparison 90, decision 60. Recruitment remains contingent on later authorization and verified contact facts. Compare the same facts with P1’s usual prompting; track edits, factual errors, assistance, and whether they retain either output. Ask about unassisted reuse after seven days. Retention and reuse would justify another small test; equal results or usefulness only with founder rewriting would weaken this offer. Report participants retaining output over participants completing the trial; tiny counts cannot establish superiority or demand.

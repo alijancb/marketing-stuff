@@ -1,0 +1,14 @@
+{
+  "overflow": 0,
+  "results": "70 skills found",
+  "url": "http://127.0.0.1:4321/?q=email&category=email-lifecycle",
+  "smallControls": [],
+  "errors": [],
+  "conditions": {
+    "width": 390,
+    "touch": true,
+    "cacheDisabled": true,
+    "latencyMs": 2000,
+    "downloadBytesPerSecond": 50000
+  }
+}

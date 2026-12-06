@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "path": "evals/stuff-v03/v02-skill.txt",
+  "sha256": "128ebdf89e1835b7ec07f3b2c2152059efd4c323577d2ea6b9420a4ced073ac4",
+  "words": 9139,
+  "purpose": "Frozen previous paste edition before v0.3 edits",
+  "v03": {
+    "path": "evals/stuff-v03/v03-skill.txt",
+    "sha256": "20ade300d9ae9f9f479be59cbfd127996eddd4e52c73089071a17b6301d905af",
+    "words": 9955,
+    "frozenBeforeGeneration": true
+  }
+}

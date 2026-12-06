@@ -1,0 +1,50 @@
+Focus first on solo B2B founders who already use an AI chat, have a working product and an imminent launch, and have a concrete mismatch between their homepage and outreach. Approach P1 first: the data-export checker founder has that exact task, existing drafts, and a stated willingness to spend 20 minutes using public facts. Those conditions make a small trial feasible; they do not establish demand or willingness to pay.
+
+The strongest alternative is their current AI chat with a better instruction: “Use this buyer and positioning consistently across both drafts.” Ordinary AI already uses conversation context. stuff must earn its place through its connected positioning-to-homepage-to-outreach workflow and useful examples, not claims of special memory or a better model. O1’s 25-minute repair is one fictional observation, not a recurring time-saving claim.
+
+Offer one no-payment, 20-minute paste-edition pilot this week, producing a buyer decision, revised homepage opening, and first email. Let P1 operate the chat before providing help, and record every intervention. P2 is a possible later comparison with a satisfied ordinary-AI user, but its lack of a messaging complaint makes it a weaker first recruit. P3 wants a delivered service; P4 requires account access, campaign execution, and persistent context that stuff does not provide.
+
+The proposed homepage copy:
+
+**Headline:** Draft your homepage and first email from the same positioning.
+
+**Subhead:** Launching a B2B product? stuff gives your existing AI chat a connected workflow for choosing a buyer, explaining your product, and carrying that message into your page and outreach.
+
+**Primary CTA:** Copy skill
+
+**Brief explanation:** Paste the instructions into your AI chat, add your product facts and current drafts, then work through positioning → homepage → first email. stuff adapts 30 MIT source skills across eight marketing areas and includes selected, source-backed examples to inspect and adapt.
+
+**Example request:** “My homepage speaks to developers, but my email speaks to operations managers. Here are my product facts and drafts. Help me choose a primary buyer, explain the tradeoff, and revise both around that choice.”
+
+**Immediately after the CTA:** The paste-edition instructions copy to the clipboard. Show: “Copied. Paste into your AI chat, then add what your product does, who might buy it, and the drafts you want to work on.” No signup or download is required.
+
+**Small print:** An unpublished, MIT-licensed marketing skill. Your AI provider’s access, costs, and tools apply. The paste edition includes a selected research shelf; the optional file package supports local search of the larger corpus in compatible hosts. stuff drafts marketing work; it does not send messages or run campaigns.
+
+The first email, held as a draft until identity, contact details, and current circumstances are verified:
+
+**To:** [verified P1 email]
+**Subject:** One buyer for [Product]’s page and first emails?
+
+Hi [First name],
+
+Are you still preparing [Product] for its public beta, and is choosing the buyer for your page and first emails still an open question?
+
+I’m testing stuff, a marketing workflow you paste into your existing AI chat. Would you try it on those two drafts in a 20-minute feedback session? No payment or installation; we can use public product facts only.
+
+We’d compare it with your usual prompting and see whether there’s anything you’d actually keep. If your current approach already handles this, that’s useful feedback too.
+
+[Your name]
+
+One follow-up, drafted for three business days after an unanswered first email:
+
+**Subject:** Re: One buyer for [Product]’s page and first emails?
+
+Hi [First name],
+
+One follow-up on the 20-minute trial. We’d focus on the buyer choice and the opening of your page and first email. You operate your own chat; I’m there for feedback. If this isn’t a current problem, no need to make time.
+
+[Your name]
+
+Next, prepare the private paste instructions and comparison worksheet; publish and send nothing. Budget the six hours: 60 minutes preparation, 75 minutes future prospect verification and recruitment preparation, at most 90 minutes live help across three people, 75 minutes reviewing drafts and feedback, and 60 minutes deciding what to change. Unused pilot time goes to preparation.
+
+For P1, compare ordinary prompting and stuff using the same public facts, model, and task in separate chats. Record time, buyer consistency, edits, help required, and which output they keep. Voluntary reuse would strengthen the case; parity with ordinary prompting, discarded outputs, or dependence on founder rewriting would weaken it. One assisted success warrants another trial, not a performance claim.

@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CatalogExplorer from '../components/CatalogExplorer';
+import { searchRecords, categories } from '../lib/catalog';
+---
+<BaseLayout title="Marketing skills for your AI agent · alijan.marketing" description="Find skills for research, strategy, content, campaigns, and measurement. Browse original sources and copy supported instructions.">
+  <section class="intro">
+    <h1>Marketing skills for your AI agent</h1>
+    <p>Find skills for research, strategy, content, campaigns, and measurement.</p>
+  </section>
+  <CatalogExplorer skills={searchRecords} categories={categories} client:load />
+  <noscript><p class="noscript-note">Enable JavaScript to search and filter. You can still open skills above or <a href="/browse/1/">browse the complete directory</a>.</p></noscript>
+</BaseLayout>

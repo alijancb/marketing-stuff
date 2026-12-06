@@ -1,0 +1,250 @@
+{
+  "https://skills.marketing/skills/postplusai-postplus-skills--tiktok-research--7ru5kp": {
+    "sourceUrl": "https://github.com/postplusai/postplus-skills/blob/HEAD/skills/20-research/tiktok-research/SKILL.md",
+    "reason": "The listing links only the repository root. Its complete current Git tree contains this tiktok-research SKILL.md path; its current title and frontmatter establish TikTok audience and creative research.",
+    "evidenceUrl": "https://github.com/postplusai/postplus-skills/tree/HEAD/skills/20-research/tiktok-research",
+    "displayTitle": "TikTok research"
+  },
+  "https://skills.marketing/skills/gitroomhq-agent-media--make-ugc--e26xea": {
+    "sourceUrl": "https://github.com/agent-media-ai/agent-media/blob/HEAD/skills/agent-media/SKILL.md",
+    "repoUrl": "https://github.com/agent-media-ai/agent-media",
+    "displayTitle": "Agent Media",
+    "reason": "The linked repository README explicitly announces its move to agent-media-ai/agent-media. Its observed skills/agent-media/SKILL.md includes the make_ugc workflow among a broader media toolbox.",
+    "evidenceUrl": "https://github.com/gitroomhq/agent-media/blob/HEAD/README.md"
+  },
+  "https://skills.marketing/skills/agricidaniel-claude-ads--ads-amazon--3x2ue6": {
+    "sourceUrl": "https://github.com/agricidaniel/claude-ads/blob/HEAD/plugins/paid-ads/skills/ads-amazon/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/agricidaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/README.md"
+  },
+  "https://skills.marketing/skills/agricidaniel-claude-ads--ads-apple--1b5n6nm": {
+    "sourceUrl": "https://github.com/agricidaniel/claude-ads/blob/HEAD/plugins/paid-ads/skills/ads-apple/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/agricidaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/README.md"
+  },
+  "https://skills.marketing/skills/agricidaniel-claude-ads--ads-attribution--1hp0207": {
+    "sourceUrl": "https://github.com/agricidaniel/claude-ads/blob/HEAD/plugins/paid-ads/skills/ads-attribution/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/agricidaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/README.md"
+  },
+  "https://skills.marketing/skills/agricidaniel-claude-ads--ads-audit--86sua9": {
+    "sourceUrl": "https://github.com/agricidaniel/claude-ads/blob/HEAD/plugins/paid-ads/skills/ads-audit/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/agricidaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/README.md"
+  },
+  "https://skills.marketing/skills/agricidaniel-claude-ads--ads-create--o9ctte": {
+    "sourceUrl": "https://github.com/agricidaniel/claude-ads/blob/HEAD/plugins/paid-ads/skills/ads-create/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/agricidaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/README.md"
+  },
+  "https://skills.marketing/skills/agricidaniel-claude-ads--ads-generate--1mbmsyx": {
+    "sourceUrl": "https://github.com/agricidaniel/claude-ads/blob/HEAD/plugins/paid-ads/skills/ads-generate/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/agricidaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/README.md"
+  },
+  "https://skills.marketing/skills/agricidaniel-claude-ads--ads-google--iuiu1p": {
+    "sourceUrl": "https://github.com/agricidaniel/claude-ads/blob/HEAD/plugins/paid-ads/skills/ads-google/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/agricidaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/README.md"
+  },
+  "https://skills.marketing/skills/agricidaniel-claude-ads--ads-landing--z8uts1": {
+    "sourceUrl": "https://github.com/agricidaniel/claude-ads/blob/HEAD/plugins/paid-ads/skills/ads-landing/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/agricidaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/README.md"
+  },
+  "https://skills.marketing/skills/agricidaniel-claude-ads--ads-meta--f9a6az": {
+    "sourceUrl": "https://github.com/agricidaniel/claude-ads/blob/HEAD/plugins/paid-ads/skills/ads-meta/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/agricidaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/README.md"
+  },
+  "https://skills.marketing/skills/agricidaniel-claude-ads--ads-microsoft--1p8lty": {
+    "sourceUrl": "https://github.com/agricidaniel/claude-ads/blob/HEAD/plugins/paid-ads/skills/ads-microsoft/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/agricidaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/README.md"
+  },
+  "https://skills.marketing/skills/agricidaniel-claude-ads--ads-plan--1ytwvrx": {
+    "sourceUrl": "https://github.com/agricidaniel/claude-ads/blob/HEAD/plugins/paid-ads/skills/ads-plan/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/agricidaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/README.md"
+  },
+  "https://skills.marketing/skills/agricidaniel-claude-ads--ads-youtube--y1vmz": {
+    "sourceUrl": "https://github.com/agricidaniel/claude-ads/blob/HEAD/plugins/paid-ads/skills/ads-youtube/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/agricidaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/README.md"
+  },
+  "https://skills.marketing/skills/agricidaniel-claude-ads--ads-competitor--7tl5zc": {
+    "sourceUrl": "https://github.com/agricidaniel/claude-ads/blob/HEAD/plugins/paid-ads/skills/ads-competitor/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/agricidaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/README.md"
+  },
+  "https://skills.marketing/skills/agricidaniel-claude-ads--ads-linkedin--1ys09v8": {
+    "sourceUrl": "https://github.com/agricidaniel/claude-ads/blob/HEAD/plugins/paid-ads/skills/ads-linkedin/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/agricidaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/README.md"
+  },
+  "https://skills.marketing/skills/agricidaniel-claude-ads--ads-tiktok--8pmafo": {
+    "sourceUrl": "https://github.com/agricidaniel/claude-ads/blob/HEAD/plugins/paid-ads/skills/ads-tiktok/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/agricidaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--android-aso--a8uvp6": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/android-aso/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--app-analytics--od2aej": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/app-analytics/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--app-launch--er6wee": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/app-launch/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--app-marketing-context--oc02k1": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/app-marketing-context/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--app-preview-video--1l0nea5": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/app-preview-video/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--app-store-featured--dwz8ov": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/app-store-featured/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--apple-search-ads--toh0jb": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/apple-search-ads/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--crash-analytics--1935nb7": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/crash-analytics/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--creator-ugc-marketing--kygz5o": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/creator-ugc-marketing/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--custom-product-pages--9lu3of": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/custom-product-pages/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--monetization-strategy--i2dwk0": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/monetization-strategy/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--press-and-pr--kitgqv": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/press-and-pr/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--rating-prompt-strategy--ax8q1j": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/rating-prompt-strategy/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--retention-optimization--bo0cmj": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/retention-optimization/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--seasonal-aso--dmxe1r": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/seasonal-aso/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--ua-campaign--a0zsmi": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/ua-campaign/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--web-to-app-funnel--yh0krk": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/web-to-app-funnel/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--category-positioning--13u37i3": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/category-positioning/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--competitor-analysis--slfv62": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/competitor-analysis/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--competitor-tracking--15irpmh": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/competitor-tracking/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--subscription-lifecycle--iilp13": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/subscription-lifecycle/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--aso-audit--1p9tu62": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/aso-audit/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--keyword-research--dafgxw": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/keyword-research/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--metadata-optimization--185not8": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/metadata-optimization/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--screenshot-optimization--1fp8wuv": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/screenshot-optimization/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--localization--1qkjjuu": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/localization/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--review-management--rqha45": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/review-management/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--ab-test-store-listing--jabqt6": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/ab-test-store-listing/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--market-pulse--113vjxv": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/market-pulse/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--market-movers--16fex8c": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/market-movers/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--app-icon-optimization--1vamvdi": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/app-icon-optimization/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  },
+  "https://skills.marketing/skills/eronred-aso-skills--onboarding-optimization--5dhahs": {
+    "sourceUrl": "https://github.com/eronred/aso-skills/blob/HEAD/plugin/skills/onboarding-optimization/SKILL.md",
+    "reason": "The original repository now ships the same named skill under its documented plugin directory. Current README names this plugin layout and the complete Git tree verifies the exact skill path.",
+    "evidenceUrl": "https://github.com/eronred/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/README.md"
+  }
+}

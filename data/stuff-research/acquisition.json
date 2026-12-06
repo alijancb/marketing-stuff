@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "acquisition-buffer-validation-2011",
+      "title": "Buffer: separate interest, price intent, and actual payment",
+      "company": "Buffer",
+      "sourceAuthor": "Joel Gascoigne",
+      "topics": ["first-users", "validation", "pricing", "launch"],
+      "evidenceType": "founder_report",
+      "observations": [
+        "Gascoigne describes stopping development to share a two-page concept through Twitter and collect interested readers' emails.",
+        "He then inserted a pricing step to observe plan selections before building the working product in evenings and weekends over seven weeks.",
+        "He used incoming emails for customer conversations and launched with substantial features still missing."
+      ],
+      "inferences": ["The sequence separated low-cost interest signals from the stronger evidence of somebody paying for a functioning product."],
+      "transfer": "For a narrow new offer, test the proposition with reachable prospects, explicitly disclose availability, and follow up on the reason behind their interest before expanding scope.",
+      "limits": "The founder had access to Twitter and a startup-launch community. Clicks and email submissions are not purchases; the retrospective does not isolate channel effectiveness or provide a complete experiment denominator.",
+      "outcomes": "Gascoigne reports the first paying customer within four days of the product launch. This is a single founder-reported result, not a reproducible time-to-revenue benchmark.",
+      "citations": [{"url": "https://buffer.com/resources/idea-to-paying-customers-in-7-weeks-how-we-did-it/", "title": "Idea to Paying Customers in 7 Weeks: How We Did It", "publishedAt": "2011-02-16", "accessedAt": "2026-12-06", "evidenceNote": "Founder-authored launch retrospective; concept, pricing-test, and launch sections inspected."}],
+      "rights": {"type": "original_analysis", "sourceContentCopied": false, "notes": "Original paraphrased research annotations. The publicly readable article is not assumed MIT or redistributed in full."}
+    },
+    {
+      "id": "acquisition-superhuman-segmentation-2018",
+      "title": "Superhuman: use differences between customer segments to guide positioning",
+      "company": "Superhuman",
+      "sourceAuthor": "Rahul Vohra",
+      "topics": ["positioning", "customer-research", "product-market-fit", "retention"],
+      "evidenceType": "founder_report",
+      "observations": [
+        "Vohra surveyed recent users who had experienced the core product, then examined which customer types valued it most and which benefits they described.",
+        "The team narrowed its audience and divided product work between strengthening valued capabilities and resolving barriers reported by otherwise promising users."
+      ],
+      "inferences": ["Segment-specific explanations can inform both the offer and product priorities; an overall satisfaction percentage can conceal different jobs and levels of fit."],
+      "transfer": "Recruit eligible actual users, retain segment and nonresponse information, and connect the language of valued outcomes to observable behavior before rewriting positioning.",
+      "limits": "The sample and target segment changed. The article's 40% heuristic is not a universal statistical threshold or proof of durable demand; this was not a controlled experiment.",
+      "outcomes": "Vohra reports a disappointment-survey score of 22%, 33% after segmentation, and 58% after three further quarters. These are company-reported scores, not causal marketing lift.",
+      "citations": [{"url": "https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/", "title": "How Superhuman Built an Engine to Find Product Market Fit", "publishedAt": "2018-11-12", "accessedAt": "2026-12-06", "evidenceNote": "Article explicitly authored by founder Rahul Vohra; eligibility, segmentation, roadmap, and outcome sections inspected."}],
+      "rights": {"type": "original_analysis", "sourceContentCopied": false, "notes": "Original paraphrased research annotations. Public access is not a license to redistribute the article or its charts."}
+    },
+    {
+      "id": "acquisition-graham-manual-onboarding-2013",
+      "title": "Manual onboarding creates early adoption and learning opportunities",
+      "company": "Y Combinator; historical Stripe and Airbnb examples",
+      "sourceAuthor": "Paul Graham",
+      "topics": ["first-users", "founder-sales", "onboarding", "distribution"],
+      "evidenceType": "method",
+      "observations": [
+        "Graham recommends personally recruiting early users and making their initial experience unusually attentive.",
+        "He describes Stripe founders setting up willing users immediately and Airbnb founders recruiting and assisting hosts in person.",
+        "He explicitly identifies other YC companies as an accessible initial pool for startups selling to startups."
+      ],
+      "inferences": ["Completing setup while interest is present can reveal friction that sending a link would leave invisible; the reachable network is part of the method's starting conditions."],
+      "transfer": "Offer an optional assisted first task to qualified prospects, observe where they stall, then remove the repeated setup obstacle. Track assistance separately from independent use.",
+      "limits": "An advisor's historical observations are not randomized evidence. YC access, travel, and founder time are real resources; an unknown founder cannot assume equivalent distribution or copy illustrative compounding rates as forecasts.",
+      "outcomes": "The essay supplies anecdotes and a rationale for manual work, not a comparable acquisition dataset or guaranteed conversion rate.",
+      "citations": [{"url": "https://paulgraham.com/ds.html", "title": "Do Things that Don't Scale", "publishedAt": "2013-07", "accessedAt": "2026-12-06", "evidenceNote": "Author's original essay; recruitment and onboarding examples inspected."}],
+      "rights": {"type": "original_analysis", "sourceContentCopied": false, "notes": "Original paraphrased research annotations; the source essay and company stories are attributed, not relicensed."}
+    },
+    {
+      "id": "acquisition-plausible-positioning-content-2021",
+      "title": "Plausible: a familiar alternative plus sustained specialist work",
+      "company": "Plausible Analytics",
+      "sourceAuthor": "Marko Saric",
+      "topics": ["positioning", "content-strategy", "distribution", "first-users"],
+      "evidenceType": "founder_report",
+      "observations": [
+        "Saric describes making the comparison with Google Analytics explicit and consistently emphasizing simplicity and privacy.",
+        "The team combined useful articles and documentation, participation in relevant conversations, and customer support. Saric reports nine months of full-time brand, content, and social work alongside his cofounder's development work."
+      ],
+      "inferences": ["Naming a known alternative can reduce explanation cost; repeated expertise and customer contact may reinforce the promise across acquisition and retention."],
+      "transfer": "Identify the buyer's actual incumbent, explain supported tradeoffs, and choose a sustainable set of customer questions to answer. Record writing and support time as acquisition resources.",
+      "limits": "The reported zero marketing budget excludes founder labor. This is a bootstrapped retrospective without isolated channel experiments; privacy interest and an established category matter.",
+      "outcomes": "Saric reports growth from $400 MRR in April 2020 to over $10,000 at the January 2021 article. The account does not establish which individual tactic caused that change.",
+      "citations": [{"url": "https://plausible.io/blog/growing-saas-mrr", "title": "What we learned on our journey to $10,000 MRR", "publishedAt": "2021-01-28", "accessedAt": "2026-12-06", "evidenceNote": "Cofounder's positioning, content, labor, and reported revenue sections inspected."}],
+      "rights": {"type": "original_analysis", "sourceContentCopied": false, "notes": "Original paraphrased analysis. The product's open-source status is not assumed to license its blog text."}
+    },
+    {
+      "id": "acquisition-stripe-founder-sales-method",
+      "title": "Early B2B outreach starts with fit, reachability, and a small useful ask",
+      "company": "Stripe Atlas",
+      "sourceAuthor": "Patrick McKenzie",
+      "topics": ["outreach", "founder-sales", "qualification", "first-users"],
+      "evidenceType": "method",
+      "observations": [
+        "McKenzie recommends manually recruiting initial B2B customers and prioritizing prospects who can buy, tolerate an early product, and are reachable.",
+        "His outreach structure combines a researched connection, a useful observation, and a specific small next step. He distinguishes low-touch purchases from sales that need further qualification and demonstrations."
+      ],
+      "inferences": ["A narrowly researched message can expose fit and reduce the recipient's effort; qualification prevents treating every friendly conversation as a sales opportunity."],
+      "transfer": "Record a genuine business signal, purchasing role, relevant benefit, and proposed next action. Offer concrete onboarding help when adoption effort is the obstacle.",
+      "limits": "This is expert guidance, not measured template performance. The source's persistent follow-up and historical pricing cutoffs are not universal defaults; current permission, recipient preference, and sales economics still govern execution.",
+      "outcomes": "No reproducible reply rate, conversion uplift, or first-ten-customer guarantee is established by the guide.",
+      "citations": [{"url": "https://stripe.com/guides/atlas/starting-sales", "title": "Your first 10 customers", "publishedAt": null, "accessedAt": "2026-12-06", "evidenceNote": "Original Patrick McKenzie guide; qualification, email structure, onboarding, and follow-up advice inspected."}],
+      "rights": {"type": "original_analysis", "sourceContentCopied": false, "notes": "Original paraphrased research annotations; example email text is not copied or presented as a licensed template."}
+    },
+    {
+      "id": "acquisition-stripe-landing-copy-method",
+      "title": "Landing copy needs buyer context, a specific promise, and proof",
+      "company": "Stripe Atlas / Copyhackers",
+      "sourceAuthor": "Joanna Wiebe",
+      "topics": ["homepage", "copywriting", "positioning", "conversion"],
+      "evidenceType": "method",
+      "observations": [
+        "Wiebe's guide critiques actual landing-page examples and distinguishes concise copy from vague copy.",
+        "She connects headlines to customer conversations and awareness, aligns the page with one primary reader and intended action, and asks copy to establish relevance and support its claims."
+      ],
+      "inferences": ["Positioning decisions should constrain the headline and CTA together; shortening a page before identifying its reader can remove the information needed to understand the offer."],
+      "transfer": "Before drafting, specify the arriving reader, what they already understand, the concrete outcome, and the next action. Inspect each benefit for available proof and use customer evidence rather than decorative adjectives.",
+      "limits": "The examples are editorial diagnoses and proposed rewrites, not necessarily tested winners. Recommendations depend on traffic awareness and the page's job; no specific word or structure guarantees conversion.",
+      "outcomes": "The inspected guide does not establish controlled conversion gains for the summarized suggestions.",
+      "citations": [{"url": "https://stripe.com/guides/atlas/landing-page-copy", "title": "Writing copy for landing pages", "publishedAt": null, "accessedAt": "2026-12-06", "evidenceNote": "Original guide credited to Joanna Wiebe; headline, reader, awareness, CTA, and proof sections inspected."}],
+      "rights": {"type": "original_analysis", "sourceContentCopied": false, "notes": "Original paraphrased analysis; copyrighted page screenshots and suggested copy are not redistributed."}
+    },
+    {
+      "id": "acquisition-posthog-early-users-2024",
+      "title": "PostHog: prove independent use before amplifying a developer launch",
+      "company": "PostHog",
+      "sourceAuthor": "James Hawkins",
+      "topics": ["first-users", "onboarding", "developer-marketing", "launch"],
+      "evidenceType": "founder_report",
+      "observations": [
+        "Hawkins describes selecting developers and self-hosting, recruiting initial users through personal networks, and manually setting them up.",
+        "The founders then simplified deployment and looked for strangers who returned. Their public-launch readiness conditions included independent setup and useful adoption by people they did not know.",
+        "The account also discloses VC-compatible monetization choices, intense founder work, and approximately $2,000 of Twitter promotion."
+      ],
+      "inferences": ["A launch can amplify a working adoption path; early handholding alone cannot show that unfamiliar users will succeed."],
+      "transfer": "Separate assisted trials, independent activation, and return use. Before a broader launch, fix the repeated setup obstacles seen in those cohorts.",
+      "limits": "This was an open-source developer product with founder networks and funding options. Delayed monetization, paid promotion, and exceptional working hours do not transfer automatically to a bootstrapped solo founder.",
+      "outcomes": "Hawkins reports 300 deployments within days of the Hacker News launch. Deployments are not paying customers, and the account does not isolate the launch from promotion.",
+      "citations": [{"url": "https://posthog.com/founders/first-1000-users", "title": "How we got our first 1,000 users", "publishedAt": "2024-06-21", "accessedAt": "2026-12-06", "evidenceNote": "Founder-authored retrospective; audience, setup, funding assumptions, launch conditions, and promotion spend inspected."}],
+      "rights": {"type": "original_analysis", "sourceContentCopied": false, "notes": "Original paraphrased research annotations; no blanket license is inferred for the website or reproduced charts."}
+    },
+    {
+      "id": "acquisition-tally-first-year-2021",
+      "title": "Tally: sustained founder outreach before a larger public launch",
+      "company": "Tally",
+      "sourceAuthor": "Marie Martens",
+      "topics": ["outreach", "first-users", "freemium", "launch"],
+      "evidenceType": "founder_report",
+      "observations": [
+        "Martens reports initially sharing the MVP with friends and family, lacking a large network.",
+        "They researched creators and founders through Product Hunt and Twitter, listed hundreds, and requested feedback directly, often receiving no response.",
+        "The product emphasized simple form creation and a generous free offer; a paid tier and later Product Hunt launch followed."
+      ],
+      "inferences": ["Feedback-based recruitment can develop an initial user community, but the reported volume and nonresponses reveal substantial founder effort behind a small early cohort."],
+      "transfer": "Recruit around a real use case; distinguish responses, completed tasks, and continued use. Check freemium economics first.",
+      "limits": "Platform access and promotion rules change. No cash marketing spend does not mean no labor cost; this retrospective provides no controlled attribution or complete outreach conversion funnel.",
+      "outcomes": "The October 2021 account reports 11,000 users, 200 paying users, and $5,000 MRR after the first year; it does not assign those outcomes to outreach alone.",
+      "citations": [{"url": "https://blog.tally.so/year-1-how-we-bootstrapped-tally-to-11k-users-and-5k-mrr/", "title": "Year 1: How we bootstrapped Tally to 11k users and $5k MRR", "publishedAt": "2021-10-11", "accessedAt": "2026-12-06", "evidenceNote": "Cofounder's first-year article; early access, outreach, freemium, launch, and headline metrics inspected."}],
+      "rights": {"type": "original_analysis", "sourceContentCopied": false, "notes": "Original paraphrased analysis; outreach screenshots and blog prose are not copied."}
+    },
+    {
+      "id": "acquisition-intercom-personal-demo-2017",
+      "title": "Intercom: a prospect-specific preview plus education on correct use",
+      "company": "Intercom",
+      "sourceAuthor": "Des Traynor, interviewed by Matt Hodges",
+      "topics": ["outreach", "founder-sales", "onboarding", "product-education"],
+      "evidenceType": "founder_report",
+      "observations": [
+        "Traynor describes personally emailing suitable product owners and showing a screenshot of how Intercom could appear in their product.",
+        "He offered a reversible trial and ran live webinars explaining customer-engagement decisions, because some users otherwise over-messaged their customers.",
+        "He clarifies that early recipients often had prior lightweight connections through conferences or blog conversations."
+      ],
+      "inferences": ["A relevant preview makes an abstract product easier to evaluate; education can prevent apparent activation from becoming harmful or ineffective use."],
+      "transfer": "Where feasible, show a truthful preview using permitted prospect context, offer a clear first action, and teach the decision that makes the tool useful. Budget ongoing support time.",
+      "limits": "These were not indiscriminate stranger emails. Existing trust and founder-led webinars were resources, and a hypothetical preview must not be presented as an installed implementation.",
+      "outcomes": "Traynor attributes early traction to this work, but the transcript supplies no isolated reply rate or causal estimate for screenshots versus webinars.",
+      "citations": [{"url": "https://www.intercom.com/blog/podcasts/intercom-co-founder-des-traynor-on-starting-up", "title": "Intercom co-founder Des Traynor on starting up", "publishedAt": "2017-04-20", "accessedAt": "2026-12-06", "evidenceNote": "First-party founder interview transcript; early recruitment, relationship context, and webinars inspected."}],
+      "rights": {"type": "original_analysis", "sourceContentCopied": false, "notes": "Original paraphrased research annotations; no transcript or email template is redistributed."}
+    },
+    {
+      "id": "acquisition-resend-adjacent-open-source-2024",
+      "title": "Resend: validate a live use case, then release a useful adjacent tool",
+      "company": "Resend",
+      "sourceAuthor": "Zeno Rocha",
+      "topics": ["first-users", "developer-marketing", "open-source", "distribution"],
+      "evidenceType": "founder_report",
+      "observations": [
+        "Rocha reports sharing a working MVP with a startup friend, observing production use, and asking for payment before the public launch.",
+        "The founders released React Email to address a related template-building problem, then operated Resend behind a waitlist before opening access.",
+        "The chronology includes YC participation, funding, and later launch weeks, alongside the open-source project."
+      ],
+      "inferences": ["A genuinely useful adjacent open-source artifact can expose the broader product to a relevant developer audience, but its contribution must be measured rather than assumed."],
+      "transfer": "Find a small recurring problem adjacent to the paid product, make the artifact independently useful, and instrument the transition from artifact use to product adoption where possible.",
+      "limits": "The starting relationship, developer credibility, funding, and team capacity differ from a new anonymous project. Stars, downloads, verified accounts, and paying customers are different measures.",
+      "outcomes": "Rocha reports a $10 first payment in September 2022 and 1,000 paying customers by December 2023. The account does not isolate React Email's acquisition contribution.",
+      "citations": [{"url": "https://resend.com/blog/what-is-next-after-100-000-users", "title": "What's next after 100,000 users", "publishedAt": "2024-04-11", "accessedAt": "2026-12-06", "evidenceNote": "Founder-authored chronology; first payment, open-source release, funding, public access, and paying-customer milestone inspected."}],
+      "rights": {"type": "original_analysis", "sourceContentCopied": false, "notes": "Original paraphrased annotations. React Email's software license does not automatically cover Resend's blog text."}
+    },
+    {
+      "id": "acquisition-dunford-positioning-alternatives-2021",
+      "title": "Positioning starts with the alternatives buyers actually consider",
+      "company": "April Dunford",
+      "sourceAuthor": "April Dunford",
+      "topics": ["positioning", "customer-research", "differentiation", "homepage"],
+      "evidenceType": "method",
+      "observations": [
+        "Dunford explains positioning as the context that shapes expectations about buyers, alternatives, capabilities, and value.",
+        "Her method links actual competitive alternatives, differentiated capabilities, customer value, best-fit segments, and an appropriate market category.",
+        "She cautions that filling in a positioning statement assumes decisions that the team may not have established."
+      ],
+      "inferences": ["A polished tagline cannot repair an unsupported claim of differentiation; the reasoning chain must survive comparison with the buyer's real fallback."],
+      "transfer": "Ask what customers would do without the product, identify capabilities that change that comparison, and name the customer circumstances in which the resulting value matters. Carry those decisions into homepage and outreach drafts.",
+      "limits": "This is an expert framework supported by retrospective examples, not controlled evidence. For a pre-customer product, the alternatives and segment remain hypotheses until checked with prospects.",
+      "outcomes": "No general conversion improvement is established. The article's historical repositioning story does not predict results for another product.",
+      "citations": [{"url": "https://aprildunford.substack.com/p/a-quickstart-guide-to-positioning", "title": "A Quickstart Guide to Positioning", "publishedAt": "2021-03-15", "accessedAt": "2026-12-06", "evidenceNote": "Author's own public primer; positioning components and their dependencies inspected."}],
+      "rights": {"type": "original_analysis", "sourceContentCopied": false, "notes": "Original concise analysis of the public primer; the book, article, examples, and paid material are not reproduced."}
+    },
+    {
+      "id": "acquisition-zapier-specific-pain-interview",
+      "title": "Zapier: verify an old problem signal before proposing a specific integration",
+      "company": "Zapier",
+      "sourceAuthor": "Wade Foster and Andrew Warner",
+      "topics": ["outreach", "first-users", "customer-discovery", "founder-sales"],
+      "evidenceType": "founder_report",
+      "observations": [
+        "Foster and first customer Warner describe an email prompted by an old public integration question. The need had changed.",
+        "After Warner invited further conversation, Foster researched the tools Warner used and uncovered a current Wufoo-to-AWeber need.",
+        "The team built the missing integration and provided hands-on setup rather than relying on a polished self-serve product."
+      ],
+      "inferences": ["A public complaint is a discovery lead, not proof of current buying intent. Relevant follow-up can identify the live job and its implementation obstacle."],
+      "transfer": "Check whether the problem persists, address the actual workflow, and distinguish existing capabilities from proposed delivery.",
+      "limits": "This retrospective concerns one successful buyer, not representative outreach. Some transcript speaker labels appear inconsistent; use the joint account conservatively.",
+      "outcomes": "The participants report a $100 payment for the early integration and guided setup. One sale demonstrates a transaction, not a repeatable acquisition channel.",
+      "citations": [{"url": "https://mixergy.com/interviews/wade-foster-zapier-interview/", "title": "How Wade Foster created a software that interacts with over 250 others", "publishedAt": null, "accessedAt": "2026-12-06", "evidenceNote": "Public first-person interview transcript with founder and first customer; initial contact, changed need, build, and payment inspected."}],
+      "rights": {"type": "original_analysis", "sourceContentCopied": false, "notes": "Original paraphrased annotations; full interview transcript and its email quotations are not copied."}
+    }
+  ],
+  "excluded": [
+    {"url": "https://zapier.com/blog/the-anatomy-of-sales-at-a-startup-or-how-andrew-warner-became-our-first-paying-customer/", "reason": "Direct page was inaccessible through browsing. Replaced with the accessible first-person founder/customer interview, without reconstructing the missing article."},
+    {"url": "https://blog.useproof.com/nathan-barry-convertkit-on-scaling/", "reason": "Search excerpts suggested a useful founder interview, but direct retrieval failed. Excluded rather than reconstructing details from snippets or third-party retellings."},
+    {"url": "https://www.ycombinator.com/library/SF-how-to-get-your-first-10-customers", "reason": "Official indexed excerpts and episode description were available, but direct extraction returned no readable transcript. Deferred detailed card until the complete source can be inspected."}
+  ]
+}

@@ -1,0 +1,56 @@
+Focus first on fabricators that need customer photo packs, have Android 13+ devices, and assign one person to compile each job. Approach P1 first: its two Android 14 devices, single compiler, and job due in nine days make a bounded trial practical. This is a fit hypothesis, not evidence of demand. P2 has greater potential economic need, but its shared-record requirement conflicts with today's product. Reconsider it only if one compiler can genuinely use one Android device. P3's inspection requirements and P4's iPhone-only workflow exclude them.
+
+P1's strongest reason to keep phone folders and Word is cost: three packs a month may not justify $79 plus changing a familiar process. At $25/hour, PackProof must save about 3.16 hours monthly—63 minutes per pack across three jobs—to break even on time alone. The single 90-minute observation is not a reliable baseline. Customer acceptance of the PDF is also untested.
+
+Offer this week: a free, card-free 14-day trial on P1's upcoming job, with a 45-minute setup, one simple template, and a 30-minute review. Use one device for that job. Show the fictional demo first; make no time-saving or acceptance promise. Continuing costs $79/month, cancelable monthly.
+
+Homepage copy:
+
+**Headline:** Turn workshop photos into a customer photo pack.
+
+**Subhead:** For the person assembling the pack: enter part IDs and checklist answers, attach photos, and export a dated PDF contact sheet with PackProof on Android 13+.
+
+**Primary CTA:** Email to request a 14-day trial
+
+Free trial. No payment or card required. Then $79/month per workshop for up to three Android devices; cancel monthly.
+
+**How it works:** Open a job, enter the details manually, and attach photos—even offline. Export a PDF contact sheet and a CSV of your entries, then send them through your usual email or file-sharing app. Ask to see our working demo, made with a fictional job, to inspect the output.
+
+Records stay on each device: no automatic sync or cloud backup. PackProof documents what you enter; it does not inspect or certify quality. Android only.
+
+**Immediately after the CTA:** Your email app opens a request to [founder email]. After you send it, the founder replies with a tester installation link, one sample job template, and setup instructions. There is no instant signup.
+
+First outreach email:
+
+**To:** [P1 supervisor email]
+**Subject:** Trial for your next photo pack?
+
+Hi [Name],
+
+Your recent pack took about 90 minutes using phone folders and Word. With another due in nine days, would it help to inspect a different way to assemble it?
+
+PackProof lets one person enter part IDs and checklist answers, attach photos on Android, and export a dated PDF contact sheet plus CSV. I can show you a working demo using a fictional job. We haven't established time savings or whether your customer will accept the format.
+
+I'm offering a free 14-day trial with no card, a 45-minute setup, one template, and a 30-minute review. Continuing is $79/month. Records don't sync between devices.
+
+Would you like the demo to check against your customer's requirements?
+
+[Founder name]
+
+Follow-up, proposed for three days later only if unanswered:
+
+**Subject:** Checking the photo-pack format first
+
+Hi [Name],
+
+Before installing anything, you can inspect the fictional demo's PDF for the identifiable part photos your customer needs. If the format fits, we can trial one job on one Android device and measure the assembly work, including corrections and export.
+
+Would you like that demo?
+
+[Founder name]
+
+Stop this sequence on any reply, opt-out, or invalid address.
+
+The supplied Dunford method (`research-acquisition-dunford-positioning-alternatives-2021`) informed the comparison with Word. Plausible's observed demo route (`research-homepage-plausible-2026-12-06`) informed inspection before trial; its established adoption and endorsements do not transfer to PackProof. Neither establishes conversion gains here.
+
+Next, prepare P1's demo walkthrough and verify the contact before any sending. Allocate this week's six hours to preparation/contact (one hour), template (one), setup (45 minutes), support (two), and evidence review (75 minutes). Spend none of the $150 initially and keep the second onboarding slot open. At the trial review, record completed/attempted jobs, customer acceptance, total assembly effort versus a comparable current-workflow job, and the supervisor's decision at $79. Continue only if format, workflow, and economics hold; rejection, little time saved, or dependence on shared records should change the target before another onboarding. One successful job would justify further testing, not a market claim.

@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SkillCard from '../../components/SkillCard';
+import { searchRecords, categories } from '../../lib/catalog';
+export function getStaticPaths() {
+  const sorted = [...searchRecords].sort((a, b) => a.title.localeCompare(b.title));
+  const pages = Math.max(1, Math.ceil(sorted.length / 36));
+  return Array.from({ length: pages }, (_, i) => ({ params: { page: String(i + 1) }, props: { skills: sorted.slice(i * 36, (i + 1) * 36), page: i + 1, pages } }));
+}
+const { skills, page, pages } = Astro.props;
+---
+<BaseLayout title={`All skills, page ${page} · alijan.marketing`} description="Browse all marketing skills and open their original instructions.">
+  <section class="intro"><h1>All marketing skills</h1><p>Page {page} of {pages}. <a href="/">Search and filter the directory</a>.</p></section>
+  <ul class="skills-grid">{skills.map(skill => <SkillCard skill={skill} categories={categories} returnUrl={`/?page=${page}`} />)}</ul>
+  <nav class="pagination" aria-label="Directory pages">
+    {page > 1 ? <a class="button" href={`/browse/${page - 1}/`}>← Previous</a> : <span />}
+    <span>Page {page} of {pages}</span>
+    {page < pages ? <a class="button" href={`/browse/${page + 1}/`}>Next →</a> : <span />}
+  </nav>
+</BaseLayout>

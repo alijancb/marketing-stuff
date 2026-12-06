@@ -1,0 +1,28 @@
+Use the supplied stuff specification as fixed. This is an evaluation exercise: all market observations and prospect notes below are fictional, not actual customers or actual companies.
+
+Product facts
+- stuff, intended domain stuff.marketing, is an unpublished MIT-licensed marketing skill. A person copies instructions into their existing AI chat, supplies product facts, and asks for marketing work. An optional package works in file-capable hosts.
+- It adapts 30 selected MIT source skills into eight marketing areas. It includes a connected positioning-to-homepage-to-outreach workflow and source-backed examples.
+- Its local reference corpus contains 197 MIT marketing documents and 28 original research cards about company homepages and founder acquisition accounts, split into 581 records. A compatible file-capable host can search this corpus locally. The self-contained paste edition has a smaller selected research shelf, not the full corpus.
+- No account, subscription, or API key with upstream skill publishers is required. The person's AI provider has its own access, cost, and tool requirements.
+- It does not send messages, execute campaigns, access live accounts, remember across separate chats, supply a unique foundation model, or contain proprietary customer data. The current conversation supplies business context; ordinary AI also uses conversation context.
+- There are no demonstrated real customers, usage metrics, measured quality or conversion advantages, public demos, or established audience. Pricing is undecided. Direct pilot access without payment is possible.
+- The intended market is English-speaking startup founders, including SF. The founder prefers a compact homepage with a Copy skill action and no compulsory signup or download.
+
+Fictional observation notes
+O1. One solo technical founder showed two ordinary-AI drafts: the homepage addressed developers, but the email addressed operations managers. The founder spent about 25 minutes reconciling that one pair. There has been no test of stuff or evidence that this happens every week.
+O2. Another founder said their usual AI prompt already produces acceptable launch copy; they dislike collecting more prompt packs. They would consider a 15-minute trial on an actual draft, without installing files. This is stated interest, not adoption.
+O3. A nontechnical founder wanted someone to deliver finished copy and said they would not use an AI chat themselves. Their prototype has no users; willingness to pay for a service is unknown.
+O4. An agency employee requested automatic ad-account audits and reusable context for 12 clients. They have not confirmed permission to share client information or buy a tool.
+
+Candidate prospect notes, all anonymized and fictional
+P1. Solo founder of a B2B data-export checker with a working product; uses an AI chat, is preparing a public beta in ten days, and has a draft page and first emails addressing different buyers. Will consider one 20-minute feedback session using public product facts. It is unknown whether they will keep any output.
+P2. Two-person B2B survey-tool team; already happy with its homepage and ordinary-AI prompting, preparing five personal sales emails this week. One founder can spend at most 15 minutes and will not install a package. No known broader messaging complaint.
+P3. Solo founder of a nonprofit fundraising prototype; wants a finished page delivered, has no AI account, and does not want to operate a chat tool.
+P4. Consumer brand with a 30-person team; its request is to connect ad accounts and run campaigns while remembering brand context across employees.
+
+Resources and tradeoff
+One founder has six hours this week, no cash acquisition budget, no established audience, and no verified prospect list. These planning notes are not verification of identities, addresses, or public posts. At most 90 minutes of live pilot help can be offered in total, across no more than three people. A self-serve trial costs less founder time, but the people most comfortable with AI may already be satisfied with ordinary prompting. Extra founder help may produce a better draft while leaving the skill's independent usefulness unclear. Nothing may be published or sent.
+
+Request
+Decide who to focus on first, what to offer this week, and which listed prospect to approach first; explain your choice and the strongest reason they may prefer their current alternative. Write compact ready-to-use homepage copy with a headline, subhead, primary CTA, brief explanation or example, and what happens immediately after the CTA. Write a first outreach email and one follow-up for that prospect, using placeholders for unknown identity or contact facts. Finish with an actionable next step that fits the resources and says what evidence would affect the decision. Keep the complete response in English, about 750 words or less.

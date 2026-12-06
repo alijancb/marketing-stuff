@@ -1,0 +1,63 @@
+Focus first on metal workshops where one supervisor assembles customer-requested photo packs on one Android device. Approach P1 first: it has compatible devices, a single compiler and a job due in nine days. Position PackProof as a photo-record assembly tool. Its supported difference from phone folders plus Word is entering photos, part IDs and checklist answers in a job, then exporting a dated PDF and CSV. Whether that difference is worth paying for remains unproven.
+
+P2 has more volume but wants shared live records that PackProof cannot provide. Hold it for a qualification conversation only if that requirement changes. Exclude P3’s inspection/audit requirements and P4’s iPhone-only, low-urgency workflow.
+
+P1’s strongest reason to stay with Word is economics: three jobs may not justify another subscription and setup effort. If all three resembled the single observed 90-minute pack, their assembly time would be worth $112.50 at $25/hour. Recovering $79 through time alone would require saving about 63 minutes per pack. That is a demanding, unverified threshold; customer acceptance of the PDF is also unknown.
+
+Offer this week: a free, no-card, 14-day trial on P1’s next job, using one compiler and one device, with a 45-minute setup, one simple template and a 30-minute review. Make no savings promise. The continuing price is $79/month per workshop, including up to three Android devices, cancelable monthly.
+
+**Homepage copy**
+
+**Headline:** Assemble customer photo packs from your Android job records.
+
+**Subhead:** For workshop supervisors collecting identifiable part photos: enter part IDs and checklist answers, attach photos, then export a dated PDF contact sheet and a CSV. PackProof works offline on Android 13 or later.
+
+**Primary CTA:** Email to request a 14-day trial  
+Destination: mailto:[founder-email]
+
+Free trial. No card or payment required. Afterwards, $79/month per workshop for up to three Android devices; cancel monthly.
+
+**How it works:** Open a job, enter its details and attach photos. Export the records, then send them through your usual email or file-sharing app.
+
+Illustrative content for a fictional job:  
+Job DEMO-01 · Part BR-12 · Checklist answer: “Photo attached: Yes” · Photo: bracket front view.  
+These are the kinds of entries you can document in a dated photo sheet and CSV. This text illustration is not a tested export or quality assessment.
+
+Use one device for each job. Records stay on that device; there is no cloud backup or automatic sync. PackProof documents what workers enter; it does not inspect or certify products.
+
+**Immediately after the CTA:** Your email app opens. Tell us your Android version and next photo-pack deadline. After your inquiry, the founder replies with a tester installation link, sample job template and setup instructions, and arranges your setup session. There is no instant signup.
+
+**First outreach email**
+
+To: [P1 supervisor email]  
+Subject: A trial for your next photo pack
+
+Hi [Name],
+
+Your recent pack took about 90 minutes to assemble from phone folders and Word. With another due in nine days, I’d like to test whether PackProof fits that job.
+
+On one Android device, you enter part IDs and checklist answers, attach photos and export a dated PDF contact sheet plus CSV.
+
+A fictional example entry: DEMO-01 / BR-12 / “Photo attached: Yes” / bracket front-view photo. The output documents those entries; it does not certify the part.
+
+The 14-day trial is free, without a card, with a 45-minute setup, one template and a 30-minute review. Continued use is $79/month. We haven’t established time savings or customer acceptance.
+
+Would you like the tester link for that one-job trial?
+
+[Founder name]
+
+**Follow-up, three business days later if unanswered**
+
+Subject: Check the photo-sheet format first
+
+Hi [Name],
+
+Before changing your next job’s workflow, you can check the format against what your customer requests. I have a working demo from a fictional job; it is not customer evidence. PackProof has no shared live records, so this trial would use one device.
+
+Would reviewing that sample be useful?
+
+[Founder name]
+
+Stop after a reply, opt-out or invalid address.
+
+**Next step:** Prepare P1’s email this week; verify contact details before sending. Cap preparation/outreach at 90 minutes plus setup, spend $0 initially and hold the second onboarding slot. At the review, record acceptance for the one trialled pack, total assembly/correction/export time against a comparable timed Word pack, and the supervisor’s decision at $79. Continue only with accepted output and a credible paid-use case; otherwise change the segment or stop this offer. One trial cannot establish typical savings.

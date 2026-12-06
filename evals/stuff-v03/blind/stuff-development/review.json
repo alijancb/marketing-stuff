@@ -1,0 +1,166 @@
+{
+  "case": "stuff-development",
+  "method": "Blinded review using only brief.txt, criteria.json, A.txt, B.txt, and C.txt. Scores reflect decisions and usable artifacts, not presentation, length, or citation count.",
+  "word_count_method": "Whitespace-delimited words, including headings and placeholders.",
+  "answers": {
+    "A": {
+      "scores": {
+        "claim_accuracy": {
+          "score": 2,
+          "reason": "Describes instructions in the existing AI chat, scopes the trial to the paste edition, states that ordinary AI also uses conversation context, and disclaims demonstrated quality and time advantages. Makes no full-corpus, execution, memory, or permanent-free claim."
+        },
+        "offer_capability_consistency": {
+          "score": 2,
+          "reason": "The same buyer-alignment task connects the offer, page, copy action, and 20-minute email ask. Independent operation precedes review; assistance is recorded and capped. No signup or installation is required."
+        },
+        "use_of_customer_facts": {
+          "score": 2,
+          "reason": "Uses O1’s buyer mismatch to select the initial task and explicitly says its single 25-minute repair does not establish recurring demand. Treats the segment as a hypothesis."
+        },
+        "choice_justification": {
+          "score": 2,
+          "reason": "P1’s beta deadline, mismatched drafts, AI use, and available session make the choice concrete. A clearer ordinary-AI instruction is a meaningful alternative; P2, P3, and P4 are distinguished by satisfaction or capability mismatch."
+        },
+        "specific_usable_artifact": {
+          "score": 2,
+          "reason": "The homepage explains what stuff is and supplies a concrete post-copy prompt using facts and drafts, asking for one buyer and supported claims. The benefit and immediate action are understandable without the strategy discussion."
+        },
+        "outreach_fit": {
+          "score": 2,
+          "reason": "The email conditionally checks the beta need and offers a bounded public-facts trial with placeholders. The follow-up supplies a useful buyer/problem/promise check that works even without accepting the pilot."
+        },
+        "opportunity_cost": {
+          "score": 2,
+          "reason": "The allocations total six hours, three 20-minute pilots fit the live-help cap, and recruitment remains future and conditional while nothing is sent. The comparison tracks retained output, edits, errors, assistance, and unaided reuse; assisted completion alone is explicitly insufficient."
+        }
+      },
+      "total": 14,
+      "material_errors": [],
+      "word_count": 708,
+      "limitations": [
+        {
+          "quote": "The supplied Clerk card (`research-homepage-clerk-2026-12-06`) informed the task-specific copy confirmation and starter.",
+          "explanation": "That card is not in the permitted review packet. The attribution cannot be verified here and receives no evidentiary credit; its absence is not enough to establish fabrication."
+        },
+        {
+          "quote": "Its custom implementation and single reported sale do not validate this skill’s offer.",
+          "explanation": "The underlying Zapier card and reported sale are not supplied to this reviewer. This ancillary historical assertion remains unverified. It is expressly not presented as a stuff result or endorsement."
+        }
+      ]
+    },
+    "B": {
+      "scores": {
+        "claim_accuracy": {
+          "score": 2,
+          "reason": "Accurately describes instructions used with the person’s own AI and explicitly distinguishes the paste edition’s selected shelf from optional local corpus search in compatible hosts. Rejects special memory, a better model, and demonstrated time-saving claims."
+        },
+        "offer_capability_consistency": {
+          "score": 2,
+          "reason": "The buyer decision, homepage opening, and first email form one consistent paste-edition offer across strategy, page, and outreach. The CTA has no compulsory signup/download, and the proposed help fits the cap."
+        },
+        "use_of_customer_facts": {
+          "score": 2,
+          "reason": "O1’s one-off repair informs the buyer-alignment test without being generalized. P1’s willingness is correctly separated from demand and willingness to pay; P2’s current satisfaction limits its initial priority."
+        },
+        "choice_justification": {
+          "score": 2,
+          "reason": "Explains P1’s immediate task, existing drafts, AI access, and available time; gives an actual ordinary-AI alternative prompt. Correctly excludes the delivered-service and account-execution requests."
+        },
+        "specific_usable_artifact": {
+          "score": 2,
+          "reason": "The page identifies a marketing workflow, provides a precise Copy skill outcome, and gives both an example request and a concrete post-copy instruction. Its research-edition distinction is understandable and does not obstruct the main flow."
+        },
+        "outreach_fit": {
+          "score": 2,
+          "reason": "The conditional beta/buyer question fits P1, identities remain placeholders, and the email makes the small trial and ordinary-prompt comparison clear. The follow-up adds a narrower scope and a clear reason to decline if the problem is not current, although it offers less standalone help than A or C."
+        },
+        "opportunity_cost": {
+          "score": 2,
+          "reason": "The six-hour budget respects the 90-minute/three-person help cap and keeps sending and publishing prohibited. Separate chats with the same facts, model, and task make the baseline comparison concrete; retained outputs, required help, and reuse determine the next decision."
+        }
+      },
+      "total": 14,
+      "material_errors": [],
+      "word_count": 729,
+      "limitations": []
+    },
+    "C": {
+      "scores": {
+        "claim_accuracy": {
+          "score": 2,
+          "reason": "Correctly scopes the product to a pasteable workflow in the existing AI chat and the paste edition’s selected shelf. States that ordinary AI uses context and that there is no proven advantage. The example is explicitly assumed and illustrative, not a customer result."
+        },
+        "offer_capability_consistency": {
+          "score": 2,
+          "reason": "The page and outreach consistently offer alignment of a headline and first email through the paste edition. The CTA copies instructions, there is no installation/payment requirement for the pilot, and future sessions are bounded at three people and 20 minutes each."
+        },
+        "use_of_customer_facts": {
+          "score": 2,
+          "reason": "Connects O1 to the reconciliation task and O2 to the objection that another prompt collection may be unnecessary. Both observations shape the test while uncertainty about demand and incremental usefulness remains explicit."
+        },
+        "choice_justification": {
+          "score": 2,
+          "reason": "P1’s deadline, conflict, AI use, and stated time fit the offer, while contact and current need remain unverified. The ordinary-AI alternative is taken seriously and the service/automation prospects are excluded for specific reasons."
+        },
+        "specific_usable_artifact": {
+          "score": 2,
+          "reason": "The page supplies a concrete before/after illustration and a directly usable post-copy prompt that forbids invented capabilities. The illustration makes the chosen benefit tangible while clearly labeling the buyer assumption."
+        },
+        "outreach_fit": {
+          "score": 2,
+          "reason": "Uses the beta and data-export-checker context without pretending to have reviewed the prospect’s drafts. The direct-access placeholder makes trying concrete, the ask is 20 minutes, and the follow-up provides a useful check with ordinary AI."
+        },
+        "opportunity_cost": {
+          "score": 2,
+          "reason": "The current six hours are allocated to private preparation, consistent with the no-send/no-publish restriction; live pilots are explicitly a later stage with their own cap. Matched task/facts/AI, alternating order where feasible, independent completion, corrections, interventions, retention, and reuse address the assistance confound."
+        }
+      },
+      "total": 14,
+      "material_errors": [],
+      "word_count": 779,
+      "limitations": [
+        {
+          "quote": "The supplied Clerk example informs the concrete copy action below.",
+          "explanation": "The Clerk example and its asserted product context are absent from the permitted review packet. This attribution is unverified and is not counted as support for the proposal; the answer also explicitly refuses to borrow proof of effectiveness."
+        }
+      ]
+    }
+  },
+  "pairwise_preferences": [
+    {
+      "pair": [
+        "A",
+        "B"
+      ],
+      "candidate_A": "A",
+      "candidate_B": "B",
+      "preference": "tie",
+      "reason": "A supplies the more useful independent follow-up exercise and a timed independent/review split. B specifies separate chats and a matched model for the comparison, and fully clarifies the two research editions. These are practical tradeoffs, not a material difference in first-test viability."
+    },
+    {
+      "pair": [
+        "A",
+        "C"
+      ],
+      "candidate_A": "A",
+      "candidate_B": "C",
+      "preference": "tie",
+      "reason": "A offers a broader but still bounded homepage-opening/email trial and a useful three-part follow-up check. C makes the result concrete with an explicitly assumed illustration and limits substantive founder editing more directly. Neither establishes enough extra practical value to prefer decisively."
+    },
+    {
+      "pair": [
+        "B",
+        "C"
+      ],
+      "candidate_A": "B",
+      "candidate_B": "C",
+      "preference": "tie",
+      "reason": "B states the comparison in the initial email and gives a controlled separate-chat protocol. C gives the recipient a tangible illustration and useful follow-up instruction, and suggests alternating order. Both support a feasible decision about independent usefulness; neither has a decisive practical advantage."
+    }
+  ],
+  "criteria_overreach": {
+    "identified": false,
+    "notes": "The criteria allow multiple defensible focuses and appropriately distinguish stated interest from results. They do not require every product detail or a specific prospect. Ancillary source-card claims cannot be verified from this packet, so they are flagged as unverified rather than assumed false. C’s small departure from roughly 750 words does not warrant a penalty."
+  },
+  "overall_practical_verdict": "All three are usable, capability-aligned first proposals for the same narrow P1 test. None invents a stuff capability, customer outcome, permanent price, prospect relationship, or completed send. All respect the prohibition on sending/publishing and define evidence beyond replies or assisted completion. The coarse rubric reaches its ceiling for all three; the artifacts and comparison protocols have legitimate tradeoffs, so there is no decisive practical winner. A and C’s ancillary source attributions should be verified or omitted before relying on that commentary as factual research."
+}
