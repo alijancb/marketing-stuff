@@ -1,0 +1,71 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CopyButton from '../components/CopyButton';
+
+const firstTask = `Read stuff/SKILL.md and use Stuff to learn my business.
+
+Client: [a stable client name]
+Website: [your website]
+X / LinkedIn: [relevant profile links, if any]
+Goal: find a specific audience and offer from real customer problems.
+Research budget: [your maximum spend, or supplied material only]
+
+Load this client's saved context first, if it exists. Use my available
+Treg connection for research within the budget. Keep sources, facts and
+hypotheses separate. Save useful context in this project's .stuff folder,
+then recommend one offer and draft a message I can use.`;
+
+const returnTask = `Use Stuff for [the same client name] in this project.
+Load its saved context from .stuff before making recommendations.
+Here is what happened last time: [replies, results or corrections].
+Remember what the evidence supports and improve the next attempt.`;
+---
+<BaseLayout title="Memory & research · stuff.marketing" description="Set up the complete Stuff skill with local client memory and optional connected research through your own Treg account." reading>
+  <article class="setup-page">
+    <header class="intro">
+      <h1>Give Stuff a memory.</h1>
+      <p>Keep your business context between chats. Add live research when you need it.</p>
+    </header>
+
+    <section class="setup-step" aria-labelledby="package-heading">
+      <h2 id="package-heading">Add the complete skill</h2>
+      <p>Use an AI agent that can read project files and run Python 3. Unzip the package into your working project and keep the whole <code>stuff/</code> folder together.</p>
+      <a class="button primary" href="/stuff-package.zip" download="stuff-package.zip">Get the complete package</a>
+      <p class="section-note">Includes the instructions, methods, knowledge, memory helpers and source notices. No Stuff account needed.</p>
+    </section>
+
+    <section class="setup-step" aria-labelledby="research-heading">
+      <h2 id="research-heading">Connect research, if you want it</h2>
+      <p>In your agent’s MCP or connector settings, add Treg using the address below. Sign in with your own account and choose the team that will pay for research.</p>
+      <div class="connection-address">
+        <code>https://treg.to/mcp/</code>
+        <CopyButton text="https://treg.to/mcp/" label="Copy address" success="Address copied" client:load />
+      </div>
+      <p class="section-note">Set a research budget in your task. Tool access and charges depend on your connection. You can also work entirely from material you supply.</p>
+    </section>
+
+    <section class="setup-step" aria-labelledby="first-task-heading">
+      <h2 id="first-task-heading">Start with your business</h2>
+      <p>Paste this into your agent, replace the brackets and send it. Tell it where the folder lives if you put it somewhere else.</p>
+      <div class="prompt-card">
+        <pre id="setup-prompt">{firstTask}</pre>
+        <CopyButton targetId="setup-prompt" label="Copy first task" success="First task copied" client:load />
+      </div>
+    </section>
+
+    <section class="setup-step" aria-labelledby="return-heading">
+      <h2 id="return-heading">Come back to the same project</h2>
+      <p>Stuff saves client context locally in <code>.stuff/</code>. In a new chat, open the same project and use the same client name so your agent can load it.</p>
+      <div class="prompt-card">
+        <pre id="return-prompt">{returnTask}</pre>
+        <CopyButton targetId="return-prompt" label="Copy return prompt" success="Return prompt copied" client:load />
+      </div>
+      <p class="section-note">Memory updates during your tasks. It does not monitor accounts in the background or retrain the model. Keep the client folder private.</p>
+    </section>
+
+    <aside class="setup-note">
+      <h2>Just want to try it?</h2>
+      <p><a href="/">Copy Stuff from the homepage</a> and paste it into your AI chat. That edition works with the context you provide; it does not attach local files or create memory across chats.</p>
+    </aside>
+  </article>
+</BaseLayout>

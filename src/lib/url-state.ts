@@ -25,17 +25,18 @@ export function directoryUrl(state: CatalogState): string {
   if (state.sort !== 'auto') params.set('sort', state.sort);
   if (state.page > 1) params.set('page', String(state.page));
   const search = params.toString();
-  return search ? `/?${search}` : '/';
+  return search ? `/skills/?${search}` : '/skills/';
 }
 
 /** Only a validated directory query may be used as a detail page's return link. */
 export function safeReturnToDirectory(value: string | null, categoryIds: readonly string[]): string {
-  if (!value || !value.startsWith('/') || value.startsWith('//') || value.includes('\\')) return '/';
+  if (!value || !value.startsWith('/') || value.startsWith('//') || value.includes('\\')) return '/skills/';
   try {
     const url = new URL(value, 'https://directory.invalid');
-    if (url.origin !== 'https://directory.invalid' || url.pathname !== '/') return '/';
+    // Older shared detail links used the homepage as their directory return path.
+    if (url.origin !== 'https://directory.invalid' || !['/', '/skills/'].includes(url.pathname)) return '/skills/';
     return directoryUrl(readUrlState(url.search, categoryIds));
   } catch {
-    return '/';
+    return '/skills/';
   }
 }

@@ -5,9 +5,9 @@ const ids = ['paid-ads', 'seo-ai-search'];
 
 test('URL state round trips query, category, explicit sorting, and page', () => {
   const state = { q: 'ad copy', category: 'paid-ads', sort: 'az' as const, page: 2 };
-  assert.equal(directoryUrl(state), '/?q=ad+copy&category=paid-ads&sort=az&page=2');
-  assert.deepEqual(readUrlState(directoryUrl(state).slice(1), ids), state);
-  assert.equal(directoryUrl(DEFAULT_STATE), '/');
+  assert.equal(directoryUrl(state), '/skills/?q=ad+copy&category=paid-ads&sort=az&page=2');
+  assert.deepEqual(readUrlState(new URL(directoryUrl(state), 'https://stuff.marketing').search, ids), state);
+  assert.equal(directoryUrl(DEFAULT_STATE), '/skills/');
 });
 
 test('unknown filters and malformed pages fall back safely', () => {
@@ -19,10 +19,16 @@ test('unknown filters and malformed pages fall back safely', () => {
 });
 
 test('return paths only accept the local directory and retain validated filters', () => {
-  const allowed = '/?q=ad+copy&category=paid-ads&page=2';
+  const allowed = '/skills/?q=ad+copy&category=paid-ads&page=2';
   assert.equal(safeReturnToDirectory(allowed, ids), allowed);
   for (const input of [null, '', 'https://evil.test/', '//evil.test/', '/\\evil.test/', '/about/', '/skills/example/', '/%2f%2fevil.test', 'javascript:alert(1)', '/\n/evil.test/']) {
-    assert.equal(safeReturnToDirectory(input, ids), '/', String(input));
+    assert.equal(safeReturnToDirectory(input, ids), '/skills/', String(input));
   }
-  assert.equal(safeReturnToDirectory('/?q=seo&category=unknown&sort=madeup&untrusted=foo#other', ids), '/?q=seo');
+  assert.equal(safeReturnToDirectory('/?q=seo&category=unknown&sort=madeup&untrusted=foo#other', ids), '/skills/?q=seo');
+});
+
+test('legacy directory return URLs migrate without losing the selected result set', () => {
+  assert.equal(safeReturnToDirectory('/?q=email&category=paid-ads&sort=az&page=2', ids), '/skills/?q=email&category=paid-ads&sort=az&page=2');
+  assert.equal(safeReturnToDirectory('/', ids), '/skills/');
+  assert.equal(safeReturnToDirectory('/skills/', ids), '/skills/');
 });

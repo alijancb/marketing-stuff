@@ -1,13 +1,46 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import CatalogExplorer from '../components/CatalogExplorer';
+import StuffCopy from '../components/StuffCopy';
+import CopyButton from '../components/CopyButton';
+import SkillCard from '../components/SkillCard';
 import { searchRecords, categories } from '../lib/catalog';
+const firstTask = `Use Stuff for my business.
+Website: [your URL]
+What we sell and who buys it: [a few sentences]
+Goal: [what you want to improve]
+
+Use the context I provide to choose one audience, sharpen the offer,
+and draft three outreach messages. Explain what evidence is missing.`;
+const featuredTitles = ['Customer research', 'Copywriting', 'Cold email'];
+const previews = ['Turn customer reviews and conversations into a clearer audience and offer.', 'Write clearer headlines, landing pages, and product copy.', 'Write a relevant first message and a follow-up worth sending.'];
+const featured = featuredTitles.flatMap((title, i) => {
+  const skill = searchRecords.find(s => s.title === title && s.author.name === 'Corey Haines');
+  return skill ? [{ ...skill, summary: previews[i] }] : [];
+});
 ---
-<BaseLayout title="Marketing skills for your AI agent · alijan.marketing" description="Find skills for research, strategy, content, campaigns, and measurement. Browse original sources and copy supported instructions.">
-  <section class="intro">
-    <h1>Marketing skills for your AI agent</h1>
-    <p>Find skills for research, strategy, content, campaigns, and measurement.</p>
+<BaseLayout title="Stuff — your self-learning marketing engineer" description="A marketing skill for your AI agent. Find customer problems, sharpen your offer, and learn from past results. Copy Stuff to start.">
+  <section class="stuff-intro" aria-labelledby="stuff-heading">
+    <h1 id="stuff-heading">Your self-learning<br />marketing engineer.</h1>
+    <p>Find customer problems, sharpen your offer,<br class="desktop-break" /> and decide what to try next. In your AI agent.</p>
+    <div class="stuff-start"><StuffCopy client:load /></div>
+    <p class="paste-hint">Paste into a new chat in <strong>ChatGPT, Claude, or your AI agent.</strong><br class="desktop-break" /> Then add your business context and a task.</p>
+    <noscript><p class="noscript-note"><a href="/stuff.txt">Open the skill text</a>, select all, and paste it into your AI chat.</p></noscript>
   </section>
-  <CatalogExplorer skills={searchRecords} categories={categories} client:load />
-  <noscript><p class="noscript-note">Enable JavaScript to search and filter. You can still open skills above or <a href="/browse/1/">browse the complete directory</a>.</p></noscript>
+  <section class="first-task" aria-labelledby="task-heading">
+    <div class="section-heading"><h2 id="task-heading">Try it on your business</h2><CopyButton text={firstTask} label="Copy first task" success="Task copied. Fill in the brackets and send it after Stuff." client:load /></div>
+    <pre class="starter-prompt">{firstTask}</pre>
+    <p class="section-note">Start with what you know. This version keeps context in your conversation.</p>
+  </section>
+  <section class="setup-callout" aria-labelledby="memory-heading">
+    <div><h2 id="memory-heading">Give it memory. Connect research.</h2><p>Keep a client brief between chats and research real reviews<br class="desktop-break" /> with your own Treg connection.</p></div>
+    <a class="button" href="/setup/">Set up Stuff</a>
+  </section>
+  <section class="library-preview" aria-labelledby="library-heading">
+    <div class="section-heading"><h2 id="library-heading">Or pick one skill</h2><a class="quiet-link" href="/skills/">Browse {searchRecords.length.toLocaleString('en')} skills</a></div>
+    <ul class="skills-grid">{featured.map(skill => <SkillCard skill={skill} categories={categories} returnUrl="/skills/" />)}</ul>
+  </section>
 </BaseLayout>
+<script>
+  const params = new URLSearchParams(location.search);
+  if (['q', 'category', 'sort', 'page'].some(key => params.has(key))) location.replace(`/skills/${location.search}`);
+</script>

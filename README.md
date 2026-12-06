@@ -126,7 +126,9 @@ The repository also contains an offline dataset workflow, distinct from client m
 
 ## Work on the project
 
-This repository also contains a static directory of marketing skills, built with Astro, TypeScript, and React. The intended public address is **stuff.marketing**; the project has not been published there.
+The Astro, TypeScript and React website puts **Copy Stuff** on the homepage, explains complete-package memory and research at `/setup/`, and keeps the individual skill library at `/skills/`. The intended public address is **stuff.marketing**; the project has not been published there.
+
+`npm run build` also creates the deterministic `public/stuff-package.zip`, so complete setup does not require access to this repository. It includes only reviewed skill files and their notices, never local client memory. The paste edition is fetched only when someone clicks Copy Stuff.
 
 ```sh
 npm ci

@@ -72,10 +72,13 @@ export default function CatalogExplorer({ skills, categories }: Props) {
         </div>
       </div>
 
-      <div className="category-filters" role="group" aria-label="Filter by category">
-        <button type="button" className={`category-filter${state.category === 'all' ? ' is-active' : ''}`} aria-pressed={state.category === 'all'} onClick={() => update({ ...state, category: 'all', page: 1 })}>All skills <span className="category-count">{counts.get('all') ?? 0}</span></button>
-        {categories.map(category => <button type="button" className={`category-filter${state.category === category.id ? ' is-active' : ''}`} key={category.id} aria-pressed={state.category === category.id} onClick={() => update({ ...state, category: category.id, page: 1 })}>{category.label} <span className="category-count">{counts.get(category.id) ?? 0}</span></button>)}
-      </div>
+      <details className="catalog-filters">
+        <summary>Filter by category{state.category !== 'all' && <span className="selected-category"> · {categories.find(category => category.id === state.category)?.label}</span>}</summary>
+        <div className="category-filters" role="group" aria-label="Filter by category">
+          <button type="button" className={`category-filter${state.category === 'all' ? ' is-active' : ''}`} aria-pressed={state.category === 'all'} onClick={() => update({ ...state, category: 'all', page: 1 })}>All skills <span className="category-count">{counts.get('all') ?? 0}</span></button>
+          {categories.map(category => <button type="button" className={`category-filter${state.category === category.id ? ' is-active' : ''}`} key={category.id} aria-pressed={state.category === category.id} onClick={() => update({ ...state, category: category.id, page: 1 })}>{category.label} <span className="category-count">{counts.get(category.id) ?? 0}</span></button>)}
+        </div>
+      </details>
 
       <div className="results-toolbar">
         <p className="result-count" ref={resultHeading} tabIndex={-1}>{matches.length.toLocaleString('en')} {matches.length === 1 ? 'skill' : 'skills'}{hasFilters ? ' found' : ''}</p>

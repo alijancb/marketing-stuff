@@ -22,14 +22,14 @@ const repository = skill.repository;
 const fileUrl = (file: string) => repository ? `${repository.url}/blob/${repository.revision ?? 'HEAD'}/${file.split('/').map(encodeURIComponent).join('/')}` : source;
 const authorRole = { author: 'By', maintainer: 'Maintained by', publisher: 'Published by', unknown: 'Listed by' }[skill.author.role];
 ---
-<BaseLayout title={`${skill.title} · alijan.marketing`} description={`${skill.summary} Published by ${skill.author.name}.`} reading>
+<BaseLayout title={`${skill.title} · stuff.marketing`} description={`${skill.summary} Published by ${skill.author.name}.`} reading>
   <article class="skill-detail">
-    <a class="back-link" id="directory-back" href="/">← All skills</a>
+    <a class="back-link" id="directory-back" href="/skills/">← All skills</a>
     <header class="detail-header">
       <h1>{skill.title}</h1>
       <p class="lead">{skill.summary}</p>
       <div class="attribution">{authorRole} {skill.author.url ? <a href={skill.author.url}>{skill.author.name}</a> : <span>{skill.author.name}</span>}</div>
-      <div class="detail-categories">{skill.categories.map(category => <a href={`/?category=${category}`}>{categoryLabel(category)}</a>)}</div>
+      <div class="detail-categories">{skill.categories.map(category => <a href={`/skills/?category=${category}`}>{categoryLabel(category)}</a>)}</div>
       <p class="source-line">{repository ? `${repository.owner}/${repository.name}` : 'Original source'} <span aria-hidden="true">·</span> Checked {displayDate(skill.checkedAt)}</p>
     </header>
     <section class="use-skill" aria-labelledby="use-heading">

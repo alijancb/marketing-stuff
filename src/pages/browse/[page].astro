@@ -9,9 +9,9 @@ export function getStaticPaths() {
 }
 const { skills, page, pages } = Astro.props;
 ---
-<BaseLayout title={`All skills, page ${page} · alijan.marketing`} description="Browse all marketing skills and open their original instructions.">
-  <section class="intro"><h1>All marketing skills</h1><p>Page {page} of {pages}. <a href="/">Search and filter the directory</a>.</p></section>
-  <ul class="skills-grid">{skills.map(skill => <SkillCard skill={skill} categories={categories} returnUrl={`/?page=${page}`} />)}</ul>
+<BaseLayout title={`All skills, page ${page} · stuff.marketing`} description="Browse all marketing skills and open their original instructions.">
+  <section class="intro"><h1>All marketing skills</h1><p>Page {page} of {pages}. <a href="/skills/">Search and filter the directory</a>.</p></section>
+  <ul class="skills-grid">{skills.map(skill => <SkillCard skill={skill} categories={categories} returnUrl={`/skills/?page=${page}`} />)}</ul>
   <nav class="pagination" aria-label="Directory pages">
     {page > 1 ? <a class="button" href={`/browse/${page - 1}/`}>← Previous</a> : <span />}
     <span>Page {page} of {pages}</span>

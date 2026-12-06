@@ -26,6 +26,14 @@ The fresh headless browser sees an email gate on design.how/skills, while the al
 
 Use the supplied neutral semantic tokens and a system font rather than copying either font's files. Keep the catalog visible below a compact introduction and search field. Following the user’s later request to match the reference UI more closely, use a centered 736px directory column, 608px detail column, 24px headings, and unboxed compact rows. Purpose and attribution align across each desktop row and stack on mobile. This supersedes the initial three-column card direction. Preserve clear names, short summaries, source attribution, and one or two useful categories; avoid illustrative previews and metrics without evidence. Small local copy feedback and pale selected states fit the references.
 
-## Evidence
+## Current Paper implementation — 6 December 2026
+
+The user's selected directory in Paper, “arsen private / Page 3,” supersedes the row layout described above. Its JSX and design tokens were inspected directly: centered 640px content, Instrument Sans, white background, #171717 text, #686868 secondary text, #E7E7E7 borders, 10px card corners, 12px card padding and 10px gaps. Cobalt #2855E8 is the primary action color. The website keeps these values; desktop cards use three columns and become one column on phones. Descriptions show three lines with the complete text on each detail page. Verified star counts are absent in the current data, so the UI does not reproduce the mockup's example counts.
+
+The new home applies the same compact visual language to Stuff: a copy action, paste destination, a first-task prompt, a link to complete memory/research setup, and a secondary library preview. Navigation is centered. The interface has no hosted research runner or automatic account connection. Copy success is confirmed after the clipboard write; failure offers the exact selected text beside the action.
+
+Instrument Sans is self-hosted from the Google Fonts repository (`ofl/instrumentsans/InstrumentSans[wdth,wght].ttf`), with its SIL Open Font License in `public/fonts/OFL-Instrument-Sans.txt`. No font files were copied from the reference websites.
+
+## Earlier reference evidence
 
 Reference screenshots are stored in `docs/screenshots/reference-*.png`. DOM typography and page observations are recorded in `docs/screenshots/reference-observations.json`. The native in-app browser was unavailable and an initial Chrome connection timed out; retrying Chrome succeeded. No Reddit page was opened.

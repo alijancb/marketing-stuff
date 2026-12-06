@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CatalogExplorer from '../../components/CatalogExplorer';
+import { searchRecords, categories } from '../../lib/catalog';
+---
+<BaseLayout title="Marketing skills · stuff.marketing" description="Browse individual marketing skills by task or author. Read the original instructions, check their requirements, and copy supported skills.">
+  <section class="intro catalog-intro">
+    <h1>Marketing skills</h1>
+    <p>Find a skill for the task at hand.</p>
+  </section>
+  <CatalogExplorer skills={searchRecords} categories={categories} client:load />
+  <noscript><p class="noscript-note">Enable JavaScript to search and filter. You can still open skills above or <a href="/browse/1/">browse the complete directory</a>.</p></noscript>
+</BaseLayout>

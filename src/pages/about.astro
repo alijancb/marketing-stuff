@@ -3,27 +3,21 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { catalog, displayDate } from '../lib/catalog';
 const checkedAt = catalog.map(s => s.checkedAt).sort().at(-1) ?? null;
 ---
-<BaseLayout title="About · alijan.marketing" description="A directory assembled by Alijan, connecting marketing tasks with reusable skills for AI agents." reading>
+<BaseLayout title="About · stuff.marketing" description="How Stuff combines open-source marketing methods, customer evidence and client memory." reading>
   <article class="about prose">
-    <h1>A useful skill for the task at hand</h1>
-    <p class="lead">alijan.marketing is a directory of marketing skills for AI agents, assembled by Alijan.</p>
-    <p>Skills are reusable instructions and supporting resources that help an agent approach a particular task. This directory helps you find them, understand what they do, and get them from their original creators.</p>
-    <h2>Start with what you want to do</h2>
-    <ol class="usage-steps">
-      <li><strong>Find a skill for your task.</strong> Search by task, skill, or author, or browse a marketing category.</li>
-      <li><strong>Read its requirements and source information.</strong> Check the original documentation and license before using it.</li>
-      <li><strong>Use its documented installation method.</strong> Where supported, you can also copy the instructions as Markdown.</li>
-    </ol>
-    <h2>A file or a full package</h2>
-    <p>Some skills are a single instruction file. Others need supporting files, scripts, or specific tools. Copying a multi-file skill’s instructions is only part of setup. Follow its source documentation to obtain the complete package.</p>
-    <p>Installation and compatibility vary. A skill’s own documentation is the place to check which agents and tools it supports. This site helps you obtain skills; it doesn’t run them.</p>
+    <h1>A little more about Stuff</h1>
+    <p class="lead">A marketing engineer inside the AI agent you already use.</p>
+    <p>Stuff connects marketing methods into one working process: understand the business, find customer problems, choose an audience and offer, then make something useful. A specific request can still get a small, specific answer.</p>
+    <h2>What “self-learning” means</h2>
+    <p>With the complete package, your agent can save a client brief, corrections, sources and experiment results in your working project. The next chat can use that context to make a better-informed decision. This is updated memory, not model training or a promise of better results.</p>
+    <p>The paste edition works with the context in your conversation. Persistent memory needs the <a href="/setup/">complete-package setup</a>. Live research uses your own Treg connection and budget. Stuff does not run research or monitor accounts in the background.</p>
     <h2 id="sources">Original work, original credit</h2>
-    <p>The original creators own and maintain their work. Each skill page names its author or publisher, links to its source, and shows the license information we could verify. A repository owner is labelled as a publisher unless authorship is established.</p>
-    <p>Discovery starts with the <a href="https://skills.marketing/skills">public skills.marketing index</a>. We resolve listings to original repositories where possible. Short directory summaries are separate from the original instructions. Full instructions are included only where reuse terms permit it, with the applicable notices.</p>
-    <p>A “Source only” entry is still useful: open its original source to read or install it. Repository stars, where recorded in the data, describe the repository, not individual skill usage or quality.</p>
-    <h2>A snapshot, kept transparent</h2>
-    <p>This directory contains {catalog.length.toLocaleString('en-US')} skills. The latest source checks were on {displayDate(checkedAt)}. It is a dated snapshot of the declared sources, not a claim to include every marketing skill on the internet.</p>
-    <p>The catalog can be refreshed with a reproducible local import. Source failures, duplicate listings, and exclusions are recorded in the <a href="/import-report.txt">import report</a>. <a href="/import-manifest.json">Download the coverage manifest</a>.</p>
-    <a class="button primary" href="/">Find a skill <span aria-hidden="true">→</span></a>
+    <p>Stuff combines selected MIT-licensed source skills with its own workflows and reference material. The package includes the original license and attribution notices. You can inspect the <a href="/stuff-sources.json">Stuff source manifest</a>.</p>
+    <p>The separate <a href="/skills/">skill library</a> helps you find work by other creators. Each detail page names the author or publisher, links to the original source, and shows the reuse terms we could verify. Full instructions are included only where those terms permit it.</p>
+    <p>Some skills need supporting files or external tools. “Source only” means you should open the original documentation to read or install it. Copying one file does not install a multi-file package.</p>
+    <h2>About the library</h2>
+    <p>Discovery starts with <a href="https://skills.marketing/skills">skills.marketing</a>, then resolves to original sources. This snapshot contains {catalog.length.toLocaleString('en')} skills; the latest source checks were on {displayDate(checkedAt)}.</p>
+    <p>Import failures, duplicates and exclusions are recorded in the <a href="/import-report.txt">import report</a> and <a href="/import-manifest.json">coverage manifest</a>. Directory summaries are separate from original instructions.</p>
+    <a class="button primary" href="/">Try Stuff</a>
   </article>
 </BaseLayout>

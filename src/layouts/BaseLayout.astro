@@ -17,19 +17,21 @@ const canonical = new URL(pathname, Astro.site);
     {noindex && <meta name="robots" content="noindex" />}
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" href="/fonts/instrument-sans.ttf" as="font" type="font/ttf" crossorigin />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header container">
-      <a class="wordmark" href="/" aria-label="alijan.marketing">alijan<span>.marketing</span></a>
       <nav aria-label="Main navigation">
-        <a href="/" aria-current={pathname === '/' || pathname.startsWith('/skills/') ? 'page' : undefined}>Skills</a>
+        <a class="wordmark" href="/" aria-current={pathname === '/' ? 'page' : undefined}>Stuff</a>
+        <a href="/skills/" aria-current={pathname.startsWith('/skills/') || pathname.startsWith('/browse/') ? 'page' : undefined}>Skills</a>
+        <a href="/setup/" aria-current={pathname === '/setup/' ? 'page' : undefined}>Setup</a>
         <a href="/about/" aria-current={pathname === '/about/' ? 'page' : undefined}>About</a>
       </nav>
     </header>
     <main id="main" class:list={['container', { reading }]} tabindex="-1"><slot /></main>
     <footer class="site-footer container">
-      <span>By Alijan</span>
+      <a href="/">stuff.marketing</a>
       <div><a href="/about/">About</a><a href="/about/#sources">Sources & attribution</a></div>
     </footer>
   </body>

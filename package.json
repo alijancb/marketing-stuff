@@ -16,7 +16,7 @@
     "typecheck": "astro check",
     "test": "tsx --test tests/*.test.ts && npm run test:importer && npm run test:stuff",
     "test:browser": "playwright test",
-    "build": "npm run validate:catalog && npm run build:stuff && astro build",
+    "build": "npm run validate:catalog && npm run build:stuff && python3 scripts/build_stuff_package.py && astro build",
     "preview": "astro preview --host 127.0.0.1",
     "test:importer": "python3 scripts/test_importer.py",
     "validate:learning": "python3 scripts/learning_data.py validate",

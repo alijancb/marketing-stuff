@@ -9,7 +9,7 @@ const categories: Array<{ id: string; label: string }> = JSON.parse(fs.readFileS
 const bySlug = new Map(skills.map(skill => [skill.slug, skill]));
 const detailPath = (skill: SkillRecord) => `/skills/${skill.slug}/`;
 
-async function visit(page: Page, url = '/') {
+async function visit(page: Page, url = '/skills/') {
   const response = await page.goto(url);
   await expect(page.locator('astro-island[ssr]')).toHaveCount(0);
   return response;
@@ -27,6 +27,26 @@ async function visibleSkills(page: Page) {
     return skill!;
   });
 }
+
+test('legacy directory bookmarks preserve their search on the new catalog route', async ({ page }) => {
+  await visit(page, '/?q=email&category=email-lifecycle&sort=az');
+  await expect(page).toHaveURL('http://127.0.0.1:4321/skills/?q=email&category=email-lifecycle&sort=az');
+  await expect(page.getByLabel('Search skills', { exact: true })).toHaveValue('email');
+  await expect(page.getByLabel('Sort by')).toHaveValue('az');
+  await expect(page.locator('.catalog-filters > summary')).toContainText('Email & Lifecycle');
+  for (const skill of await visibleSkills(page)) expect(skill.categories).toContain('email-lifecycle');
+});
+
+test('secondary category filters stay collapsed until requested on mobile', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await visit(page);
+  const disclosure = page.locator('.catalog-filters');
+  await expect(disclosure).not.toHaveAttribute('open');
+  await expect(page.getByRole('button', { name: /^All skills/ })).not.toBeVisible();
+  await page.locator('.catalog-filters > summary').click();
+  await expect(disclosure).toHaveAttribute('open', '');
+  await expect(page.getByRole('button', { name: /^All skills/ })).toBeVisible();
+});
 
 test('search reaches a unique skill beyond the first page without losing focus', async ({ page }) => {
   await visit(page);
@@ -49,6 +69,7 @@ test('search and category combine, survive reload, and preserve the detail retur
   await visit(page);
   await page.getByLabel('Search skills', { exact: true }).fill('email');
   const category = categories.find(item => item.id === 'email-lifecycle')!;
+  await page.locator('.catalog-filters > summary').click();
   await page.getByRole('button', { name: new RegExp(`^${category.label}`) }).click();
   await expect(page).toHaveURL(/q=email&category=email-lifecycle/);
   const before = await page.locator('.skill-card-heading').allTextContents();
@@ -57,17 +78,17 @@ test('search and category combine, survive reload, and preserve the detail retur
   await page.reload();
   await expect(page.locator('astro-island[ssr]')).toHaveCount(0);
   await expect(page.getByLabel('Search skills', { exact: true })).toHaveValue('email');
-  await expect(page.getByRole('button', { name: new RegExp(`^${category.label}`) })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByRole('button', { name: new RegExp(`^${category.label}`), includeHidden: true })).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('.skill-card-heading')).toHaveText(before);
   await page.locator('.skill-card-link').first().click();
-  await expect(page.locator('#directory-back')).toHaveAttribute('href', '/?q=email&category=email-lifecycle');
+  await expect(page.locator('#directory-back')).toHaveAttribute('href', '/skills/?q=email&category=email-lifecycle');
   await page.locator('#directory-back').click();
   await expect(page.getByLabel('Search skills', { exact: true })).toHaveValue('email');
   await expect(page.locator('.skill-card-heading')).toHaveText(before);
 });
 
 test('explicit alphabetical sorting is reflected in the shared URL', async ({ page }) => {
-  await visit(page, '/?q=copy');
+  await visit(page, '/skills/?q=copy');
   await page.getByLabel('Sort by').selectOption('az');
   await expect(page).toHaveURL(/q=copy&sort=az/);
   const titles = await page.locator('.skill-card-heading').allTextContents();
@@ -92,6 +113,7 @@ test('category history and pagination restore the previous result set', async ({
   await page.goForward();
   await expect(page.locator('.skill-card-heading')).toHaveText(second);
   const category = categories[0];
+  await page.locator('.catalog-filters > summary').click();
   await page.getByRole('button', { name: new RegExp(`^${category.label.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`) }).click();
   await expect(page).not.toHaveURL(/page=2/);
   await expect(page.getByRole('navigation', { name: 'Result pages' })).toContainText('Page 1 of');
@@ -100,22 +122,22 @@ test('category history and pagination restore the previous result set', async ({
 });
 
 test('empty results have a working recovery action', async ({ page }) => {
-  await visit(page, '/?q=zzzz-no-such-marketing-skill-984728&category=paid-ads');
+  await visit(page, '/skills/?q=zzzz-no-such-marketing-skill-984728&category=paid-ads');
   await expect(page.getByRole('heading', { name: 'No skills found', exact: true })).toBeVisible();
   await expect(page.locator('.skill-card')).toHaveCount(0);
   await page.getByRole('button', { name: 'Clear filters', exact: true }).click();
-  await expect(page).toHaveURL('http://127.0.0.1:4321/');
+  await expect(page).toHaveURL('http://127.0.0.1:4321/skills/');
   await expect(page.getByLabel('Search skills', { exact: true })).toBeFocused();
   await expect(page.locator('.skill-card')).toHaveCount(36);
 });
 
 test('invalid URL state falls back and excessively large pages clamp', async ({ page }) => {
-  await visit(page, '/?category=not-real&sort=not-real&page=-9');
-  await expect(page).toHaveURL('http://127.0.0.1:4321/');
+  await visit(page, '/skills/?category=not-real&sort=not-real&page=-9');
+  await expect(page).toHaveURL('http://127.0.0.1:4321/skills/');
   await expect(page.getByRole('navigation', { name: 'Result pages' })).toContainText('Page 1 of');
-  await visit(page, '/?page=99999');
+  await visit(page, '/skills/?page=99999');
   const lastPage = Math.ceil(skills.length / 36);
-  await expect(page).toHaveURL(`http://127.0.0.1:4321/?page=${lastPage}`);
+  await expect(page).toHaveURL(`http://127.0.0.1:4321/skills/?page=${lastPage}`);
   await expect(page.getByRole('button', { name: 'Next', exact: true })).toBeDisabled();
   await expect(page.locator('.skill-card')).toHaveCount(skills.length % 36 || 36);
 });
@@ -171,6 +193,33 @@ test('instructions copy raw Markdown with the complete attribution notices', asy
   expect(copied).toBe(await page.locator('#raw-instructions').textContent());
 });
 
+test('copy keeps keyboard focus and ignores repeated activation while pending', async ({ page }) => {
+  const skill = fixture(skill => skill.instructions.availability === 'included', 'copyable instructions');
+  await page.addInitScript(() => {
+    const state = window as typeof window & { copyCalls: number; finishCopy: () => void };
+    state.copyCalls = 0;
+    Object.defineProperty(navigator, 'clipboard', {
+      configurable: true,
+      value: { writeText: () => {
+        state.copyCalls += 1;
+        return new Promise<void>(resolve => { state.finishCopy = resolve; });
+      } },
+    });
+  });
+  await visit(page, detailPath(skill));
+  const copy = page.getByRole('button', { name: 'Copy instructions', exact: true });
+  await copy.focus();
+  await copy.press('Enter');
+  await expect(copy).toHaveAttribute('aria-disabled', 'true');
+  await expect(copy).toBeFocused();
+  await copy.press('Enter');
+  expect(await page.evaluate(() => (window as typeof window & { copyCalls: number }).copyCalls)).toBe(1);
+  await page.evaluate(() => (window as typeof window & { finishCopy: () => void }).finishCopy());
+  await expect(page.getByText('Instructions copied', { exact: true })).toBeVisible();
+  await expect(copy).toBeFocused();
+  await expect(copy).not.toHaveAttribute('aria-disabled', 'true');
+});
+
 test('clipboard rejection shows a manual fallback and never a success message', async ({ page }) => {
   const skill = fixture(skill => skill.instructions.availability === 'included', 'copyable instructions');
   await page.addInitScript(() => {
@@ -180,23 +229,27 @@ test('clipboard rejection shows a manual fallback and never a success message', 
   await page.getByRole('button', { name: 'Copy instructions', exact: true }).click();
   await expect(page.getByText('Couldn’t copy. Select the text below and copy it manually.', { exact: true })).toBeVisible();
   await expect(page.getByText('Instructions copied', { exact: true })).toHaveCount(0);
-  await page.getByText('View copyable Markdown and notices', { exact: true }).click();
-  await expect(page.locator('#raw-instructions')).toBeVisible();
+  const fallback = page.getByLabel('Copy manually', { exact: true });
+  await expect(fallback).toBeVisible();
+  await expect(fallback).toBeFocused();
+  const raw = (await page.locator('#raw-instructions').textContent())!;
+  await expect(fallback).toHaveValue(raw);
+  expect(await fallback.evaluate((el: HTMLTextAreaElement) => [el.selectionStart, el.selectionEnd])).toEqual([0, raw.length]);
 });
 
 test('direct detail links reject external return destinations and have stable canonicals', async ({ page }) => {
   const skill = skills[0];
   for (const from of ['https://evil.example/', '//evil.example/', '/about/', '/\\evil.example/']) {
     await visit(page, `${detailPath(skill)}?from=${encodeURIComponent(from)}`);
-    await expect(page.locator('#directory-back')).toHaveAttribute('href', '/');
-    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://alijan.marketing${detailPath(skill)}`);
+    await expect(page.locator('#directory-back')).toHaveAttribute('href', '/skills/');
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://stuff.marketing${detailPath(skill)}`);
   }
 });
 
 test('About, source reports and a real 404 are reachable', async ({ page }) => {
   await visit(page, '/about/');
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('A useful skill for the task at hand');
-  await expect(page.locator('.usage-steps li')).toHaveCount(3);
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  await expect(page.locator('main')).toContainText('Stuff');
   await expect(page.getByRole('link', { name: 'import report', exact: true })).toHaveAttribute('href', '/import-report.txt');
   const manifest = await page.request.get('/import-manifest.json');
   expect(manifest.ok()).toBe(true);
@@ -232,11 +285,11 @@ for (const width of [390, 768, 1440]) {
     await page.setViewportSize({ width, height: 900 });
     const longTitle = [...skills].sort((a, b) => b.title.length - a.title.length)[0];
     const longBody = fixture(skill => skill.instructions.availability === 'included' && skill.package.kind === 'multi-file', 'a detailed package for responsive verification');
-    for (const url of ['/', detailPath(longTitle), detailPath(longBody), '/about/']) {
+    for (const url of ['/skills/', detailPath(longTitle), detailPath(longBody), '/about/']) {
       await visit(page, url);
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
       expect(overflow, `${url} must not scroll horizontally at ${width}px`).toBeLessThanOrEqual(1);
-      await expect(page.getByRole('link', { name: 'alijan.marketing', exact: true })).toBeVisible();
+      await expect(page.getByRole('link', { name: 'stuff.marketing', exact: true })).toBeVisible();
     }
   });
 }
@@ -244,8 +297,8 @@ for (const width of [390, 768, 1440]) {
 test('the static directory and detail remain useful without JavaScript', async ({ browser }) => {
   const context = await browser.newContext({ javaScriptEnabled: false });
   const page = await context.newPage();
-  await page.goto('http://127.0.0.1:4321/');
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Marketing skills for your AI agent');
+  await page.goto('http://127.0.0.1:4321/skills/');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Marketing skills');
   await expect(page.locator('.skill-card')).toHaveCount(36);
   await page.locator('.skill-card-link').first().click();
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
