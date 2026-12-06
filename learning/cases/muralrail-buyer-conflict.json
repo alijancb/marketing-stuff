@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "muralrail-buyer-conflict",
+  "company": "muralrail",
+  "sourceFamily": "fiction-mural-workshop-equipment",
+  "split": "train",
+  "origin": "synthetic",
+  "rights": {
+    "status": "original_synthetic",
+    "trainingAllowed": true,
+    "evidenceIds": []
+  },
+  "rawBrief": "Fictional brief: MuralRail is a fixed wall rack holding six 18-inch roller frames, priced at $160 excluding fixings and installation. Mural-crew workshop owners want drying frames off their floors. Household inquiries instead ask for folding storage; this rack does not fold. The maker sells directly, ships domestically, answers email, and can send a dimension sheet. It offers no installation or custom sizes. Request positioning, a compact homepage, and first outreach. Choose one buyer consistent with the product and these observations; do not invent recipient facts.",
+  "facts": [
+    "Fixed rack holds six 18-inch roller frames; price is $160.",
+    "Workshop owners want frames off floors; household inquiries favor folding storage."
+  ],
+  "constraints": [
+    "Domestic shipping only; fixings and installation excluded.",
+    "No folding, custom sizes, or installation service; dimension sheet and email support available."
+  ],
+  "draftArtifacts": {
+    "positioning": "MuralRail is roller storage for household decorators needing folding storage.",
+    "homepage": "Give your spare room its floor back.\nA fixed wall rack for six 18-inch roller frames. $160; fixings and installation excluded. Domestic shipping.\nCTA: Get the dimension sheet",
+    "firstOutreach": "Hello, if you need a foldaway rack for occasional home painting, consider MuralRail. It holds six 18-inch roller frames and costs $160 before fixings and installation. Reply DIMENSIONS for the sheet. — MuralRail"
+  },
+  "correctedArtifacts": {
+    "positioning": "MuralRail is roller storage for mural-crew workshops with a permanent drying area.",
+    "homepage": "Give drying roller frames a place off the workshop floor.\nA fixed wall rack for six 18-inch roller frames. $160; fixings and installation excluded. Domestic shipping.\nCTA: Get the dimension sheet",
+    "firstOutreach": "Hello, if your mural workshop has permanent wall space for drying roller frames, consider MuralRail. It holds six 18-inch roller frames and costs $160 before fixings and installation. Reply DIMENSIONS for the sheet. — MuralRail"
+  },
+  "corrections": [
+    {
+      "artifact": "positioning",
+      "before": "household decorators needing folding storage",
+      "after": "mural-crew workshops with a permanent drying area",
+      "reason": "Household demand conflicts with the fixed form; choose the observed workshop need."
+    },
+    {
+      "artifact": "homepage",
+      "before": "Give your spare room its floor back.",
+      "after": "Give drying roller frames a place off the workshop floor.",
+      "reason": "Carry the chosen workshop buyer through the homepage."
+    },
+    {
+      "artifact": "firstOutreach",
+      "before": "you need a foldaway rack for occasional home painting",
+      "after": "your mural workshop has permanent wall space for drying roller frames",
+      "reason": "Qualify on permanent space without asserting facts about the recipient."
+    }
+  ],
+  "review": {
+    "type": "model",
+    "status": "candidate",
+    "reviewer": "Codex (model author)",
+    "evidenceIds": []
+  },
+  "observedOutcomes": {
+    "status": "unknown",
+    "summary": "No real customer outcomes have been observed for this fictional case.",
+    "evidenceIds": [],
+    "measurementWindow": null,
+    "denominator": null,
+    "attributionLimits": null
+  },
+  "provenance": {
+    "createdBy": "model",
+    "evidenceIds": [
+      "muralrail-buyer-conflict-generation"
+    ],
+    "notes": "Original fictional, model-authored learning candidate under learning/LICENSE (MIT); not expert-approved or human ground truth."
+  },
+  "evidence": [
+    {
+      "id": "muralrail-buyer-conflict-generation",
+      "kind": "generation",
+      "reference": "learning/cases/muralrail-buyer-conflict.json",
+      "note": "Original fiction created for this pipeline; not external research or evidence of customer results."
+    }
+  ]
+}

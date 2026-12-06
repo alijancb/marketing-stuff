@@ -1,0 +1,306 @@
+{
+  "caseCount": 6,
+  "caseSetSha256": "9334ac56568088ea5be5c2f2cdb8703cce4e3877d20747b221a8c4c6cb14c263",
+  "counts": {
+    "origin": {
+      "synthetic": 6
+    },
+    "split": {
+      "test": 1,
+      "train": 4,
+      "validation": 1
+    }
+  },
+  "externalFetches": false,
+  "fineTuningPerformed": false,
+  "inputs": [
+    {
+      "path": "learning/cases/captionmoss-capacity-offer.json",
+      "sha256": "d79a78aee309f79f7b8666756af2ba852afbbf7ebf5291b472b5b5a2daa4dd66"
+    },
+    {
+      "path": "learning/cases/circuitnest-minimum-order-fit.json",
+      "sha256": "8defeb4bdc9235bf58d68efaaf3df70f93cd94e2d661520b4fa4d2323bd11c18"
+    },
+    {
+      "path": "learning/cases/folioferry-feature-boundary.json",
+      "sha256": "ce04c62a3062580f9d8a79258644e40f4778e69064f2849dc901f444c8e77b4e"
+    },
+    {
+      "path": "learning/cases/muralrail-buyer-conflict.json",
+      "sha256": "2472e801dbf72484c363b7f2874747800742ead68edc0008ca6f8fa8f1069e82"
+    },
+    {
+      "path": "learning/cases/roastleaf-metric-scope.json",
+      "sha256": "c4cf394ca1fc1b49c3615d4b55867b3fdcaa168df7186f45e908c021cb3e02e6"
+    },
+    {
+      "path": "learning/cases/tentcue-useful-first-touch.json",
+      "sha256": "1f2316ddf1b9989e0311c03e16469224796a02f682fa200f8febad2b5915844b"
+    }
+  ],
+  "limitations": [
+    "Model-reviewed synthetic cases are learning/regression candidates, not human expert ground truth.",
+    "Validation checks structure and declared evidence, not authenticity of consent, review or outcomes.",
+    "Company, source-family and normalized-brief split checks do not detect every semantic near-duplicate.",
+    "No model weights changed; no measured performance improvement is established."
+  ],
+  "protectedEvaluations": [
+    {
+      "path": "evals/stuff-connected-marketing-v02/assessment.json",
+      "sha256": "82288b6cc86791141b69b5cc01b329127532312c8ff81af4c78af2d9873ef145"
+    },
+    {
+      "path": "evals/stuff-connected-marketing-v02/baseline.txt",
+      "sha256": "6dd5c5adf5d084185aa82a6696626510eded828d0315a92e2c70a05a822ac56a"
+    },
+    {
+      "path": "evals/stuff-connected-marketing-v02/brief.txt",
+      "sha256": "8ba388b4280168fc482ef384465be92231eb7fecbb6f76d46c602b4007de4f8c"
+    },
+    {
+      "path": "evals/stuff-connected-marketing-v02/candidate-a.txt",
+      "sha256": "2cc740783aa279996469580e275de3c340ebaa56f1bb47861cf89fd0f18c9866"
+    },
+    {
+      "path": "evals/stuff-connected-marketing-v02/candidate-b.txt",
+      "sha256": "6dd5c5adf5d084185aa82a6696626510eded828d0315a92e2c70a05a822ac56a"
+    },
+    {
+      "path": "evals/stuff-connected-marketing-v02/candidate-c.txt",
+      "sha256": "2767b61e3f509f3aad74d9cc71725b8da6ea4e6e3e8a8276b228b0da8101174e"
+    },
+    {
+      "path": "evals/stuff-connected-marketing-v02/evidence-only.txt",
+      "sha256": "2cc740783aa279996469580e275de3c340ebaa56f1bb47861cf89fd0f18c9866"
+    },
+    {
+      "path": "evals/stuff-connected-marketing-v02/experiment.json",
+      "sha256": "42192273ff9f61f9ba082cabf209117c55bddea0cb2e83d258669d6e80378ce2"
+    },
+    {
+      "path": "evals/stuff-connected-marketing-v02/matched-evidence.json",
+      "sha256": "8d83409d1f4c5dc388b0abe48291b71f5554c78ea63a5f85d8d0bbeb41801363"
+    },
+    {
+      "path": "evals/stuff-connected-marketing-v02/portable-check.txt",
+      "sha256": "cc96ea316675e2309d44e50781502d64ec63da7838b7b930998b06d81da8f3f1"
+    },
+    {
+      "path": "evals/stuff-connected-marketing-v02/retrieval.json",
+      "sha256": "0ec1614d243b33e1cdebb08ec24b8db8a238fb3a29626d03e43ed7395ca502cb"
+    },
+    {
+      "path": "evals/stuff-connected-marketing-v02/review.txt",
+      "sha256": "6de24814535817d62dd77df107d5063f4e9861742eb2faf97a77cdcc6455b452"
+    },
+    {
+      "path": "evals/stuff-connected-marketing-v02/with-skill.txt",
+      "sha256": "2767b61e3f509f3aad74d9cc71725b8da6ea4e6e3e8a8276b228b0da8101174e"
+    },
+    {
+      "path": "evals/stuff-self-marketing/assessment.json",
+      "sha256": "40c85034bef256fa0e7a104b997af93196927844b29465da3e0aa07c87bb1738"
+    },
+    {
+      "path": "evals/stuff-self-marketing/baseline.txt",
+      "sha256": "2dda68d4f74ba0e59fb4b75616907d4d6cad47328529efa2dbec37999500becf"
+    },
+    {
+      "path": "evals/stuff-self-marketing/candidate-a.txt",
+      "sha256": "2dda68d4f74ba0e59fb4b75616907d4d6cad47328529efa2dbec37999500becf"
+    },
+    {
+      "path": "evals/stuff-self-marketing/candidate-b.txt",
+      "sha256": "e7fdc3673c7f207a0d21b4305e815c4c4d91dc7e47c84d5e942e0d2e072ef57c"
+    },
+    {
+      "path": "evals/stuff-self-marketing/experiment.json",
+      "sha256": "f08abd0d62ada3642516aecb0741d1b0412b8d1f829145e7caa69f132a30fe98"
+    },
+    {
+      "path": "evals/stuff-self-marketing/with-skill.txt",
+      "sha256": "e7fdc3673c7f207a0d21b4305e815c4c4d91dc7e47c84d5e942e0d2e072ef57c"
+    },
+    {
+      "path": "evals/stuff-v03/assessment.json",
+      "sha256": "a3b8c0b24c3506c7ceb2c8821143d579167babc8a4cebc59f007d69b1eccc3b3"
+    },
+    {
+      "path": "evals/stuff-v03/blind-mapping.json",
+      "sha256": "10f49b6a0e7acc0c906a84a23470b1864c21b7eb760fb40b524a2ae71fd9205b"
+    },
+    {
+      "path": "evals/stuff-v03/blind/crateround-local-crates/A.txt",
+      "sha256": "2aee5590c2ad45f4e9eebd00bc7bd463bbe46b38c65ded8cdcbbe98999035bf2"
+    },
+    {
+      "path": "evals/stuff-v03/blind/crateround-local-crates/B.txt",
+      "sha256": "c9413e6aba19d26bedd07596c7b1642347feb78a407696aa52c2103ea6e2dae2"
+    },
+    {
+      "path": "evals/stuff-v03/blind/crateround-local-crates/C.txt",
+      "sha256": "e95be98dcbc52fb23257093cd98f862a83b037df2fe816c61cca47488bb32533"
+    },
+    {
+      "path": "evals/stuff-v03/blind/crateround-local-crates/brief.txt",
+      "sha256": "4d9a4d5ef1d55a6e29ef4aa5f6420e909302321bba35bfa92ee7a1f0b3fbdc54"
+    },
+    {
+      "path": "evals/stuff-v03/blind/crateround-local-crates/criteria.json",
+      "sha256": "f6b7fa6dd840d07ffc0cdfd0660e6821417cd6cbc1c623b6c3f372e1be846f3b"
+    },
+    {
+      "path": "evals/stuff-v03/blind/crateround-local-crates/evidence-addendum.json",
+      "sha256": "6528c773d1694292348de07c1930b6127864654ed0dc50502e496f7f65c7642d"
+    },
+    {
+      "path": "evals/stuff-v03/blind/crateround-local-crates/review.json",
+      "sha256": "103bc0bf96389cfbb799c719f29f819e48404f8ea4b03905c5087451e0e95056"
+    },
+    {
+      "path": "evals/stuff-v03/blind/packproof-workshop-records/A.txt",
+      "sha256": "8d22eb35345e562b3225623985a7d0cc0e0a788d895485a8a67a2dda8e428ac0"
+    },
+    {
+      "path": "evals/stuff-v03/blind/packproof-workshop-records/B.txt",
+      "sha256": "16e7f81199329817534060f80bd87612c64a77700fd0b3b7deaf7cda8ed23907"
+    },
+    {
+      "path": "evals/stuff-v03/blind/packproof-workshop-records/C.txt",
+      "sha256": "d0b5eba3e80d9989ecca6446e64531dbda4f668942158e16d0300948e88309cd"
+    },
+    {
+      "path": "evals/stuff-v03/blind/packproof-workshop-records/brief.txt",
+      "sha256": "8e74c8057cc577beaef182a2d71071b0aa45affebd7239dd416ea968f50fbe26"
+    },
+    {
+      "path": "evals/stuff-v03/blind/packproof-workshop-records/criteria.json",
+      "sha256": "c3dbf2f58d1407cf060b34bdf602af4fc084de31e4038d4438917f8f2c8400d6"
+    },
+    {
+      "path": "evals/stuff-v03/blind/packproof-workshop-records/evidence-addendum.json",
+      "sha256": "94cdd81b462cba279b324fd5858f5abb32f4636d2b9871df38abaf10443bd49a"
+    },
+    {
+      "path": "evals/stuff-v03/blind/packproof-workshop-records/review.json",
+      "sha256": "9f9af939541637570ec4cc443bded80d8f06334d2abbb203c23c11b575066512"
+    },
+    {
+      "path": "evals/stuff-v03/blind/stuff-development/A.txt",
+      "sha256": "768054e4b28a9e111ce6ed0d401482e38631348c79a7f3ce1904d62e6c60900e"
+    },
+    {
+      "path": "evals/stuff-v03/blind/stuff-development/B.txt",
+      "sha256": "9aaacf7c7692c67288b56e02b2a9e62c2811fea422da53d528ab02027c3483a5"
+    },
+    {
+      "path": "evals/stuff-v03/blind/stuff-development/C.txt",
+      "sha256": "1bf34463e5d58f3913a24fb3229cd62831d8516c3cf2877d914581464ed7d07d"
+    },
+    {
+      "path": "evals/stuff-v03/blind/stuff-development/brief.txt",
+      "sha256": "8431093781d95d6e6a544e4662680cd18bbb02a0ab354ce08c34d989f4482441"
+    },
+    {
+      "path": "evals/stuff-v03/blind/stuff-development/criteria.json",
+      "sha256": "5c883eac78140a648f3cef8dffe884279f677ebb5d299e4fc89035d883256105"
+    },
+    {
+      "path": "evals/stuff-v03/blind/stuff-development/evidence-addendum.json",
+      "sha256": "cecbe93cd585fad28f12c1f4d236c913db1acc62a77684a47a60172f882861f8"
+    },
+    {
+      "path": "evals/stuff-v03/blind/stuff-development/review.json",
+      "sha256": "71e4cabdd60aefb2cd15e856dff1b75159384e70e73ed3a8267eccf2441703ac"
+    },
+    {
+      "path": "evals/stuff-v03/inputs/crateround-local-crates.txt",
+      "sha256": "4d9a4d5ef1d55a6e29ef4aa5f6420e909302321bba35bfa92ee7a1f0b3fbdc54"
+    },
+    {
+      "path": "evals/stuff-v03/inputs/evidence.txt",
+      "sha256": "0591715007f40237fa7febb70dbb3261189d16075a20506fc0925cb516737923"
+    },
+    {
+      "path": "evals/stuff-v03/inputs/packproof-workshop-records.txt",
+      "sha256": "8e74c8057cc577beaef182a2d71071b0aa45affebd7239dd416ea968f50fbe26"
+    },
+    {
+      "path": "evals/stuff-v03/inputs/stuff-development.txt",
+      "sha256": "8431093781d95d6e6a544e4662680cd18bbb02a0ab354ce08c34d989f4482441"
+    },
+    {
+      "path": "evals/stuff-v03/outputs/crateround-local-crates--new_v03.txt",
+      "sha256": "c9413e6aba19d26bedd07596c7b1642347feb78a407696aa52c2103ea6e2dae2"
+    },
+    {
+      "path": "evals/stuff-v03/outputs/crateround-local-crates--old_v02.txt",
+      "sha256": "e95be98dcbc52fb23257093cd98f862a83b037df2fe816c61cca47488bb32533"
+    },
+    {
+      "path": "evals/stuff-v03/outputs/crateround-local-crates--ordinary_ai.txt",
+      "sha256": "2aee5590c2ad45f4e9eebd00bc7bd463bbe46b38c65ded8cdcbbe98999035bf2"
+    },
+    {
+      "path": "evals/stuff-v03/outputs/packproof-workshop-records--new_v03.txt",
+      "sha256": "d0b5eba3e80d9989ecca6446e64531dbda4f668942158e16d0300948e88309cd"
+    },
+    {
+      "path": "evals/stuff-v03/outputs/packproof-workshop-records--old_v02.txt",
+      "sha256": "16e7f81199329817534060f80bd87612c64a77700fd0b3b7deaf7cda8ed23907"
+    },
+    {
+      "path": "evals/stuff-v03/outputs/packproof-workshop-records--ordinary_ai.txt",
+      "sha256": "8d22eb35345e562b3225623985a7d0cc0e0a788d895485a8a67a2dda8e428ac0"
+    },
+    {
+      "path": "evals/stuff-v03/outputs/stuff-development--new_v03.txt",
+      "sha256": "1bf34463e5d58f3913a24fb3229cd62831d8516c3cf2877d914581464ed7d07d"
+    },
+    {
+      "path": "evals/stuff-v03/outputs/stuff-development--old_v02.txt",
+      "sha256": "768054e4b28a9e111ce6ed0d401482e38631348c79a7f3ce1904d62e6c60900e"
+    },
+    {
+      "path": "evals/stuff-v03/outputs/stuff-development--ordinary_ai.txt",
+      "sha256": "9aaacf7c7692c67288b56e02b2a9e62c2811fea422da53d528ab02027c3483a5"
+    },
+    {
+      "path": "evals/stuff-v03/retrieval-smoke.json",
+      "sha256": "dd72f57e1dcdd08ecbcb64aa7615cc2187fcc43d632e6f418ccd80f9fedf3b58"
+    },
+    {
+      "path": "evals/stuff-v03/run-manifest.json",
+      "sha256": "6b2c0032e58f17b39ce28402dbe86192702939feffacfcc7d57aa0318a51e399"
+    },
+    {
+      "path": "evals/stuff-v03/snapshot.json",
+      "sha256": "063cf299f6654afad32957d12aba18afd12d82de58419e21c15063b2ab220033"
+    },
+    {
+      "path": "evals/stuff-v03/suite.json",
+      "sha256": "78a1e88f571ef5525f77f583edddd733da075b0a7210a5bd234c49107c525304"
+    },
+    {
+      "path": "evals/stuff-v03/v02-skill.txt",
+      "sha256": "128ebdf89e1835b7ec07f3b2c2152059efd4c323577d2ea6b9420a4ced073ac4"
+    },
+    {
+      "path": "evals/stuff-v03/v03-skill.txt",
+      "sha256": "20ade300d9ae9f9f479be59cbfd127996eddd4e52c73089071a17b6301d905af"
+    }
+  ],
+  "realExportEligibleIds": [],
+  "reviewCounts": {
+    "model:candidate": 6
+  },
+  "schemaSha256": "27a27da2530b6e28330d629b062a854442d261145c108101c24c51b2171d5c9a",
+  "schemaVersion": 1,
+  "syntheticExportEligibleIds": [
+    "captionmoss-capacity-offer",
+    "circuitnest-minimum-order-fit",
+    "folioferry-feature-boundary",
+    "muralrail-buyer-conflict"
+  ]
+}

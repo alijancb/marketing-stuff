@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "captionmoss-capacity-offer",
+  "company": "captionmoss",
+  "sourceFamily": "fiction-diy-video-subtitles",
+  "split": "train",
+  "origin": "synthetic",
+  "rights": {
+    "status": "original_synthetic",
+    "trainingAllowed": true,
+    "evidenceIds": []
+  },
+  "rawBrief": "Fictional brief: CaptionMoss supplies manually checked English SRT captions for DIY how-to creators: $45 for one video up to six minutes, delivered within three business days after receiving a clear source video. Creators ask for captions they can upload without correcting tool names. One editor can accept two paid videos each week and make one free 20-second sample weekly. No translation, overnight work, or unlimited subscription is available. Request positioning, a compact homepage, and first outreach with a useful sample offer that respects capacity. No individual recipient has been researched.",
+  "facts": [
+    "English SRT captions; manual tool-name checks; $45 per video up to six minutes.",
+    "Creators request uploadable captions with correct tool names."
+  ],
+  "constraints": [
+    "Two paid videos and one free 20-second sample per week.",
+    "Three business days after clear source receipt; no translation, overnight work, or unlimited plan."
+  ],
+  "draftArtifacts": {
+    "positioning": "CaptionMoss is unlimited overnight captioning for DIY how-to creators.",
+    "homepage": "Captions with the tool names checked.\n$45 covers your entire channel, delivered tomorrow.\nEnglish SRT files, checked by an editor.\nCTA: Request a sample",
+    "firstOutreach": "Hello, CaptionMoss checks tool names in English captions for DIY videos. Send your whole catalog for free captioning this week. Reply SAMPLE to begin. — CaptionMoss"
+  },
+  "correctedArtifacts": {
+    "positioning": "CaptionMoss is manually checked English captioning for one DIY how-to video at a time.",
+    "homepage": "Captions with the tool names checked.\n$45 per video up to six minutes; three business days after clear source receipt. Two paid videos weekly.\nEnglish SRT files, checked by an editor.\nCTA: Request a sample",
+    "firstOutreach": "Hello, CaptionMoss checks tool names in English captions for DIY videos. We offer one free 20-second sample weekly; we will confirm a place before requesting your clip. Reply SAMPLE to begin. — CaptionMoss"
+  },
+  "corrections": [
+    {
+      "artifact": "positioning",
+      "before": "unlimited overnight captioning for DIY how-to creators",
+      "after": "manually checked English captioning for one DIY how-to video at a time",
+      "reason": "The editor supports a bounded service, not unlimited overnight output."
+    },
+    {
+      "artifact": "homepage",
+      "before": "$45 covers your entire channel, delivered tomorrow.",
+      "after": "$45 per video up to six minutes; three business days after clear source receipt. Two paid videos weekly.",
+      "reason": "State the purchased unit, delivery trigger, turnaround, and actual capacity."
+    },
+    {
+      "artifact": "firstOutreach",
+      "before": "Send your whole catalog for free captioning this week.",
+      "after": "We offer one free 20-second sample weekly; we will confirm a place before requesting your clip.",
+      "reason": "Use the authorized sample allocation and confirm availability before taking work."
+    }
+  ],
+  "review": {
+    "type": "model",
+    "status": "candidate",
+    "reviewer": "Codex (model author)",
+    "evidenceIds": []
+  },
+  "observedOutcomes": {
+    "status": "unknown",
+    "summary": "No real customer outcomes have been observed for this fictional case.",
+    "evidenceIds": [],
+    "measurementWindow": null,
+    "denominator": null,
+    "attributionLimits": null
+  },
+  "provenance": {
+    "createdBy": "model",
+    "evidenceIds": [
+      "captionmoss-capacity-offer-generation"
+    ],
+    "notes": "Original fictional, model-authored learning candidate under learning/LICENSE (MIT); not expert-approved or human ground truth."
+  },
+  "evidence": [
+    {
+      "id": "captionmoss-capacity-offer-generation",
+      "kind": "generation",
+      "reference": "learning/cases/captionmoss-capacity-offer.json",
+      "note": "Original fiction created for this pipeline; not external research or evidence of customer results."
+    }
+  ]
+}

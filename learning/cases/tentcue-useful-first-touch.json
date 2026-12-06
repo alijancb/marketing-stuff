@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "tentcue-useful-first-touch",
+  "company": "tentcue",
+  "sourceFamily": "fiction-outdoor-retail-cue-cards",
+  "split": "validation",
+  "origin": "synthetic",
+  "rights": {
+    "status": "original_synthetic",
+    "trainingAllowed": true,
+    "evidenceIds": []
+  },
+  "rawBrief": "Fictional brief: TentCue sells a $24 printable PDF of twelve manufacturer-neutral cue cards for staff demonstrating tents in independent outdoor shops. Managers say new staff need an opening question more than a long manual. A free sample card asks: How many sleepers? How will you carry it? Where will you pitch it? The founder offers email support, not consulting calls, custom training, or product-spec advice. Request positioning, a compact homepage, and first outreach that includes something useful immediately. No prospect research or recipient-specific facts are supplied.",
+  "facts": [
+    "Twelve printable tent-demo cue cards cost $24; a three-question sample is free.",
+    "Managers report a need for simple opening questions for new staff."
+  ],
+  "constraints": [
+    "Email support only; no consulting calls, custom training, or product-spec advice.",
+    "No recipient-specific research is available."
+  ],
+  "draftArtifacts": {
+    "positioning": "TentCue helps outdoor-shop managers start with a sales-consulting call.",
+    "homepage": "Help new staff begin a tent demo.\nTwelve printable cue cards for $24. Manufacturer-neutral conversation prompts; email support.\nCTA: Book a discovery call",
+    "firstOutreach": "Hello, I loved your recent shop expansion. TentCue has twelve printable tent-demo cue cards for $24. Could you spare thirty minutes to discuss your training challenges? — TentCue"
+  },
+  "correctedArtifacts": {
+    "positioning": "TentCue helps outdoor-shop staff start tent demos with a printable question card.",
+    "homepage": "Help new staff begin a tent demo.\nTwelve printable cue cards for $24. Manufacturer-neutral conversation prompts; email support.\nCTA: Get the free sample card",
+    "firstOutreach": "Hello, here is a tent-demo opener your staff can try:\nHow many sleepers?\nHow will you carry it?\nWhere will you pitch it?\nTentCue has twelve printable tent-demo cue cards for $24. Reply CARD for the free printable sample. — TentCue"
+  },
+  "corrections": [
+    {
+      "artifact": "positioning",
+      "before": "managers start with a sales-consulting call",
+      "after": "staff start tent demos with a printable question card",
+      "reason": "Position the actual on-floor aid; the founder cannot supply consulting calls."
+    },
+    {
+      "artifact": "homepage",
+      "before": "Book a discovery call",
+      "after": "Get the free sample card",
+      "reason": "Make the first step a deliverable the founder already offers."
+    },
+    {
+      "artifact": "firstOutreach",
+      "before": "I loved your recent shop expansion.",
+      "after": "here is a tent-demo opener your staff can try:\nHow many sleepers?\nHow will you carry it?\nWhere will you pitch it?",
+      "reason": "Replace invented personalization with the supplied, immediately usable sample."
+    },
+    {
+      "artifact": "firstOutreach",
+      "before": "Could you spare thirty minutes to discuss your training challenges?",
+      "after": "Reply CARD for the free printable sample.",
+      "reason": "Ask for a small response tied to the useful asset instead of unsupported consultation."
+    }
+  ],
+  "review": {
+    "type": "model",
+    "status": "candidate",
+    "reviewer": "Codex (model author)",
+    "evidenceIds": []
+  },
+  "observedOutcomes": {
+    "status": "unknown",
+    "summary": "No real customer outcomes have been observed for this fictional case.",
+    "evidenceIds": [],
+    "measurementWindow": null,
+    "denominator": null,
+    "attributionLimits": null
+  },
+  "provenance": {
+    "createdBy": "model",
+    "evidenceIds": [
+      "tentcue-useful-first-touch-generation"
+    ],
+    "notes": "Original fictional, model-authored learning candidate under learning/LICENSE (MIT); not expert-approved or human ground truth."
+  },
+  "evidence": [
+    {
+      "id": "tentcue-useful-first-touch-generation",
+      "kind": "generation",
+      "reference": "learning/cases/tentcue-useful-first-touch.json",
+      "note": "Original fiction created for this pipeline; not external research or evidence of customer results."
+    }
+  ]
+}

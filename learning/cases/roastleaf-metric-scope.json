@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "roastleaf-metric-scope",
+  "company": "roastleaf",
+  "sourceFamily": "fiction-coffee-trial-records",
+  "split": "test",
+  "origin": "synthetic",
+  "rights": {
+    "status": "original_synthetic",
+    "trainingAllowed": true,
+    "evidenceIds": []
+  },
+  "rawBrief": "Fictional brief: RoastLeaf is a $12/month browser log for independent coffee roasters comparing trial batches. Fields are bean lot, batch date, charge weight, end weight, and taste notes; entries export as CSV. Roasters describe inconsistent note formats. An invented founder-only exercise entered one prewritten batch record in three minutes instead of four using a template. This is not a real measurement or customer result, and says nothing about yield, flavor, or sales. One founder offers email support and a blank log template, not sensor connections or roasting advice. Request positioning, compact homepage, and first outreach with honest claims.",
+  "facts": [
+    "Five-field manual batch log and CSV export cost $12/month.",
+    "The fictional founder exercise concerns entry time for one prewritten record only."
+  ],
+  "constraints": [
+    "No customer outcome evidence; no yield, flavor, or sales conclusions.",
+    "Email support and blank template only; no sensor connection or roasting advice."
+  ],
+  "draftArtifacts": {
+    "positioning": "RoastLeaf increases coffee-roasting yield by 25%.",
+    "homepage": "Get 25% more saleable coffee from every roast.\nRecord bean lot, batch date, charge weight, end weight, and taste notes; export CSV. $12/month.\nCTA: Request a blank log",
+    "firstOutreach": "Hello, RoastLeaf can grow your coffee sales by 25%. Try this log structure: bean lot | batch date | charge weight | end weight | taste notes. Reply LOG for the blank template. — RoastLeaf"
+  },
+  "correctedArtifacts": {
+    "positioning": "RoastLeaf gives independent coffee roasters a consistent record for comparing trial batches.",
+    "homepage": "Compare trial batches using the same five fields.\nRecord bean lot, batch date, charge weight, end weight, and taste notes; export CSV. $12/month.\nCTA: Request a blank log",
+    "firstOutreach": "Hello, RoastLeaf keeps trial-batch notes in a consistent format. Try this log structure: bean lot | batch date | charge weight | end weight | taste notes. Reply LOG for the blank template. — RoastLeaf"
+  },
+  "corrections": [
+    {
+      "artifact": "positioning",
+      "before": "increases coffee-roasting yield by 25%",
+      "after": "gives independent coffee roasters a consistent record for comparing trial batches",
+      "reason": "An invented entry-time exercise cannot establish roasting yield."
+    },
+    {
+      "artifact": "homepage",
+      "before": "Get 25% more saleable coffee from every roast.",
+      "after": "Compare trial batches using the same five fields.",
+      "reason": "Remove the outcome claim; no production performance was measured."
+    },
+    {
+      "artifact": "firstOutreach",
+      "before": "can grow your coffee sales by 25%",
+      "after": "keeps trial-batch notes in a consistent format",
+      "reason": "Sales are another unsupported outcome; lead with the actual record structure."
+    }
+  ],
+  "review": {
+    "type": "model",
+    "status": "candidate",
+    "reviewer": "Codex (model author)",
+    "evidenceIds": []
+  },
+  "observedOutcomes": {
+    "status": "unknown",
+    "summary": "No real customer outcomes have been observed for this fictional case.",
+    "evidenceIds": [],
+    "measurementWindow": null,
+    "denominator": null,
+    "attributionLimits": null
+  },
+  "provenance": {
+    "createdBy": "model",
+    "evidenceIds": [
+      "roastleaf-metric-scope-generation"
+    ],
+    "notes": "Original fictional, model-authored learning candidate under learning/LICENSE (MIT); not expert-approved or human ground truth."
+  },
+  "evidence": [
+    {
+      "id": "roastleaf-metric-scope-generation",
+      "kind": "generation",
+      "reference": "learning/cases/roastleaf-metric-scope.json",
+      "note": "Original fiction created for this pipeline; not external research or evidence of customer results."
+    }
+  ]
+}

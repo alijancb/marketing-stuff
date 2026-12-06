@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "circuitnest-minimum-order-fit",
+  "company": "circuitnest",
+  "sourceFamily": "fiction-electronics-return-inserts",
+  "split": "train",
+  "origin": "synthetic",
+  "rights": {
+    "status": "original_synthetic",
+    "trainingAllowed": true,
+    "evidenceIds": []
+  },
+  "rawBrief": "Fictional brief: CircuitNest makes fitted shipping inserts for refurbished electronics: $240 setup plus $4 per insert, minimum 200, shipping extra. A first 200-unit order is $1,040 before shipping. Small shops asking for ten inserts monthly dislike storing the minimum; refurbishers shipping repeated batches of the same device ask about repeat orders. No savings or damage-rate data exists. One operator can perform two free dimension-based fit reviews weekly, but cannot offer free prototypes or packing labor. Request positioning, compact homepage, and first outreach, including full entry cost and a feasible next step.",
+  "facts": [
+    "Setup $240; inserts $4 each; minimum 200; shipping extra.",
+    "Ten-per-month shops resist the minimum; repeated-device refurbishers ask about repeat orders."
+  ],
+  "constraints": [
+    "Two free fit reviews weekly; no free prototypes or packing labor.",
+    "No evidence of cost savings or reduced shipping damage."
+  ],
+  "draftArtifacts": {
+    "positioning": "CircuitNest supplies fitted inserts for repair shops needing ten inserts a month.",
+    "homepage": "Fit the insert to your refurbished device.\nStart small at $4 per insert.\nWe review device dimensions before quoting fit.\nCTA: Request a fit review",
+    "firstOutreach": "Hello, CircuitNest makes fitted shipping inserts. Ten shipments a month is enough to make our minimum economical. Reply with your device dimensions for a free fit review; two review places are available weekly. — CircuitNest"
+  },
+  "correctedArtifacts": {
+    "positioning": "CircuitNest supplies fitted inserts for refurbishers ordering batches of 200 or more for the same device.",
+    "homepage": "Fit the insert to your refurbished device.\nFirst order: $240 setup + 200 inserts at $4 = $1,040, plus shipping.\nWe review device dimensions before quoting fit.\nCTA: Request a fit review",
+    "firstOutreach": "Hello, CircuitNest makes fitted shipping inserts. If you can use 200 inserts for the same device, the first order starts at $1,040 plus shipping. Reply with your device dimensions for a free fit review; two review places are available weekly. — CircuitNest"
+  },
+  "corrections": [
+    {
+      "artifact": "positioning",
+      "before": "repair shops needing ten inserts a month",
+      "after": "refurbishers ordering batches of 200 or more for the same device",
+      "reason": "The minimum ties up twenty months of stock at ten per month; target batch demand."
+    },
+    {
+      "artifact": "homepage",
+      "before": "Start small at $4 per insert.",
+      "after": "First order: $240 setup + 200 inserts at $4 = $1,040, plus shipping.",
+      "reason": "Expose setup and minimum rather than implying a four-dollar entry price."
+    },
+    {
+      "artifact": "firstOutreach",
+      "before": "Ten shipments a month is enough to make our minimum economical.",
+      "after": "If you can use 200 inserts for the same device, the first order starts at $1,040 plus shipping.",
+      "reason": "Qualify order size; the brief does not establish a customer economic payoff."
+    }
+  ],
+  "review": {
+    "type": "model",
+    "status": "candidate",
+    "reviewer": "Codex (model author)",
+    "evidenceIds": []
+  },
+  "observedOutcomes": {
+    "status": "unknown",
+    "summary": "No real customer outcomes have been observed for this fictional case.",
+    "evidenceIds": [],
+    "measurementWindow": null,
+    "denominator": null,
+    "attributionLimits": null
+  },
+  "provenance": {
+    "createdBy": "model",
+    "evidenceIds": [
+      "circuitnest-minimum-order-fit-generation"
+    ],
+    "notes": "Original fictional, model-authored learning candidate under learning/LICENSE (MIT); not expert-approved or human ground truth."
+  },
+  "evidence": [
+    {
+      "id": "circuitnest-minimum-order-fit-generation",
+      "kind": "generation",
+      "reference": "learning/cases/circuitnest-minimum-order-fit.json",
+      "note": "Original fiction created for this pipeline; not external research or evidence of customer results."
+    }
+  ]
+}

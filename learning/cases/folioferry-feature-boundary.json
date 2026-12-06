@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "folioferry-feature-boundary",
+  "company": "folioferry",
+  "sourceFamily": "fiction-book-proof-notes",
+  "split": "train",
+  "origin": "synthetic",
+  "rights": {
+    "status": "original_synthetic",
+    "trainingAllowed": true,
+    "evidenceIds": []
+  },
+  "rawBrief": "Fictional brief: FolioFerry is a $19/month PDF proof-comment workspace for small book printers. Customers pin notes to uploaded pages and export notes as CSV. Printer owners describe approval notes scattered across email. It neither checks print errors nor validates color, and has no print-system integration. One founder provides email support for five pilot accounts and can send a specimen PDF with three pinned notes. Request: positioning, then a compact homepage, then first outreach to a printer owner; make no assumptions about the recipient.",
+  "facts": [
+    "PDF upload, pinned page notes, and CSV note export cost $19/month.",
+    "Printer owners describe scattered approval notes."
+  ],
+  "constraints": [
+    "No automated print-error checks, color validation, or print-system integration.",
+    "One founder; email support; five pilot accounts; specimen proof available."
+  ],
+  "draftArtifacts": {
+    "positioning": "FolioFerry is an automated prepress checker for small book printers.",
+    "homepage": "Catch print errors before production.\nFolioFerry keeps notes pinned to PDF pages, with CSV export. $19/month. Five pilot places; email support.\nCTA: Request a specimen proof",
+    "firstOutreach": "Hello, FolioFerry keeps proof notes attached to PDF pages. Send a proof and we will detect its print errors. Pilot access is $19/month. — FolioFerry"
+  },
+  "correctedArtifacts": {
+    "positioning": "FolioFerry is a proof-note workspace for small book printers.",
+    "homepage": "Keep approval notes beside the relevant page.\nFolioFerry keeps notes pinned to PDF pages, with CSV export. $19/month. Five pilot places; email support.\nCTA: Request a specimen proof",
+    "firstOutreach": "Hello, FolioFerry keeps proof notes attached to PDF pages. Reply PROOF for a specimen PDF with three pinned notes. Pilot access is $19/month. — FolioFerry"
+  },
+  "corrections": [
+    {
+      "artifact": "positioning",
+      "before": "an automated prepress checker",
+      "after": "a proof-note workspace",
+      "reason": "The product collects human comments; it cannot perform prepress checks."
+    },
+    {
+      "artifact": "homepage",
+      "before": "Catch print errors before production.",
+      "after": "Keep approval notes beside the relevant page.",
+      "reason": "Replace an unsupported production guarantee with the supported organization benefit."
+    },
+    {
+      "artifact": "firstOutreach",
+      "before": "Send a proof and we will detect its print errors.",
+      "after": "Reply PROOF for a specimen PDF with three pinned notes.",
+      "reason": "Offer the available demonstration instead of an unavailable diagnostic service."
+    }
+  ],
+  "review": {
+    "type": "model",
+    "status": "candidate",
+    "reviewer": "Codex (model author)",
+    "evidenceIds": []
+  },
+  "observedOutcomes": {
+    "status": "unknown",
+    "summary": "No real customer outcomes have been observed for this fictional case.",
+    "evidenceIds": [],
+    "measurementWindow": null,
+    "denominator": null,
+    "attributionLimits": null
+  },
+  "provenance": {
+    "createdBy": "model",
+    "evidenceIds": [
+      "folioferry-feature-boundary-generation"
+    ],
+    "notes": "Original fictional, model-authored learning candidate under learning/LICENSE (MIT); not expert-approved or human ground truth."
+  },
+  "evidence": [
+    {
+      "id": "folioferry-feature-boundary-generation",
+      "kind": "generation",
+      "reference": "learning/cases/folioferry-feature-boundary.json",
+      "note": "Original fiction created for this pipeline; not external research or evidence of customer results."
+    }
+  ]
+}

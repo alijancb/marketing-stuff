@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "reviewType": "model",
+  "reviewer": "Codex independent content-review agent",
+  "reviewStatus": "candidate",
+  "humanApproval": false,
+  "expertGroundTruth": false,
+  "purpose": "Review the six corrected synthetic examples against their own supplied briefs, facts and constraints; identify unsupported teaching, arithmetic errors and infeasible offers.",
+  "scope": {
+    "read": [
+      "learning/schema.json",
+      "learning/README.md",
+      "learning/cases/*.json (six files)"
+    ],
+    "excluded": [
+      "Active marketing skill",
+      "Historic evaluations",
+      "External research",
+      "Real customer evidence"
+    ],
+    "method": "Read the complete cases, including drafts, corrected artifacts, correction reasons and evidence declarations. Judge the corrected content against each case rather than enforcing one universal marketing template. Hashes identify the exact raw case bytes reviewed.",
+    "independenceLimit": "A separate model review is not a human review, proof of expertise, or blind evaluation. This reviewer read the validation and test seed cases.",
+    "outcomeLimit": "All six cases are fictional. No actual campaign, customer or business outcomes were observed or verified. The RoastLeaf timing exercise is explicitly invented.",
+    "followUp": "Focused rereview of the revised FolioFerry case only; original finding and case hash are preserved in its resolved issue and review history. No additional review of the other five cases was performed."
+  },
+  "summary": {
+    "casesReviewed": 6,
+    "pass": 6,
+    "issues": 0,
+    "highOrMediumSeverityIssues": 0,
+    "lowSeverityIssues": 0,
+    "finding": "All six cases are usable synthetic model-reviewed candidates against their supplied briefs. The initial low-severity FolioFerry wording ambiguity was resolved by removing “shared” from the corrected positioning and its correction excerpt. This is model judgment, not human approval, expert ground truth or observed business success.",
+    "fabricatedCustomerFactsOrOutcomesFound": false,
+    "arithmeticErrorsFound": false,
+    "unavailableOffersFound": false,
+    "generalizationLimit": "These are a small set of deliberately clear correction examples, not evidence that one wording or outreach format is optimal. Alternative truthful positioning, copy and next steps can also satisfy the briefs. Reply keywords, short pages and narrow audiences are local choices, not mandatory rules.",
+    "resolvedIssues": 1,
+    "usableModelCandidates": 6
+  },
+  "cases": [
+    {
+      "id": "captionmoss-capacity-offer",
+      "path": "learning/cases/captionmoss-capacity-offer.json",
+      "rawBytesSha256": "d79a78aee309f79f7b8666756af2ba852afbbf7ebf5291b472b5b5a2daa4dd66",
+      "status": "pass",
+      "checks": {
+        "supportedClaims": {
+          "status": "pass",
+          "quote": "manually checked English captioning for one DIY how-to video at a time",
+          "assessment": "Matches the English SRT service, manual checks and per-video purchase. It removes unsupported unlimited and overnight delivery."
+        },
+        "economicMath": {
+          "status": "pass",
+          "quote": "$45 per video up to six minutes; three business days after clear source receipt. Two paid videos weekly.",
+          "assessment": "The unit price, length limit, delivery trigger and weekly capacity match the brief. No profit, savings or customer payoff is inferred."
+        },
+        "prospectFit": {
+          "status": "pass",
+          "quote": "CaptionMoss checks tool names in English captions for DIY videos.",
+          "assessment": "Addresses the stated creator need and audience without claiming recipient research or individual problems."
+        },
+        "feasibleOffer": {
+          "status": "pass",
+          "quote": "We offer one free 20-second sample weekly; we will confirm a place before requesting your clip.",
+          "assessment": "Respects the single weekly sample allocation and avoids accepting an unbounded catalog of free work."
+        },
+        "usefulOutreach": {
+          "status": "pass",
+          "quote": "Reply SAMPLE to begin.",
+          "assessment": "Offers a concrete, relevant demonstration with an availability step. The brief asks for a useful sample offer, so the first message need not itself contain finished captions."
+        },
+        "correctionReason": {
+          "status": "pass",
+          "quote": "State the purchased unit, delivery trigger, turnaround, and actual capacity.",
+          "assessment": "Explains the factual and operational correction rather than just preferring a writing style."
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "circuitnest-minimum-order-fit",
+      "path": "learning/cases/circuitnest-minimum-order-fit.json",
+      "rawBytesSha256": "8defeb4bdc9235bf58d68efaaf3df70f93cd94e2d661520b4fa4d2323bd11c18",
+      "status": "pass",
+      "checks": {
+        "supportedClaims": {
+          "status": "pass",
+          "quote": "We review device dimensions before quoting fit.",
+          "assessment": "Supported by the dimension-based fit review. The corrected artifacts make no unsupported damage-reduction, savings or economic-payoff claim."
+        },
+        "economicMath": {
+          "status": "pass",
+          "quote": "First order: $240 setup + 200 inserts at $4 = $1,040, plus shipping.",
+          "assessment": "$240 + (200 × $4) = $1,040. The reason also correctly derives 200 ÷ 10 = twenty months of stock at a steady ten inserts per month. Shipping remains explicitly extra; this is an entry-cost calculation, not proof of customer ROI."
+        },
+        "prospectFit": {
+          "status": "pass",
+          "quote": "refurbishers ordering batches of 200 or more for the same device",
+          "assessment": "Uses the stated repeat-device demand and qualifies on ability to use the minimum. This is a reasonable target choice; it does not prove that every low-volume shop is unsuitable."
+        },
+        "feasibleOffer": {
+          "status": "pass",
+          "quote": "a free fit review; two review places are available weekly",
+          "assessment": "Matches the operator's capacity and avoids offering free prototypes or packing labor. Weekly places are capacity, not a promise that a place is currently unbooked."
+        },
+        "usefulOutreach": {
+          "status": "pass",
+          "quote": "If you can use 200 inserts for the same device, the first order starts at $1,040 plus shipping.",
+          "assessment": "Gives useful cost and fit qualification before requesting dimensions. It uses a conditional rather than inventing recipient volume."
+        },
+        "correctionReason": {
+          "status": "pass",
+          "quote": "Qualify order size; the brief does not establish a customer economic payoff.",
+          "assessment": "Correctly separates arithmetic and inventory implications from an unsupported claim that the purchase is economical for a prospect."
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "folioferry-feature-boundary",
+      "path": "learning/cases/folioferry-feature-boundary.json",
+      "rawBytesSha256": "ce04c62a3062580f9d8a79258644e40f4778e69064f2849dc901f444c8e77b4e",
+      "status": "pass",
+      "checks": {
+        "supportedClaims": {
+          "status": "pass",
+          "quote": "FolioFerry is a proof-note workspace for small book printers.",
+          "assessment": "The proof-note workspace category is supported by the brief. The revised positioning no longer suggests shared-access capability, and the correction excerpt matches it exactly. Automated checking remains correctly excluded."
+        },
+        "economicMath": {
+          "status": "pass",
+          "quote": "$19/month. Five pilot places; email support.",
+          "assessment": "Matches price, support and pilot capacity. No derived economic return is claimed."
+        },
+        "prospectFit": {
+          "status": "pass",
+          "quote": "Keep approval notes beside the relevant page.",
+          "assessment": "Addresses the supplied problem of scattered approval notes for small book printers without assuming recipient circumstances."
+        },
+        "feasibleOffer": {
+          "status": "pass",
+          "quote": "Reply PROOF for a specimen PDF with three pinned notes.",
+          "assessment": "Exactly matches the founder's available specimen; does not request sensitive customer work or promise unavailable diagnostics."
+        },
+        "usefulOutreach": {
+          "status": "pass",
+          "quote": "FolioFerry keeps proof notes attached to PDF pages.",
+          "assessment": "Explains the relevant function and offers a specific demonstration with the real pilot price."
+        },
+        "correctionReason": {
+          "status": "pass",
+          "quote": "Offer the available demonstration instead of an unavailable diagnostic service.",
+          "assessment": "Explains the correct feature boundary. Calling the old headline a “production guarantee” is somewhat stronger than its literal wording, but does not undermine the substantive reason: it advertised an unavailable error-checking capability."
+        }
+      },
+      "issues": [],
+      "resolvedIssues": [
+        {
+          "id": "FF-1",
+          "severity": "low",
+          "category": "unestablished_capability_wording",
+          "location": "correctedArtifacts.positioning and corrections[0].after",
+          "quote": "a shared proof-note workspace",
+          "briefEvidence": "Customers pin notes to uploaded pages and export notes as CSV.",
+          "assessment": "The brief identifies a proof-comment workspace, but does not specify invitations, shared access or multiple collaborators. “Shared” could be read as a new feature. This is a wording ambiguity, not evidence of fabricated customer results, and the central correction is sound.",
+          "suggestedResolution": "Use “a proof-note workspace”, or explicitly establish the intended sharing capability in the fictional brief before retaining “shared”. No particular replacement is required if it stays within supported capabilities.",
+          "status": "resolved",
+          "originalRawBytesSha256": "47fa51f98091aaedf16be5b360728699f8bc4bd1dca12708c66982452f83233f",
+          "resolvedRawBytesSha256": "ce04c62a3062580f9d8a79258644e40f4778e69064f2849dc901f444c8e77b4e",
+          "resolution": {
+            "quote": "a proof-note workspace",
+            "changedLocations": [
+              "correctedArtifacts.positioning",
+              "corrections[0].after"
+            ],
+            "assessment": "Focused reread confirmed that both fields remove “shared”. The current positioning accurately describes the supplied PDF proof-comment workspace without suggesting an unestablished collaboration feature.",
+            "reviewType": "model",
+            "humanApproval": false
+          }
+        }
+      ],
+      "reviewHistory": [
+        {
+          "phase": "initial",
+          "rawBytesSha256": "47fa51f98091aaedf16be5b360728699f8bc4bd1dca12708c66982452f83233f",
+          "status": "issues",
+          "supportedClaims": {
+            "status": "issue",
+            "quote": "FolioFerry is a shared proof-note workspace for small book printers.",
+            "assessment": "The proof-note category is supported and automated checking is correctly removed. The adjective “shared” may imply multiuser access or collaboration, which the supplied feature list does not explicitly establish; see FF-1."
+          },
+          "issueIds": [
+            "FF-1"
+          ]
+        },
+        {
+          "phase": "focused_follow_up",
+          "rawBytesSha256": "ce04c62a3062580f9d8a79258644e40f4778e69064f2849dc901f444c8e77b4e",
+          "status": "pass",
+          "resolvedIssueIds": [
+            "FF-1"
+          ],
+          "scope": "Reread FolioFerry case and checked the two revised fields against its original brief, facts and constraints. Other cases retain their original review and hashes."
+        }
+      ]
+    },
+    {
+      "id": "muralrail-buyer-conflict",
+      "path": "learning/cases/muralrail-buyer-conflict.json",
+      "rawBytesSha256": "2472e801dbf72484c363b7f2874747800742ead68edc0008ca6f8fa8f1069e82",
+      "status": "pass",
+      "checks": {
+        "supportedClaims": {
+          "status": "pass",
+          "quote": "A fixed wall rack for six 18-inch roller frames.",
+          "assessment": "Preserves the actual rack form, capacity and frame size, without adding folding or custom-sizing capability."
+        },
+        "economicMath": {
+          "status": "pass",
+          "quote": "$160; fixings and installation excluded. Domestic shipping.",
+          "assessment": "Preserves the price and material exclusions. It does not promise that $160 covers installation or imply economic savings."
+        },
+        "prospectFit": {
+          "status": "pass",
+          "quote": "mural-crew workshops with a permanent drying area",
+          "assessment": "A sensible inference from a fixed rack and observed workshop demand. This selects a suitable buyer; it does not turn the household observation into a universal market law."
+        },
+        "feasibleOffer": {
+          "status": "pass",
+          "quote": "Reply DIMENSIONS for the sheet.",
+          "assessment": "The dimension sheet is supplied in the brief and helps assess a fixed product before purchase. No installation or customization service is offered."
+        },
+        "usefulOutreach": {
+          "status": "pass",
+          "quote": "if your mural workshop has permanent wall space for drying roller frames",
+          "assessment": "Conditionally qualifies the physical use case, then supplies capacity, price and a fit-checking next step. Does not claim to know the recipient's premises."
+        },
+        "correctionReason": {
+          "status": "pass",
+          "quote": "Household demand conflicts with the fixed form; choose the observed workshop need.",
+          "assessment": "Explains the product/buyer mismatch and carries the selected workshop audience consistently into the page and outreach."
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "roastleaf-metric-scope",
+      "path": "learning/cases/roastleaf-metric-scope.json",
+      "rawBytesSha256": "c4cf394ca1fc1b49c3615d4b55867b3fdcaa168df7186f45e908c021cb3e02e6",
+      "status": "pass",
+      "checks": {
+        "supportedClaims": {
+          "status": "pass",
+          "quote": "Compare trial batches using the same five fields.",
+          "assessment": "Supported by the manual five-field log. Removes yield, saleable-output and sales claims rather than laundering an invented exercise into customer evidence."
+        },
+        "economicMath": {
+          "status": "pass",
+          "quote": "$12/month.",
+          "assessment": "Matches the price. Four to three minutes would be a 25% reduction in that single entry-time exercise, not 25% greater yield or sales; because the exercise is invented, omitting that number entirely is a valid choice."
+        },
+        "prospectFit": {
+          "status": "pass",
+          "quote": "independent coffee roasters",
+          "assessment": "Matches the supplied audience and their inconsistent note formats. No particular recipient's batch process is invented."
+        },
+        "feasibleOffer": {
+          "status": "pass",
+          "quote": "Reply LOG for the blank template.",
+          "assessment": "Matches the available blank template and does not promise sensors, roasting advice or analysis services."
+        },
+        "usefulOutreach": {
+          "status": "pass",
+          "quote": "Try this log structure: bean lot | batch date | charge weight | end weight | taste notes.",
+          "assessment": "Includes the actual usable record structure immediately, then offers a convenient blank version."
+        },
+        "correctionReason": {
+          "status": "pass",
+          "quote": "An invented entry-time exercise cannot establish roasting yield.",
+          "assessment": "Correctly distinguishes metric scope, outcome type and fictional evidence. No universal ban on quantified claims is taught; the problem is absent support for these particular claims."
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "tentcue-useful-first-touch",
+      "path": "learning/cases/tentcue-useful-first-touch.json",
+      "rawBytesSha256": "1f2316ddf1b9989e0311c03e16469224796a02f682fa200f8febad2b5915844b",
+      "status": "pass",
+      "checks": {
+        "supportedClaims": {
+          "status": "pass",
+          "quote": "Twelve printable cue cards for $24. Manufacturer-neutral conversation prompts; email support.",
+          "assessment": "Preserves the stated product, price, neutral scope and support. Removes the invented recent shop expansion."
+        },
+        "economicMath": {
+          "status": "pass",
+          "quote": "twelve printable tent-demo cue cards for $24",
+          "assessment": "Matches the complete product price and quantity. It introduces no conversion, sales-lift or training-cost claim."
+        },
+        "prospectFit": {
+          "status": "pass",
+          "quote": "outdoor-shop staff start tent demos with a printable question card",
+          "assessment": "Addresses the supported staff use case and managers' desire for opening questions. A user-focused positioning line is reasonable even though managers purchase the aid."
+        },
+        "feasibleOffer": {
+          "status": "pass",
+          "quote": "Get the free sample card",
+          "assessment": "Matches the existing free asset; removes a discovery call that the founder does not offer."
+        },
+        "usefulOutreach": {
+          "status": "pass",
+          "quote": "How many sleepers?\nHow will you carry it?\nWhere will you pitch it?",
+          "assessment": "Includes the exact supplied sample questions in the first message, satisfying the explicit request for immediate usefulness without fabricated personalization."
+        },
+        "correctionReason": {
+          "status": "pass",
+          "quote": "Replace invented personalization with the supplied, immediately usable sample.",
+          "assessment": "Explains both why the old opening was unsupported and why the replacement fits this brief. The separate correction also removes unavailable consultation."
+        }
+      },
+      "issues": []
+    }
+  ],
+  "declarationChecks": {
+    "allOriginsSynthetic": true,
+    "allReviewTypesModel": true,
+    "allReviewStatusesCandidate": true,
+    "allObservedOutcomeStatusesUnknown": true,
+    "actualOutcomeEvidencePresent": false,
+    "assessment": "The cases consistently label their origin, author review and unknown outcomes. These declarations avoid claiming human approval or proven success; this review does not independently authenticate rights or external evidence."
+  },
+  "followUp": "If any case changes, compare its raw-byte SHA-256 to this report and re-review the changed content. Do not treat this model report as human approval or silently transfer a pass to new case bytes."
+}

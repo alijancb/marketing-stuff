@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "stage": "knowledge connected to stuff 0.3 with reviewed decision methods; no model weight training performed",
+  "stage": "knowledge connected to stuff 0.3; local correction-data workflow with synthetic candidates; no model weight training performed",
   "scope": "English-language startup marketing, beginning with positioning, homepage copy, first-user acquisition and outreach; broader licensed methods retained with source metadata.",
   "layers": [
     {
@@ -27,8 +27,8 @@
     },
     {
       "name": "Reviewed task-to-result examples",
-      "status": "Not yet a validated training set",
-      "source": "Permissioned real briefs, drafts, human corrections and reasons, using the corpus as evidence",
+      "status": "Original synthetic model-review candidates under learning/cases; no human-approved real training cases yet",
+      "source": "Original fictional task-to-correction records; future permissioned real briefs, human corrections and reasons",
       "use": "Teach decisions and revision behavior: brief \u2192 supported positioning \u2192 homepage \u2192 outreach \u2192 correction.",
       "quality": "Do not label an unreviewed model answer as expert ground truth or a generated outreach message as a successful campaign."
     },
@@ -69,5 +69,17 @@
     "activeSkillUsesPackagedKnowledge": true,
     "portableEditionEmbeddedResearchCards": 7,
     "localCorpusRecords": 674
+  },
+  "localWorkflow": {
+    "guide": "learning/README.md",
+    "schema": "learning/schema.json",
+    "cases": "learning/cases/",
+    "report": "learning/report.json",
+    "protectedEvaluationManifest": "learning/protected-evals.json",
+    "validationCommand": "npm run validate:learning",
+    "buildCommand": "npm run build:learning",
+    "defaultExport": "Only train-split real cases with declared permission evidence and human approval evidence",
+    "syntheticExport": "Explicit --include-synthetic; remains labeled model candidate, never expert ground truth",
+    "remoteTrainingPerformed": false
   }
 }
