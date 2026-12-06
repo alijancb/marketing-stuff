@@ -1,0 +1,11 @@
+organization_id,experiment_id,segment,message_version,first_sent_at,delivery,reply,outcome
+a1,agency-test,agencies,A,2026-12-01,delivered,positive,none
+a2,agency-test,agencies,A,2026-12-01,delivered,positive,none
+a3,agency-test,agencies,A,2026-12-01,delivered,negative,none
+a4,agency-test,agencies,A,2026-12-01,delivered,no_reply,none
+a5,agency-test,agencies,A,2026-12-01,delivered,no_reply,none
+a6,agency-test,agencies,A,2026-12-01,delivered,no_reply,none
+a7,agency-test,agencies,A,2026-12-01,bounced,no_reply,none
+a8,agency-test,agencies,A,2026-12-01,unknown,unknown,unknown
+b1,founder-test,founders,B,2026-11-20,delivered,positive,none
+b2,founder-test,founders,B,2026-11-20,delivered,opt_out,none

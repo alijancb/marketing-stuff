@@ -1,14 +1,14 @@
-![stuff — Marketing work, connected.](docs/assets/stuff-header.svg)
+![stuff — Marketing engineering for your first customers.](docs/assets/stuff-header.svg)
 
 # stuff
 
-**One marketing skill for your AI. From positioning to homepage to outreach.**
+**Marketing engineering for your first customers.**
 
-Give stuff your product facts, customer evidence, and constraints. It helps choose a direction and carry the same buyer, promise, offer, and next action through the work—so your homepage and first message tell the same story.
+Give stuff your product facts, customer evidence, and constraints. Find a reachable segment, prepare useful outreach, and use the replies to decide what to do next. Keep the buyer, evidence, offer, and results connected across attempts.
 
 Copy it into a conversation with your AI and start with the task you need done. No terminal, upstream signup, or marketing account required.
 
-**v0.3** · 35 selected MIT source skills · 8 methods · 674 local knowledge records · 7 research cards in the paste edition
+**v0.4** · 37 selected MIT source skills · 9 methods · 720 local knowledge records · 7 research cards in the paste edition
 
 [Copy the skill](public/stuff.txt) · [Complete package](skills/stuff/) · [Source manifest](data/stuff-sources.json) · [Changelog](CHANGELOG.md)
 
@@ -19,7 +19,7 @@ Copy it into a conversation with your AI and start with the task you need done. 
 3. Add your brief. Start with this:
 
 ```text
-Use stuff to connect my positioning, homepage, and first outreach message.
+Use stuff to help me find my first customers.
 
 Product: [what it actually does, and what it cannot do]
 Customer: [who it is for and the situation they are in]
@@ -28,13 +28,14 @@ Evidence: [customer words, observations, or results I can support]
 Offer: [price, trial, and the action I want someone to take]
 Constraints: [time, budget, access, and anything I cannot promise]
 
-Choose one direction and explain the tradeoff. Then write a homepage
-headline, supporting copy, CTA, and a first outreach message with a
-small useful example. Label assumptions and keep every claim within
-the facts. Finish with the smallest useful test.
+Choose one reachable segment and explain the tradeoff. Qualify the
+candidates I provide, or research them if browsing is available.
+Write a message and a small useful sample within my capacity.
+Define what we should learn and when to review the results.
+Label assumptions; never invent prospects or verified contact details.
 ```
 
-Small tasks work too: “Rewrite this headline without promising automatic reporting.”
+Come back with the replies: “Here are the results and the messages we sent. What should I continue, change, or stop? Write the next useful message.” Small edits work too.
 
 For a file-capable agent, copy the complete [`skills/stuff/`](skills/stuff/) folder and have it read [`SKILL.md`](skills/stuff/SKILL.md). Keep the references, knowledge, license, and notices together. The package includes local search; the paste edition contains its seven selected cards. Both depend on your AI host's available tools and context capacity.
 
@@ -42,6 +43,7 @@ For a file-capable agent, copy the complete [`skills/stuff/`](skills/stuff/) fol
 
 | Work | Useful output |
 | --- | --- |
+| [First customers](skills/stuff/references/first-customers.md) | Qualified shortlist, executable offer, outreach drafts, and an evidence-based next decision |
 | [Positioning and research](skills/stuff/references/context-and-strategy.md) | A buyer, current alternative, supported promise, and clear tradeoff |
 | [Copy and conversion](skills/stuff/references/writing-and-conversion.md) | Homepage sections, landing pages, and focused edits |
 | [Content and search](skills/stuff/references/content-and-search.md) | Content briefs, SEO recommendations, and AI-search hypotheses |
@@ -51,25 +53,30 @@ For a file-capable agent, copy the complete [`skills/stuff/`](skills/stuff/) fol
 | [Measurement](skills/stuff/references/measurement-and-experiments.md) | Defined metrics, experiment plans, and qualified conclusions |
 | [Paid audits](skills/stuff/references/paid-audits.md) | Analysis of supplied Google or Meta exports |
 
-The core [connected workflow](skills/stuff/references/positioning-to-outreach.md) passes decisions between these tasks. It asks for a usable artifact and a feasible next step, including when the honest finding is that the product lacks a clear advantage.
+The [first-customers workflow](skills/stuff/references/first-customers.md) keeps evidence, qualification, message versions, observations, and next decisions together. It supports manual runs and user-provided lists without a CRM. The [positioning → homepage → outreach workflow](skills/stuff/references/positioning-to-outreach.md) remains available when the task calls for it.
+
+The complete package also includes an optional offline [outreach reviewer](skills/stuff/scripts/review_outreach.py). It reconciles a normalized CSV with explicit denominators, unknown statuses, observation windows, and organization-level follow-up holds. It does not read inboxes or declare an experiment winner. [Schema and usage](skills/stuff/references/first-customers.md#review-replies-and-decide-what-to-do-next).
 
 ## A small example
 
-**Fictional input:** YardNote turns pasted job notes into draft customer updates for solo landscapers who currently write each message from scratch. It costs $9/month. The landscaper reviews and sends each update; there is no automatic delivery. Example note: “Front hedge trimmed. Clippings bagged by gate.”
+**Fictional input:** A tool turns pasted meeting notes into draft client updates. The founder can make two samples this week; there is no automatic sending or customer proof yet. A supplied studio owner says they rewrite notes every Friday. Another requires an integration the product does not offer.
 
-An illustrative connected result:
+An illustrative result:
 
-- **Positioning:** Customer-update drafting for solo landscapers who currently write each message from scratch.
-- **Homepage:** “Job finished. Customer update drafted.” Turn your job notes into a clear message. Review it, then send it yourself. **CTA:** “Draft an update.”
-- **Outreach:** “I’m building YardNote for solo landscapers. It turns ‘Front hedge trimmed. Clippings bagged by gate’ into ‘Your front hedge is trimmed, and the clippings are bagged by the gate.’ You review and send it yourself. Would that be useful after your next job?”
+- **Select:** Start with the studio whose stated workflow fits; exclude the integration-dependent prospect. Keep the evidence attached to that decision.
+- **Make:** Draft a short message with an example using invented notes, so the recipient need not share confidential data to see the output.
+- **Review:** When replies arrive, distinguish requests for samples, missing capabilities, opt-outs, and silence. Keep follow-ups out of existing conversations and respect the two-sample limit.
+- **Continue:** Revise the qualification rule or message based on the actual replies, retaining what was tried and why.
 
-The same product limit survives all three artifacts. This example illustrates the workflow; it is not customer evidence or a measured result.
+This illustrates the process. It is not evidence that the tool gets customers, or that a skill outperforms ordinary chat.
 
 ## What backs it
 
-The methods adapt **35 selected skills from four revision-pinned MIT repositories**. The complete package includes **674 attributed knowledge records**; the portable edition embeds **seven original research cards**. Sources, dates, limits, hashes, and required notices are preserved. [Inspect the sources](data/stuff-sources.json) or [the corpus manifest](knowledge/stuff/manifest.json).
+The methods adapt **37 selected skills from four revision-pinned MIT repositories**. The complete package includes **720 attributed knowledge records**; the portable edition embeds **seven original research cards**. Sources, dates, limits, hashes, and required notices are preserved. [Inspect the sources](data/stuff-sources.json) or [the corpus manifest](knowledge/stuff/manifest.json).
 
-The latest comparison used three cases and nine first answers. It found **no decisive practical advantage over ordinary AI given the same evidence**. It did identify one support-limit correction relative to v0.2. [Read the protocol, results, and limits](docs/stuff-v03-verification.md).
+The v0.3 comparison used three cases and nine first answers. It found **no decisive practical advantage over ordinary AI given the same evidence**. It did identify one support-limit correction relative to v0.2. [Read the protocol, results, and limits](docs/stuff-v03-verification.md).
+
+The v0.4 development check used two fresh fictional tasks: first-customer outreach and reply review. Both conditions met the practical checklist, with no clear advantage established. The new offline helper has 12 tests; it adds repeatable computation without promising better marketing outcomes. [See the first outputs and verification](docs/stuff-v04-verification.md).
 
 Without browsing or supplied data, stuff works from your context. It does not gain account access, send campaigns, or verify unavailable results just because you paste it into a chat.
 

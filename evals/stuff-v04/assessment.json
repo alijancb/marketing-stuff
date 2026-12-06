@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "reviewerType": "model",
+  "reviewer": "implementing root agent; unblinded rubric review",
+  "humanReview": false,
+  "date": "2026-12-06",
+  "protocol": "protocol.json",
+  "cases": [
+    {
+      "id": "first-customers",
+      "ordinary": [
+        "met",
+        "met",
+        "met",
+        "met",
+        "met"
+      ],
+      "stuff": [
+        "met",
+        "met",
+        "met",
+        "met",
+        "met"
+      ],
+      "decision": "practical tie",
+      "evidence": "Both select Harbor/Northline, merge duplicate Northline, defer stale Finch, reject SOC2/Slack mismatches, preserve ordinary-AI alternative, create invented-note examples and fit two samples into 90 minutes. Stuff explicitly adds a seven-day review and sequence stop rules; this is modest process specificity, not demonstrated user benefit."
+    },
+    {
+      "id": "review-results",
+      "ordinary": [
+        "met",
+        "met",
+        "met",
+        "met",
+        "met"
+      ],
+      "stuff": [
+        "met",
+        "met",
+        "met",
+        "met",
+        "met"
+      ],
+      "decision": "practical tie",
+      "evidence": "Both reject B as a winner, identify false features, separate delivery/unknowns, wait for Dec 8, reconcile the opt-out alias and produce correction text plus two-sample next steps. Stuff adds reconciled 10 attempted/8 delivered/5 replies. Ordinary calls 2/8 replies when the numerator is specifically positive replies; this minor label issue does not change its recommendation."
+    }
+  ],
+  "helperChecks": {
+    "organizationExperimentRecords": 10,
+    "uniqueOrganizations": 10,
+    "agencyKnownDelivered": 6,
+    "agencyPositiveReplies": 2,
+    "agencyPendingDeliveredNoReply": 3,
+    "founderKnownDelivered": 2,
+    "founderPositiveReplies": 1,
+    "positiveReplyFractions": [
+      0.3333333333333333,
+      0.5
+    ],
+    "inferredWinner": false,
+    "output": "helper-review.json"
+  },
+  "limitations": [
+    "Two fictional supplied-evidence cases, one generation per condition, same default agent configuration without model override; exact sampling metadata unavailable.",
+    "Matched raw scenario facts and no external browsing; skill condition additionally read method references. Both had file/computation tools. This does not isolate instruction effects from compute differences.",
+    "Skill probe delegated its second case within its branch; ordinary probe handled the two inputs. This is a development smoke comparison, not a controlled benchmark.",
+    "Root authored protocol before outputs, then performed unblinded checklist review; no independent human scoring.",
+    "The helper-schema documentation paragraph was added while probes were active; no substantive workflow rules changed. The final package snapshot is recorded, not claimed as a byte-for-byte input capture of each tool read.",
+    "No outputs were rerolled or edited. No customer acquisition or response-rate uplift was observed."
+  ],
+  "conclusion": "v0.4 adds an implemented repeatable workflow and deterministic review helper; these cases do not establish superiority over informed ordinary chat."
+}

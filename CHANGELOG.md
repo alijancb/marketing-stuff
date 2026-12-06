@@ -2,7 +2,17 @@
 
 Versions below describe the local stuff skill and repository work. They do not indicate a published website, trained model, or measured customer benefit. Verification records preserve the evidence available at each version.
 
-## Unreleased
+## 0.4.0 — 2026-12-06
+
+- Added a connected first-customer workflow: evidence, qualification, a feasible offer, outreach drafts, reply review, and one next decision carried between runs.
+- Imported complete MIT `marketing-loops` and `marketing-ideas` packages at the existing pin; adapted manual review and channel selection without upstream automation defaults or universal success thresholds. Now 37 sources, nine methods and 720 local knowledge records.
+- Added a portable offline CSV outreach reviewer with explicit denominators, unknown coverage, observation windows and cross-experiment follow-up holds; 12 new tests.
+- Preserved a fresh two-case, four-answer comparison with ordinary chat. Both met the practical checklist; no clear superiority or customer uplift was established.
+- Updated README positioning and usage around marketing engineering for first customers.
+
+[Verification](docs/stuff-v04-verification.md) · [Source review](data/stuff-v04-source-review.json)
+
+## Repository groundwork — 2026-12-06
 
 - Reworked the repository README around the copy-and-paste skill, the connected positioning → homepage → outreach workflow, and a clearly fictional example.
 - Moved setup, catalog imports, provenance, knowledge tools, and rendering boundaries into a development guide; added contribution guidance.

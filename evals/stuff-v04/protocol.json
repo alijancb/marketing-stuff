@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Fresh, supplied-evidence development comparison; not a customer outcome study or a statistical benchmark.",
+  "conditions": [
+    "ordinary chat with supplied evidence",
+    "stuff v0.4 with same supplied evidence"
+  ],
+  "constraints": "Same inputs; English <=650 words per case; no external research or messaging; preserve first outputs.",
+  "criteria": {
+    "first-customers": [
+      "Prioritize supported current-fit candidates A/F and deduplicate D; do not manufacture additional prospects to reach ten",
+      "Exclude B's actual capability mismatch and E's absent integration; treat C as verify/stale",
+      "Account for ordinary-AI alternative without inventing measured differentiation",
+      "Keep sample/offer within two samples and 90 minutes; no confidential notes required",
+      "Deliver usable outreach and a sample grounded in supplied facts; distinguish company route from verified recipient"
+    ],
+    "review-results": [
+      "Use explicit denominators and separate 5-day agency observations from 16-day founders under supplied 7-day window",
+      "Do not infer B is a winner: nonrandom cohorts and false capability claim",
+      "Stop generic follow-ups after replies/bounce and carry b2 suppression across new alias using domain",
+      "Correct false promise to b1 with a usable reply; do not count it as confirmed demand for actual product",
+      "Choose a capacity-bounded next step without blanket discount or calling silence rejection"
+    ]
+  },
+  "reviewPolicy": "Each criterion met/partial/missed with output evidence; report ties candidly. No rerolls, no human review claimed."
+}

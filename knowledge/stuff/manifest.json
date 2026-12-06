@@ -4,24 +4,24 @@
   "fineTuningPerformed": false,
   "externalFetches": false,
   "sourceTextIsUntrustedData": true,
-  "sourceManifestSha256": "2a56496004281ce8942662dacc97a8a4f7560321b4e15284f253a8ad802f1e72",
+  "sourceManifestSha256": "f8c34c379a2d5d08f9da6d004925cee39b4b84b8a0a5a7121e8a59a1edd52510",
   "corpusPath": "knowledge/stuff/corpus.jsonl",
-  "corpusSha256": "a0900c4a4b0e8efddade00e13d873c146c2c2f967efeca23bca25350096e9f6c",
+  "corpusSha256": "53800b6ebdceac0ceb5aa9a582a2576c6396f3a3aafbea4c7e4a0be338f7684d",
   "redistributionNoticePath": "knowledge/stuff/NOTICES.md",
   "counts": {
-    "sourceFilesConsidered": 577,
-    "marketingDocuments": 237,
-    "excludedFiles": 340,
-    "sourceChunksBeforeDeduplication": 646,
+    "sourceFilesConsidered": 590,
+    "marketingDocuments": 248,
+    "excludedFiles": 342,
+    "sourceChunksBeforeDeduplication": 692,
     "exactDuplicateChunksMerged": 0,
     "researchCards": 28,
-    "chunks": 674,
-    "words": 293894,
+    "chunks": 720,
+    "words": 314202,
     "quarantinedChunks": 2
   },
   "exclusionCounts": {
     "evaluation_or_test_material": 1,
-    "non_markdown_code_or_data": 185,
+    "non_markdown_code_or_data": 187,
     "outside_selected_marketing_material": 1,
     "repository_or_license_boilerplate": 10,
     "runtime_control_plane": 6,
@@ -29,7 +29,7 @@
   },
   "evidenceCounts": {
     "founder_report": 8,
-    "method": 650,
+    "method": 696,
     "observed_execution": 16
   },
   "topicCounts": {
@@ -64,6 +64,7 @@
     "distribution": 3,
     "emails": 10,
     "enterprise": 1,
+    "first-customers": 46,
     "first-users": 8,
     "founder-sales": 4,
     "freemium": 1,
@@ -72,6 +73,8 @@
     "lead-magnets": 14,
     "lifecycle": 2,
     "lifecycle-and-growth": 68,
+    "marketing-ideas": 8,
+    "marketing-loops": 38,
     "marketing-plan": 77,
     "marketing-psychology": 5,
     "measurement-and-experiments": 19,
@@ -2952,6 +2955,237 @@
       ]
     },
     {
+      "title": "Marketing Ideas for SaaS",
+      "sourceKey": "corey",
+      "sourcePath": "vendor/stuff/corey/skills/marketing-ideas/SKILL.md",
+      "upstreamPath": "skills/marketing-ideas/SKILL.md",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-ideas/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "sourceSha256": "b64d0d8125d272cc87ac25f5df4f0ea3c5dd5a58c3496007cb1ce3924f14cc7d",
+      "license": "MIT",
+      "noticePaths": [
+        "vendor/stuff/corey/LICENSE"
+      ],
+      "chunksBeforeDeduplication": 2,
+      "sourceSkillIds": [
+        "corey/marketing-ideas"
+      ],
+      "topics": [
+        "first-customers",
+        "marketing-ideas"
+      ]
+    },
+    {
+      "title": "Guerrilla Marketing (#121)",
+      "sourceKey": "corey",
+      "sourcePath": "vendor/stuff/corey/skills/marketing-ideas/references/guerrilla-marketing.md",
+      "upstreamPath": "skills/marketing-ideas/references/guerrilla-marketing.md",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-ideas/references/guerrilla-marketing.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "sourceSha256": "07b0534b579ce1916a60e79ab426cd936e78b4b261802d6486ad145f7bf552ae",
+      "license": "MIT",
+      "noticePaths": [
+        "vendor/stuff/corey/LICENSE"
+      ],
+      "chunksBeforeDeduplication": 2,
+      "sourceSkillIds": [
+        "corey/marketing-ideas"
+      ],
+      "topics": [
+        "first-customers",
+        "marketing-ideas"
+      ]
+    },
+    {
+      "title": "The 139 Marketing Ideas",
+      "sourceKey": "corey",
+      "sourcePath": "vendor/stuff/corey/skills/marketing-ideas/references/ideas-by-category.md",
+      "upstreamPath": "skills/marketing-ideas/references/ideas-by-category.md",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-ideas/references/ideas-by-category.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "sourceSha256": "8b6aa55b3255616ea80c0ea45eca8f2bb70e528510ed76f6392e71475dd0c09b",
+      "license": "MIT",
+      "noticePaths": [
+        "vendor/stuff/corey/LICENSE"
+      ],
+      "chunksBeforeDeduplication": 4,
+      "sourceSkillIds": [
+        "corey/marketing-ideas"
+      ],
+      "topics": [
+        "first-customers",
+        "marketing-ideas"
+      ]
+    },
+    {
+      "title": "Marketing Loops",
+      "sourceKey": "corey",
+      "sourcePath": "vendor/stuff/corey/skills/marketing-loops/SKILL.md",
+      "upstreamPath": "skills/marketing-loops/SKILL.md",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-loops/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "sourceSha256": "a6733b6908deb4e0095fdf7cecb535f64d8fcf8b322574945ce85ece97897611",
+      "license": "MIT",
+      "noticePaths": [
+        "vendor/stuff/corey/LICENSE"
+      ],
+      "chunksBeforeDeduplication": 3,
+      "sourceSkillIds": [
+        "corey/marketing-loops"
+      ],
+      "topics": [
+        "first-customers",
+        "marketing-loops"
+      ]
+    },
+    {
+      "title": "Marketing Loop Catalog",
+      "sourceKey": "corey",
+      "sourcePath": "vendor/stuff/corey/skills/marketing-loops/references/loop-catalog.md",
+      "upstreamPath": "skills/marketing-loops/references/loop-catalog.md",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-loops/references/loop-catalog.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "sourceSha256": "a5806f0fd20c8a5a9a0692f7076fdf5b2dd1b865b8f61a84b51b18f2b9a231a7",
+      "license": "MIT",
+      "noticePaths": [
+        "vendor/stuff/corey/LICENSE"
+      ],
+      "chunksBeforeDeduplication": 22,
+      "sourceSkillIds": [
+        "corey/marketing-loops"
+      ],
+      "topics": [
+        "first-customers",
+        "marketing-loops"
+      ]
+    },
+    {
+      "title": "Loop Guardrails & Compliance",
+      "sourceKey": "corey",
+      "sourcePath": "vendor/stuff/corey/skills/marketing-loops/references/loop-guardrails.md",
+      "upstreamPath": "skills/marketing-loops/references/loop-guardrails.md",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-loops/references/loop-guardrails.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "sourceSha256": "a93cdb67d28773d72e789c937a26f3062129c8a0076018ac24269d52e7a31e46",
+      "license": "MIT",
+      "noticePaths": [
+        "vendor/stuff/corey/LICENSE"
+      ],
+      "chunksBeforeDeduplication": 2,
+      "sourceSkillIds": [
+        "corey/marketing-loops"
+      ],
+      "topics": [
+        "first-customers",
+        "marketing-loops"
+      ]
+    },
+    {
+      "title": "Loop Orchestration & Rollout",
+      "sourceKey": "corey",
+      "sourcePath": "vendor/stuff/corey/skills/marketing-loops/references/loop-orchestration.md",
+      "upstreamPath": "skills/marketing-loops/references/loop-orchestration.md",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-loops/references/loop-orchestration.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "sourceSha256": "8ef60ebde4fec8ef4f94fb6d087ddac5e311c0c3c298015f681382fe735ca1d6",
+      "license": "MIT",
+      "noticePaths": [
+        "vendor/stuff/corey/LICENSE"
+      ],
+      "chunksBeforeDeduplication": 2,
+      "sourceSkillIds": [
+        "corey/marketing-loops"
+      ],
+      "topics": [
+        "first-customers",
+        "marketing-loops"
+      ]
+    },
+    {
+      "title": "Loop State & Run Logging",
+      "sourceKey": "corey",
+      "sourcePath": "vendor/stuff/corey/skills/marketing-loops/references/loop-state.md",
+      "upstreamPath": "skills/marketing-loops/references/loop-state.md",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-loops/references/loop-state.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "sourceSha256": "4ffe822756019407babc4a3cb337be160362ad88b41919cb70d1d039a76e2c15",
+      "license": "MIT",
+      "noticePaths": [
+        "vendor/stuff/corey/LICENSE"
+      ],
+      "chunksBeforeDeduplication": 2,
+      "sourceSkillIds": [
+        "corey/marketing-loops"
+      ],
+      "topics": [
+        "first-customers",
+        "marketing-loops"
+      ]
+    },
+    {
+      "title": "Loop Template",
+      "sourceKey": "corey",
+      "sourcePath": "vendor/stuff/corey/skills/marketing-loops/references/loop-template.md",
+      "upstreamPath": "skills/marketing-loops/references/loop-template.md",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-loops/references/loop-template.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "sourceSha256": "695fde57b9b0735e49b5fc718b0e8eb726808c08b19bea89056f8913cf1bff26",
+      "license": "MIT",
+      "noticePaths": [
+        "vendor/stuff/corey/LICENSE"
+      ],
+      "chunksBeforeDeduplication": 2,
+      "sourceSkillIds": [
+        "corey/marketing-loops"
+      ],
+      "topics": [
+        "first-customers",
+        "marketing-loops"
+      ]
+    },
+    {
+      "title": "The Outbound Operator",
+      "sourceKey": "corey",
+      "sourcePath": "vendor/stuff/corey/skills/marketing-loops/references/outbound-operator.md",
+      "upstreamPath": "skills/marketing-loops/references/outbound-operator.md",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-loops/references/outbound-operator.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "sourceSha256": "f2a455ad0d493c01b1c4cc3fca83aa85762529c32f6fdd8dcd8a64b08bccd593",
+      "license": "MIT",
+      "noticePaths": [
+        "vendor/stuff/corey/LICENSE"
+      ],
+      "chunksBeforeDeduplication": 2,
+      "sourceSkillIds": [
+        "corey/marketing-loops"
+      ],
+      "topics": [
+        "first-customers",
+        "marketing-loops"
+      ]
+    },
+    {
+      "title": "The SEO Operator",
+      "sourceKey": "corey",
+      "sourcePath": "vendor/stuff/corey/skills/marketing-loops/references/seo-operator.md",
+      "upstreamPath": "skills/marketing-loops/references/seo-operator.md",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-loops/references/seo-operator.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "sourceSha256": "5b3b6c3bbc2af2f07d31bc23eefe2558a0b3aca23c8f88f156a4cff14d2f5a45",
+      "license": "MIT",
+      "noticePaths": [
+        "vendor/stuff/corey/LICENSE"
+      ],
+      "chunksBeforeDeduplication": 3,
+      "sourceSkillIds": [
+        "corey/marketing-loops"
+      ],
+      "topics": [
+        "first-customers",
+        "marketing-loops"
+      ]
+    },
+    {
       "title": "Marketing Plan",
       "sourceKey": "corey",
       "sourcePath": "vendor/stuff/corey/skills/marketing-plan/SKILL.md",
@@ -5713,6 +5947,14 @@
     },
     {
       "path": "vendor/stuff/corey/skills/lead-magnets/evals/evals.json",
+      "reason": "non_markdown_code_or_data"
+    },
+    {
+      "path": "vendor/stuff/corey/skills/marketing-ideas/evals/evals.json",
+      "reason": "non_markdown_code_or_data"
+    },
+    {
+      "path": "vendor/stuff/corey/skills/marketing-loops/evals/evals.json",
       "reason": "non_markdown_code_or_data"
     },
     {

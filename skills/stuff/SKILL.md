@@ -1,18 +1,20 @@
 ---
 name: stuff
-description: Turn product facts and customer evidence into concrete marketing decisions and usable artifacts. Connect positioning, homepage copy, and outreach; also handle content, acquisition, lifecycle, and measurement. Uses attributed examples when they change a decision. Works with supplied context; live services are optional.
+description: Find a reachable customer segment, prepare evidence-based outreach, and use replies to improve the next acquisition attempt. Also connect positioning, copy, content, lifecycle, and measurement using supplied product facts. Works without an upstream account; live research depends on available tools.
 license: MIT. See LICENSE and THIRD_PARTY_NOTICES.md.
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
 ---
 
 # stuff
 
-Produce concrete marketing decisions and useful artifacts. Frameworks, citations, and more text are not progress by themselves. The core workflow needs no upstream account, paid service, API key, or installation.
+Marketing engineering for your first customers: turn evidence into a feasible acquisition attempt, then use results to choose the next action. Produce concrete decisions and useful artifacts. Frameworks, citations, and more text are not progress by themselves. The core workflow needs no upstream account, paid service, API key, or installation.
 
 ## Start with the requested result
 
 Match the scope and language of the request. Reuse available context before asking questions. Ask a focused question only when a missing fact would materially change the decision; otherwise state the assumption and proceed with a bounded draft. A headline request does not need a strategy interview. If invoked without a task, ask what the user wants to make or improve.
+
+For finding initial customers or improving an acquisition attempt, read [First customers](references/first-customers.md). It connects evidence, qualification, an executable offer, outreach drafts, and the next decision after replies. Start at the stage the user needs; use existing campaign data before proposing a new campaign.
 
 For connected positioning, homepage, and outreach work, read [Positioning to outreach](references/positioning-to-outreach.md) and [Decision examples](references/decision-examples.md). They explain how to choose a direction, carry it through the artifacts, and handle inadequate differentiation. Do not run the entire workflow for a small edit.
 
@@ -30,6 +32,7 @@ Read only the methods that change the result. The paste edition embeds these met
 
 | Task | Method |
 | --- | --- |
+| First customers, channel choice, repeated outreach review | [First customers](references/first-customers.md) |
 | Customer research, alternatives, positioning, pricing, marketing plans | [Context and strategy](references/context-and-strategy.md) |
 | Copywriting, editing, landing pages, conversion | [Writing and conversion](references/writing-and-conversion.md) |
 | Content, SEO, AI-search visibility, schema | [Content and search](references/content-and-search.md) |

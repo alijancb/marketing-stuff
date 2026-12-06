@@ -1,0 +1,51 @@
+Start with Harbor Workshop and Northline Studio. Your best initial segment is small design studios that write recurring client updates from meeting notes and find the rewriting or preservation of decisions and owners frustrating. These two are plausible prospects, not proven buyers. This list cannot supply ten customers; use it to test whether anyone will pay before expanding.
+
+Who deserves contact
+
+• F, Harbor Workshop: first priority. R7 is recent and describes a specific failure of their existing AI workflow. A consistent draft may address that problem, but you must demonstrate it. Use the public business email; delivery is unverified.
+• A, Northline Studio: second priority. R1 is recent, directly relevant pain. Use the public contact form. Their confidentiality requirements remain unknown.
+• C, Finch Design: defer. R4 is almost three years old. A current workflow check would be reasonable later, but it does not merit one of this week's two samples.
+• B, Elm Advisory: do not contact for this offer. Their SOC2 requirement is an explicit mismatch; the reporting role does not overcome it.
+• D: merge with A. Same domain, same organization; do not send twice.
+• E, Orbit App: do not contact for this offer. Their current AI prompt works, and their stated need is automatic Slack collection, which RelayBrief lacks.
+
+Two messages you can use today
+
+To Harbor's public business email:
+Subject: Decisions and owners in client updates
+
+Hi Harbor team,
+
+You mentioned on December 4 that AI-written client updates lose decisions and owners. I'm building RelayBrief: paste meeting notes and get a draft weekly client update that a person reviews and sends. It's $19/month.
+
+Here's an illustration using invented notes, not your client information:
+
+Decision: Mina approved the homepage layout.
+Next step: Theo to send mobile revisions Thursday.
+Open decision: Annual billing copy needs a client decision; no owner or deadline is specified in the notes.
+
+You can also do this in an ordinary AI chat. I'm testing whether a repeatable update workflow is useful enough to pay for. Would you like a short walkthrough to compare it with your current approach? No confidential notes needed.
+
+To Northline's public contact form:
+
+Hi Northline team,
+
+Your December 2 post about rewriting meeting notes into Friday client updates caught my attention. I'm building RelayBrief to turn pasted notes into a draft that you review and send. It costs $19/month.
+
+For example, using entirely invented notes:
+
+This week: Mina approved the homepage layout.
+Next: Theo will send mobile revisions Thursday.
+Client input needed: A decision on annual billing copy. The notes don't give an owner or deadline.
+
+I haven't measured time savings, and ordinary AI chat can do this too. Would you like to see whether this workflow makes your Friday updates easier? We can use invented notes throughout, so you don't need to share client information.
+
+Use your 90 minutes
+
+Spend 10 minutes checking the supplied contact routes and removing the duplicate, 30 producing and checking these two samples, 20 personalizing and submitting the messages, 15 preparing a short walkthrough and paid-use invitation, and 15 recording outcomes and planning one follow-up if appropriate. Never imply an unverified email was delivered.
+
+The path toward ten
+
+Track unique organizations, delivery, replies, demonstrated workflow fit, paid offers and actual payments. A reply is not a customer. For interested prospects, establish update frequency, what their current AI workflow fails to do, confidentiality requirements and willingness to pay $19. Explain there is no Slack sync, automatic sending, recording or SOC2 certification before they commit.
+
+Expand in small batches toward studios with current, specific evidence of the same problem. If both prospects prefer their existing AI workflow, investigate why before increasing volume or changing price. There is no evidence yet for a conversion forecast or a promise of ten customers.

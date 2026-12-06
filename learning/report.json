@@ -289,6 +289,50 @@
     {
       "path": "evals/stuff-v03/v03-skill.txt",
       "sha256": "20ade300d9ae9f9f479be59cbfd127996eddd4e52c73089071a17b6301d905af"
+    },
+    {
+      "path": "evals/stuff-v04/assessment.json",
+      "sha256": "1b092e1f27d7d4b87ff14153a13e8dfff67b61dfba8cd2935f952b9b4d312c17"
+    },
+    {
+      "path": "evals/stuff-v04/helper-review.json",
+      "sha256": "4b5d308b2419b9cddecc517029b2b47a50ee8807734abc12339abf1c59027bca"
+    },
+    {
+      "path": "evals/stuff-v04/inputs/first-customers.txt",
+      "sha256": "c9d399fa9e42153cc350bde3190d1f3ca71df85be605dfba5eb925da43d83a84"
+    },
+    {
+      "path": "evals/stuff-v04/inputs/outreach.csv",
+      "sha256": "2302a866080a70dfec9fedd2e1bff64d0bd7396b9e779d2d9a3c2c3e98f89feb"
+    },
+    {
+      "path": "evals/stuff-v04/inputs/review-results.txt",
+      "sha256": "432ffeefd93afad0de6c277eaa5888c15c62f73152be3c4181fbc271748da925"
+    },
+    {
+      "path": "evals/stuff-v04/outputs/first-customers--ordinary.txt",
+      "sha256": "ae770f00e89432bf3b6b9b5193d3ca3fe81dd6d186ac1977062573f2444e4a4e"
+    },
+    {
+      "path": "evals/stuff-v04/outputs/first-customers--stuff.txt",
+      "sha256": "8e81f5b52b05c6672fc4441d62696c9fedd4bb2ae68bb717cda2fd17d925eeb2"
+    },
+    {
+      "path": "evals/stuff-v04/outputs/review-results--ordinary.txt",
+      "sha256": "89cd64264601be7c63f6730c8e8634f56af2a15ad7ac92c48bb91f33c8cd6c18"
+    },
+    {
+      "path": "evals/stuff-v04/outputs/review-results--stuff.txt",
+      "sha256": "564db78ec620cdf4c53cafa7ade817e1fab8dac9a9b4b3c91933cd8beda2eccb"
+    },
+    {
+      "path": "evals/stuff-v04/protocol.json",
+      "sha256": "edb3f3af30c5510ea93712951ce0ec3b42ed1dba1097a2d464115b131abfc6f1"
+    },
+    {
+      "path": "evals/stuff-v04/run-manifest.json",
+      "sha256": "2e42f39c180f5454615312a384015c792a2cebddbf713b901ebb1f655c075c7e"
     }
   ],
   "realExportEligibleIds": [],

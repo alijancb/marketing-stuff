@@ -1,0 +1,256 @@
+{
+  "as_of": "2026-12-06",
+  "window_days": 7,
+  "organization_experiment_records": 10,
+  "unique_organizations": 10,
+  "groups": [
+    {
+      "experiment_id": "agency-test",
+      "segment": "agencies",
+      "message_version": "A",
+      "organizations": 8,
+      "counts": {
+        "delivery": {
+          "delivered": 6,
+          "bounced": 1,
+          "unknown": 1
+        },
+        "reply": {
+          "no_reply": 4,
+          "positive": 2,
+          "negative": 1,
+          "other": 0,
+          "opt_out": 0,
+          "unknown": 1
+        },
+        "outcome": {
+          "none": 7,
+          "qualified_conversation": 0,
+          "trial": 0,
+          "customer": 0,
+          "unknown": 1
+        }
+      },
+      "observed_replies": 3,
+      "mature_observations": 0,
+      "immature_observations": 8,
+      "mature_delivered_no_reply": 0,
+      "pending_delivered_no_reply": 3,
+      "fractions_among_confirmed_delivered": {
+        "replies": {
+          "numerator": 3,
+          "denominator": 6,
+          "unknown_in_denominator": 0,
+          "value": 0.5,
+          "unavailable_reason": null
+        },
+        "positive_replies": {
+          "numerator": 2,
+          "denominator": 6,
+          "unknown_in_denominator": 0,
+          "value": 0.3333333333333333,
+          "unavailable_reason": null
+        },
+        "qualified_conversation_state": {
+          "numerator": 0,
+          "denominator": 6,
+          "unknown_in_denominator": 0,
+          "value": 0.0,
+          "unavailable_reason": null
+        },
+        "trial_state": {
+          "numerator": 0,
+          "denominator": 6,
+          "unknown_in_denominator": 0,
+          "value": 0.0,
+          "unavailable_reason": null
+        },
+        "customer_state": {
+          "numerator": 0,
+          "denominator": 6,
+          "unknown_in_denominator": 0,
+          "value": 0.0,
+          "unavailable_reason": null
+        }
+      }
+    },
+    {
+      "experiment_id": "founder-test",
+      "segment": "founders",
+      "message_version": "B",
+      "organizations": 2,
+      "counts": {
+        "delivery": {
+          "delivered": 2,
+          "bounced": 0,
+          "unknown": 0
+        },
+        "reply": {
+          "no_reply": 0,
+          "positive": 1,
+          "negative": 0,
+          "other": 0,
+          "opt_out": 1,
+          "unknown": 0
+        },
+        "outcome": {
+          "none": 2,
+          "qualified_conversation": 0,
+          "trial": 0,
+          "customer": 0,
+          "unknown": 0
+        }
+      },
+      "observed_replies": 2,
+      "mature_observations": 2,
+      "immature_observations": 0,
+      "mature_delivered_no_reply": 0,
+      "pending_delivered_no_reply": 0,
+      "fractions_among_confirmed_delivered": {
+        "replies": {
+          "numerator": 2,
+          "denominator": 2,
+          "unknown_in_denominator": 0,
+          "value": 1.0,
+          "unavailable_reason": null
+        },
+        "positive_replies": {
+          "numerator": 1,
+          "denominator": 2,
+          "unknown_in_denominator": 0,
+          "value": 0.5,
+          "unavailable_reason": null
+        },
+        "qualified_conversation_state": {
+          "numerator": 0,
+          "denominator": 2,
+          "unknown_in_denominator": 0,
+          "value": 0.0,
+          "unavailable_reason": null
+        },
+        "trial_state": {
+          "numerator": 0,
+          "denominator": 2,
+          "unknown_in_denominator": 0,
+          "value": 0.0,
+          "unavailable_reason": null
+        },
+        "customer_state": {
+          "numerator": 0,
+          "denominator": 2,
+          "unknown_in_denominator": 0,
+          "value": 0.0,
+          "unavailable_reason": null
+        }
+      }
+    }
+  ],
+  "stop_cold_followups": [
+    {
+      "organization_id": "a1",
+      "reasons": [
+        "reply_received"
+      ]
+    },
+    {
+      "organization_id": "a2",
+      "reasons": [
+        "reply_received"
+      ]
+    },
+    {
+      "organization_id": "a3",
+      "reasons": [
+        "reply_received"
+      ]
+    },
+    {
+      "organization_id": "a7",
+      "reasons": [
+        "bounced"
+      ]
+    },
+    {
+      "organization_id": "b1",
+      "reasons": [
+        "reply_received"
+      ]
+    },
+    {
+      "organization_id": "b2",
+      "reasons": [
+        "opt_out"
+      ]
+    }
+  ],
+  "review_holds": [
+    {
+      "organization_id": "a1",
+      "experiment_id": "agency-test",
+      "reasons": [
+        "observation_window_incomplete"
+      ]
+    },
+    {
+      "organization_id": "a2",
+      "experiment_id": "agency-test",
+      "reasons": [
+        "observation_window_incomplete"
+      ]
+    },
+    {
+      "organization_id": "a3",
+      "experiment_id": "agency-test",
+      "reasons": [
+        "observation_window_incomplete"
+      ]
+    },
+    {
+      "organization_id": "a4",
+      "experiment_id": "agency-test",
+      "reasons": [
+        "observation_window_incomplete"
+      ]
+    },
+    {
+      "organization_id": "a5",
+      "experiment_id": "agency-test",
+      "reasons": [
+        "observation_window_incomplete"
+      ]
+    },
+    {
+      "organization_id": "a6",
+      "experiment_id": "agency-test",
+      "reasons": [
+        "observation_window_incomplete"
+      ]
+    },
+    {
+      "organization_id": "a7",
+      "experiment_id": "agency-test",
+      "reasons": [
+        "observation_window_incomplete"
+      ]
+    },
+    {
+      "organization_id": "a8",
+      "experiment_id": "agency-test",
+      "reasons": [
+        "delivery_unknown",
+        "reply_unknown",
+        "outcome_unknown",
+        "observation_window_incomplete"
+      ]
+    }
+  ],
+  "notes": [
+    "Statuses are supplied observations, not verified events or causal attribution.",
+    "Fractions are 0\u20131 values among confirmed delivered organizations; unknown delivery is excluded and counted separately.",
+    "Unknown reply/outcome statuses make the corresponding fraction unavailable; known counts remain partial observations.",
+    "Outcomes are exclusive latest states, not cumulative funnel stages. Counts across experiments can include the same organization.",
+    "Maturity uses first_sent_at, not time since the last follow-up. Snapshot coverage must be supplied; observation lengths can still differ. No significance, winner, or forecast is inferred.",
+    "Any reply, bounce, or recorded outcome stops the cold sequence for that organization across this supplied snapshot. Handle replies manually; honor opt-outs.",
+    "This is not an authorized sending queue. Absence from stop/hold lists does not authorize another message or establish appropriate timing."
+  ]
+}

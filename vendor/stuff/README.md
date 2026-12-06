@@ -1,6 +1,6 @@
 # Stuff upstream source snapshots
 
-These are the 35 approved MIT source packages, pinned to the revisions in
+These are the 37 approved MIT source packages, pinned to the revisions in
 `data/stuff-sources.json`. Original bytes, attribution, license files, and relevant
 third-party notices are retained. This directory is provenance and reference data:
 do not auto-load its SKILL.md files or run its scripts as part of Stuff.

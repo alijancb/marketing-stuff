@@ -14,10 +14,10 @@ from build_stuff_knowledge import validate_card
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "skills/stuff"
-VERSION = "0.3.0"
+VERSION = "0.4.0"
 METHODS = (
     "context-and-strategy", "writing-and-conversion", "content-and-search", "voice",
-    "acquisition", "lifecycle-and-growth", "measurement-and-experiments", "paid-audits",
+    "acquisition", "lifecycle-and-growth", "measurement-and-experiments", "paid-audits", "first-customers",
 )
 REFERENCES = (*METHODS, "positioning-to-outreach", "decision-examples", "research-shelf")
 SHELF_IDS = (
@@ -204,7 +204,7 @@ def main() -> None:
             path.write_text(content, encoding="utf-8")
     paste = outputs[ROOT / "public/stuff.txt"]
     print(json.dumps({"status": "verified" if args.check else "built", "sources": len(manifest["skills"]),
-                      "methods": len(METHODS), "connectedWorkflows": 1, "embeddedResearchCards": len(SHELF_IDS), "pasteCharacters": len(paste),
+                      "methods": len(METHODS), "connectedWorkflows": 2, "embeddedResearchCards": len(SHELF_IDS), "pasteCharacters": len(paste),
                       "pasteWords": len(paste.split()), "networkRequired": False}))
 
 

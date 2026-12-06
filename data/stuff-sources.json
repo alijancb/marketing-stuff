@@ -47,7 +47,9 @@
           "skills/lead-magnets",
           "skills/emails",
           "skills/churn-prevention",
-          "skills/analytics"
+          "skills/analytics",
+          "skills/marketing-loops",
+          "skills/marketing-ideas"
         ],
         "selectedDirectoriesComplete": true,
         "wholeRepository": false,
@@ -690,6 +692,84 @@
           "sourcePath": "skills/lead-magnets/references/format-guide.md",
           "sha256": "401f65d709cefbd7ee2df11273e0b616ec50e37e71d914556c800067fdcdef8e",
           "bytes": 5826
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-ideas/SKILL.md",
+          "sourcePath": "skills/marketing-ideas/SKILL.md",
+          "sha256": "b64d0d8125d272cc87ac25f5df4f0ea3c5dd5a58c3496007cb1ce3924f14cc7d",
+          "bytes": 5670
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-ideas/evals/evals.json",
+          "sourcePath": "skills/marketing-ideas/evals/evals.json",
+          "sha256": "f97f2bd1c755e6ca85ab75c500db681bd19559fb070ac249bba135ed7d8ecf60",
+          "bytes": 7490
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-ideas/references/guerrilla-marketing.md",
+          "sourcePath": "skills/marketing-ideas/references/guerrilla-marketing.md",
+          "sha256": "07b0534b579ce1916a60e79ab426cd936e78b4b261802d6486ad145f7bf552ae",
+          "bytes": 5033
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-ideas/references/ideas-by-category.md",
+          "sourcePath": "skills/marketing-ideas/references/ideas-by-category.md",
+          "sha256": "8b6aa55b3255616ea80c0ea45eca8f2bb70e528510ed76f6392e71475dd0c09b",
+          "bytes": 15400
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/SKILL.md",
+          "sourcePath": "skills/marketing-loops/SKILL.md",
+          "sha256": "a6733b6908deb4e0095fdf7cecb535f64d8fcf8b322574945ce85ece97897611",
+          "bytes": 9589
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/evals/evals.json",
+          "sourcePath": "skills/marketing-loops/evals/evals.json",
+          "sha256": "b077b28ec346b614dfe6fd828a4cd8df10134f221e49743fece6765da0fe99a4",
+          "bytes": 13639
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/references/loop-catalog.md",
+          "sourcePath": "skills/marketing-loops/references/loop-catalog.md",
+          "sha256": "a5806f0fd20c8a5a9a0692f7076fdf5b2dd1b865b8f61a84b51b18f2b9a231a7",
+          "bytes": 71158
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/references/loop-guardrails.md",
+          "sourcePath": "skills/marketing-loops/references/loop-guardrails.md",
+          "sha256": "a93cdb67d28773d72e789c937a26f3062129c8a0076018ac24269d52e7a31e46",
+          "bytes": 4998
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/references/loop-orchestration.md",
+          "sourcePath": "skills/marketing-loops/references/loop-orchestration.md",
+          "sha256": "8ef60ebde4fec8ef4f94fb6d087ddac5e311c0c3c298015f681382fe735ca1d6",
+          "bytes": 5333
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/references/loop-state.md",
+          "sourcePath": "skills/marketing-loops/references/loop-state.md",
+          "sha256": "4ffe822756019407babc4a3cb337be160362ad88b41919cb70d1d039a76e2c15",
+          "bytes": 5868
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/references/loop-template.md",
+          "sourcePath": "skills/marketing-loops/references/loop-template.md",
+          "sha256": "695fde57b9b0735e49b5fc718b0e8eb726808c08b19bea89056f8913cf1bff26",
+          "bytes": 5122
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/references/outbound-operator.md",
+          "sourcePath": "skills/marketing-loops/references/outbound-operator.md",
+          "sha256": "f2a455ad0d493c01b1c4cc3fca83aa85762529c32f6fdd8dcd8a64b08bccd593",
+          "bytes": 5180
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/references/seo-operator.md",
+          "sourcePath": "skills/marketing-loops/references/seo-operator.md",
+          "sha256": "5b3b6c3bbc2af2f07d31bc23eefe2558a0b3aca23c8f88f156a4cff14d2f5a45",
+          "bytes": 8377
         },
         {
           "path": "vendor/stuff/corey/skills/marketing-plan/SKILL.md",
@@ -5956,6 +6036,146 @@
         "Links to other upstream skills or tools do not imply those workflows are installed or executable in this snapshot."
       ],
       "adaptationTarget": "skills/stuff/references/measurement-and-experiments.md",
+      "coverage": "Complete selected directory plus shared source resources inventoried in its snapshot; not a standalone upstream runtime."
+    },
+    {
+      "id": "corey/marketing-loops",
+      "catalogId": "skill-70fb71575b448525",
+      "title": "Marketing loops",
+      "sourceKey": "corey",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--marketing-loops--1cjbpx6",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-loops/SKILL.md",
+      "originalUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-loops/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/LICENSE",
+      "entrypoint": "vendor/stuff/corey/skills/marketing-loops/SKILL.md",
+      "packagePath": "skills/marketing-loops",
+      "sourceContentHash": "a6733b6908deb4e0095fdf7cecb535f64d8fcf8b322574945ce85ece97897611",
+      "localFiles": [
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/SKILL.md",
+          "sourcePath": "skills/marketing-loops/SKILL.md",
+          "sha256": "a6733b6908deb4e0095fdf7cecb535f64d8fcf8b322574945ce85ece97897611",
+          "bytes": 9589
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/evals/evals.json",
+          "sourcePath": "skills/marketing-loops/evals/evals.json",
+          "sha256": "b077b28ec346b614dfe6fd828a4cd8df10134f221e49743fece6765da0fe99a4",
+          "bytes": 13639
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/references/loop-catalog.md",
+          "sourcePath": "skills/marketing-loops/references/loop-catalog.md",
+          "sha256": "a5806f0fd20c8a5a9a0692f7076fdf5b2dd1b865b8f61a84b51b18f2b9a231a7",
+          "bytes": 71158
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/references/loop-guardrails.md",
+          "sourcePath": "skills/marketing-loops/references/loop-guardrails.md",
+          "sha256": "a93cdb67d28773d72e789c937a26f3062129c8a0076018ac24269d52e7a31e46",
+          "bytes": 4998
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/references/loop-orchestration.md",
+          "sourcePath": "skills/marketing-loops/references/loop-orchestration.md",
+          "sha256": "8ef60ebde4fec8ef4f94fb6d087ddac5e311c0c3c298015f681382fe735ca1d6",
+          "bytes": 5333
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/references/loop-state.md",
+          "sourcePath": "skills/marketing-loops/references/loop-state.md",
+          "sha256": "4ffe822756019407babc4a3cb337be160362ad88b41919cb70d1d039a76e2c15",
+          "bytes": 5868
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/references/loop-template.md",
+          "sourcePath": "skills/marketing-loops/references/loop-template.md",
+          "sha256": "695fde57b9b0735e49b5fc718b0e8eb726808c08b19bea89056f8913cf1bff26",
+          "bytes": 5122
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/references/outbound-operator.md",
+          "sourcePath": "skills/marketing-loops/references/outbound-operator.md",
+          "sha256": "f2a455ad0d493c01b1c4cc3fca83aa85762529c32f6fdd8dcd8a64b08bccd593",
+          "bytes": 5180
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-loops/references/seo-operator.md",
+          "sourcePath": "skills/marketing-loops/references/seo-operator.md",
+          "sha256": "5b3b6c3bbc2af2f07d31bc23eefe2558a0b3aca23c8f88f156a4cff14d2f5a45",
+          "bytes": 8377
+        },
+        {
+          "path": "vendor/stuff/corey/LICENSE",
+          "sourcePath": "LICENSE",
+          "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+          "bytes": 1069
+        }
+      ],
+      "sharedFilesSourceKey": "corey",
+      "dependencyNotes": [
+        "Selected skill directories and the shared tools directory are preserved byte-for-byte; unselected skill directories and the original plugin installation are not included.",
+        "Upstream integration helpers can require third-party API keys or accounts. They are inert reference files here, not dependencies of Stuff's manual, no-vendor-account workflow.",
+        "Links to other upstream skills or tools do not imply those workflows are installed or executable in this snapshot."
+      ],
+      "adaptationTarget": "skills/stuff/references/first-customers.md",
+      "coverage": "Complete selected directory plus shared source resources inventoried in its snapshot; not a standalone upstream runtime."
+    },
+    {
+      "id": "corey/marketing-ideas",
+      "catalogId": "skill-46d4f4e3d1046324",
+      "title": "Marketing ideas",
+      "sourceKey": "corey",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--marketing-ideas--17ubuzp",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-ideas/SKILL.md",
+      "originalUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-ideas/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/LICENSE",
+      "entrypoint": "vendor/stuff/corey/skills/marketing-ideas/SKILL.md",
+      "packagePath": "skills/marketing-ideas",
+      "sourceContentHash": "b64d0d8125d272cc87ac25f5df4f0ea3c5dd5a58c3496007cb1ce3924f14cc7d",
+      "localFiles": [
+        {
+          "path": "vendor/stuff/corey/skills/marketing-ideas/SKILL.md",
+          "sourcePath": "skills/marketing-ideas/SKILL.md",
+          "sha256": "b64d0d8125d272cc87ac25f5df4f0ea3c5dd5a58c3496007cb1ce3924f14cc7d",
+          "bytes": 5670
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-ideas/evals/evals.json",
+          "sourcePath": "skills/marketing-ideas/evals/evals.json",
+          "sha256": "f97f2bd1c755e6ca85ab75c500db681bd19559fb070ac249bba135ed7d8ecf60",
+          "bytes": 7490
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-ideas/references/guerrilla-marketing.md",
+          "sourcePath": "skills/marketing-ideas/references/guerrilla-marketing.md",
+          "sha256": "07b0534b579ce1916a60e79ab426cd936e78b4b261802d6486ad145f7bf552ae",
+          "bytes": 5033
+        },
+        {
+          "path": "vendor/stuff/corey/skills/marketing-ideas/references/ideas-by-category.md",
+          "sourcePath": "skills/marketing-ideas/references/ideas-by-category.md",
+          "sha256": "8b6aa55b3255616ea80c0ea45eca8f2bb70e528510ed76f6392e71475dd0c09b",
+          "bytes": 15400
+        },
+        {
+          "path": "vendor/stuff/corey/LICENSE",
+          "sourcePath": "LICENSE",
+          "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+          "bytes": 1069
+        }
+      ],
+      "sharedFilesSourceKey": "corey",
+      "dependencyNotes": [
+        "Selected skill directories and the shared tools directory are preserved byte-for-byte; unselected skill directories and the original plugin installation are not included.",
+        "Upstream integration helpers can require third-party API keys or accounts. They are inert reference files here, not dependencies of Stuff's manual, no-vendor-account workflow.",
+        "Links to other upstream skills or tools do not imply those workflows are installed or executable in this snapshot."
+      ],
+      "adaptationTarget": "skills/stuff/references/first-customers.md",
       "coverage": "Complete selected directory plus shared source resources inventoried in its snapshot; not a standalone upstream runtime."
     },
     {

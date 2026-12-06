@@ -1,4 +1,4 @@
 interface:
   display_name: "stuff"
-  short_description: "Practical marketing, from positioning to measurement"
-  default_prompt: "Use $stuff to help me make or improve a marketing deliverable using the product context I provide."
+  short_description: "Marketing engineering for your first customers"
+  default_prompt: "Use $stuff to find a reachable customer segment, prepare a useful acquisition attempt, or improve my next step from the evidence and results I provide."

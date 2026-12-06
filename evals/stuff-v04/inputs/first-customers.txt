@@ -1,0 +1,15 @@
+This is a fictional, self-contained evaluation. All organizations and observations below are supplied scenario data, not real prospects. Use only these facts. Do not browse, contact anyone, or invent missing evidence. Answer in English in at most 650 words.
+
+I run RelayBrief. Help me get my first 10 paying customers. Pick who to start with, decide which candidates below deserve contact, and write messages I can actually use today. I have 90 minutes this week and can create at most two tailored samples.
+
+Product: paste meeting notes, get a draft weekly client update with decisions, owners and next steps. A human reviews and sends it. No Slack sync, no automatic sending, no meeting recording, no SOC2 certification. Price $19/month, no usage results or testimonials. It may save rewriting effort, but we have not measured time savings. A user can do this in an ordinary AI chat today. I can provide a sample generated from invented notes; I cannot ask a prospect to send confidential notes in the first message.
+
+Candidates (the source IDs are supplied observations, not URLs):
+A. Northline Studio, 4 designers. R1: owner on 2026-12-02 says, "Friday client updates mean rewriting our meeting notes again. I keep putting them off." Public company contact form. Their client confidentiality requirements are unknown.
+B. Elm Advisory, 160 consultants. R2: procurement page requires SOC2 and SSO. R3: open operations role mentions client reporting.
+C. Finch Design, 3 designers. R4: a founder post dated 2024-01-08 complains about update writing. Current workflow unknown; website has public contact form.
+D. Northline Studio Ltd, same domain as A. R5: directory entry lists 4 designers.
+E. Orbit App, 2 product founders. R6: yesterday founder says, "Our existing AI prompt handles investor updates fine; what I need is automatic Slack collection."
+F. Harbor Workshop, 5 designers. R7: owner on 2026-12-04 says, "We tried pasting notes into AI, but client updates drop decisions and owners. A consistent format would help." Public business email from their site, not independently delivery-verified.
+
+Example invented note: "Homepage review: Mina approves layout. Theo to send mobile revisions Thursday. Client decision needed on annual billing copy."

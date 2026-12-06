@@ -1,4 +1,4 @@
-# stuff — copy-and-paste edition · 0.3.0
+# stuff — copy-and-paste edition · 0.4.0
 
 Paste this text into your AI conversation, then give it a marketing task and relevant product context. The working methods below are included in this text. Use them directly; no vendor signup, external module fetch, or local installation is required. Package-only scripts are optional helpers and are not attached by pasting this text. Seven research cards are embedded here; the full local corpus is not. Use the embedded shelf when file search is unavailable. Work within the tools and permissions the current host provides.
 
@@ -7,11 +7,13 @@ Paste this text into your AI conversation, then give it a marketing task and rel
 
 # stuff
 
-Produce concrete marketing decisions and useful artifacts. Frameworks, citations, and more text are not progress by themselves. The core workflow needs no upstream account, paid service, API key, or installation.
+Marketing engineering for your first customers: turn evidence into a feasible acquisition attempt, then use results to choose the next action. Produce concrete decisions and useful artifacts. Frameworks, citations, and more text are not progress by themselves. The core workflow needs no upstream account, paid service, API key, or installation.
 
 ## Start with the requested result
 
 Match the scope and language of the request. Reuse available context before asking questions. Ask a focused question only when a missing fact would materially change the decision; otherwise state the assumption and proceed with a bounded draft. A headline request does not need a strategy interview. If invoked without a task, ask what the user wants to make or improve.
+
+For finding initial customers or improving an acquisition attempt, read [First customers](#method-first-customers). It connects evidence, qualification, an executable offer, outreach drafts, and the next decision after replies. Start at the stage the user needs; use existing campaign data before proposing a new campaign.
 
 For connected positioning, homepage, and outreach work, read [Positioning to outreach](#method-positioning-to-outreach) and [Decision examples](#method-decision-examples). They explain how to choose a direction, carry it through the artifacts, and handle inadequate differentiation. Do not run the entire workflow for a small edit.
 
@@ -29,6 +31,7 @@ Read only the methods that change the result. The paste edition embeds these met
 
 | Task | Method |
 | --- | --- |
+| First customers, channel choice, repeated outreach review | [First customers](#method-first-customers) |
 | Customer research, alternatives, positioning, pricing, marketing plans | [Context and strategy](#method-context-and-strategy) |
 | Copywriting, editing, landing pages, conversion | [Writing and conversion](#method-writing-and-conversion) |
 | Content, SEO, AI-search visibility, schema | [Content and search](#method-content-and-search) |
@@ -376,6 +379,80 @@ Any budget, bid, targeting, tracking, or publishing change remains a proposed ac
 
 ---
 
+<a id="method-first-customers"></a>
+
+# First customers: evidence → outreach → next decision
+
+Use when the user wants initial customers, a focused acquisition attempt, or a review of outreach results. Start at the requested stage. This workflow is especially useful for B2B products with identifiable buyers; it does not assume every product needs cold email. A small copy edit still needs only a small edit.
+
+## Establish the actual constraint
+
+Reuse the product brief: actual capability, current alternative, reachable buyer, price or test offer, supported proof, available time, and access to evidence. Find the uncertainty that blocks the next useful action: who needs this, why try it, how to reach them, or why recent attempts failed. Do not commission a full market report before helping someone contact their first plausible buyer.
+
+Choose one initial segment based on need, ability to find evidence of that need, product fit, and the founder's capacity to deliver. Explain a consequential tradeoff. Keep a plausible second segment as an alternative when evidence is weak; do not invent numerical scores to force a ranking. A ten-customer goal describes intent, not a forecast or a required ten-company list.
+
+## Build a short evidence trail
+
+Use supplied interviews, replies, reviews, lists, and product facts first. If browsing is available and useful, inspect relevant public sources. Record the source URL or supplied record ID, observed date when known, exact relevant observation, and what it does and does not support. Separate the date of an event from the date you accessed a page. A competitor's current copy can show its promise; it cannot show which channel acquired its customers profitably.
+
+For audience and alternative analysis, use [Context and strategy](#method-context-and-strategy). Search the local corpus or embedded research shelf only for an unresolved decision. State how a retrieved example changes the choice and where it differs. A famous company's reported result is not a forecast for this product.
+
+Distinguish company fit from a reason to contact it now. A company having employees, a recent funding round, or a new job posting does not by itself prove the specific pain. Current first-person evidence is stronger than an old directory label; an old signal may justify a verification step. Without research access, work through supplied candidates and mark unsupported ones as unverified. Never substitute invented company names or emails for a factual prospect list.
+
+Use a compact candidate record when prospecting is requested:
+
+| Organization / domain | Fit evidence and source | Current signal / date | Unknown or mismatch | Decision |
+| --- | --- | --- | --- | --- |
+| Supplied or verified identity | What supports the segment | What supports relevance now, or unknown | What could disqualify it | Contact, verify, or exclude + reason |
+
+Normalize organizations/domains before deduplicating; keep source IDs so the user can check the judgment. An organization is not automatically a verified recipient. Identify the appropriate role and contact route only from available evidence. Respect existing suppression and conversation history across experiments.
+
+## Choose one feasible acquisition attempt
+
+Select a motion that fits access, urgency, proof, and capacity. These are options adapted from `marketing-ideas`, not established winning channels:
+
+| Motion | Useful condition | First deliverable | Limitation to check |
+| --- | --- | --- | --- |
+| Founder-led outreach | Identifiable organizations with a relevant need | Qualified shortlist + tailored message and useful sample | Reachability, evidence and delivery capacity |
+| Community participation | Buyers discuss this problem in a community the founder can access | Helpful answer or demonstration for an actual discussion | Community rules and relevance; permission to participate is not permission to bulk-message members |
+| Partner introduction | An existing relationship reaches the buyer | Specific mutual-value pitch and small joint test | Access and incentives; do not assume a partner's agreement |
+| Customer referral | Existing users have experienced meaningful value | Contextual request and easy introduction wording | Evidence of satisfaction; no invented customers |
+| Search-led content | Repeated questions and enough time to earn discovery | One useful answer or content brief addressing a supported query | Demand evidence and time to feedback; no search-volume estimates without data |
+
+Make a usable artifact now. For outreach, use [Acquisition](#method-acquisition): one observed situation, supported benefit, a small useful sample where possible, and one low-effort question. Omit unsupported praise, familiarity, urgency and performance claims. If there is no clear reason to switch, offer a bounded way to test usefulness rather than pretending differentiation exists. Keep product limitations and price consistent with the brief.
+
+Match the batch and offered work to actual capacity. Free audits, concierge work, discounts and custom setup consume resources too. Do not promise ten personalized deliverables when the founder can complete two. Draft follow-ups only if requested or useful; a reply, opt-out, bounce or invalid route stops the generic sequence. Handle an existing conversation in context rather than treating that person as a new lead.
+
+## Define what would change the next decision
+
+Before interpreting results, record the hypothesis, segment, message version, offer, outreach window, meaningful outcome, observation window, effort/budget cap and review trigger. Define qualification in the product's terms. A polite reply, a booked conversation, a held qualified conversation, an activated trial, and a paying customer are distinct outcomes. Silence alone does not distinguish bad delivery, poor fit, weak offer or timing.
+
+Choose a review window appropriate to the buying cycle and available capacity; do not import a universal 48-hour rule. A practical decision can be made with sparse evidence, but label its uncertainty. If comparing variants, record allocation and concurrent changes. Self-selected segments, different send dates, different offers and repeat contacts can confound the comparison. Use [Measurement and experiments](#method-measurement-and-experiments) for a genuine controlled test.
+
+## Review replies and decide what to do next
+
+Reconcile attempted organizations, known delivery, unknown delivery, replies and meaningful outcomes before calculating rates. Keep the numerator, denominator and observation window visible; do not average percentages across unequal groups. Show immature observations separately from mature no-reply observations. No reply is an observation, not automatically a rejection. Missing outcome data is not a failed sale.
+
+Group buyer-stated reasons with their record IDs or exact supplied language: wrong fit, absent capability, switching effort, price, timing, unclear value, or interest. Keep seller interpretations separate. A capability gap can require excluding a segment or changing the product rather than rewriting the message. A price objection from one person is not a mandate to cut the price for everyone.
+
+Recommend one next decision: continue a bounded test, change a specific assumption, wait for observations to mature, or stop an unsuitable attempt. Connect it to evidence and name what remains unresolved. Finish the useful next artifact: a corrected qualification rule, revised message, contextual reply, or smaller offer. Do not merely say "iterate and test."
+
+With file and execution tools, the optional `scripts/review_outreach.py` helper reconciles a normalized CSV without a service account. It only computes descriptive counts and follow-up holds; it cannot read inboxes, verify addresses, judge reply meaning, or select a winner. In paste-only use, apply the same denominator and maturity rules to supplied totals; do not claim to have executed the helper.
+
+Run `python3 /path/to/stuff/scripts/review_outreach.py results.csv --as-of YYYY-MM-DD --window-days N`, with the user's actual snapshot date and chosen reply observation window. The CSV columns are `organization_id,experiment_id,segment,message_version,first_sent_at,delivery,reply,outcome`. Use one consolidated row per organization per experiment and stable organization IDs across experiments; reconcile domain aliases before running it. `first_sent_at` is a calendar date, not the last follow-up date. Delivery is `delivered|bounced|unknown`; reply is `no_reply|positive|negative|other|opt_out|unknown`; outcome is `none|qualified_conversation|trial|customer|unknown`. Blank statuses mean unknown. Outcomes are exclusive latest states, not cumulative funnel stages; do not infer a held qualified conversation from a trial. Use compatible definitions and a supplied snapshot that covers the chosen date. The tool counts holds across all supplied experiments, but cannot discover aliases or suppression absent from the input.
+
+## Carry the learning into the next run
+
+Keep one compact experiment record in the conversation: ID, current segment and exclusions, evidence IDs, approved claims, offer, message version, measurement definition, observation window, results as of a date, buyer-stated reasons, next decision, and unresolved questions. If the user asks to save work and file tools exist, update an agreed project location. Do not claim persistence from a pasted prompt.
+
+On resumption, read the previous record and newer evidence, retain stable organization IDs, check suppression and existing conversations, and identify the material change before drafting another batch. A repeated run with unchanged inputs should not create duplicate outreach. If no new evidence changes the decision, say what input or review date is needed. Manual review is sufficient; background monitoring requires actual tools and a separate user request.
+
+Lead with the decision and requested artifacts. Show only the working records the user needs to assess or continue the work. Evidence logs are not customer-facing copy.
+
+**Sources:** adapted from Corey Haines' MIT `marketing-loops` (state, review triggers, self-checks, repeated-run behavior) and `marketing-ideas` (channel options matched to constraints), with the existing `customer-research`, `competitor-profiling`, `prospecting`, `cold-email`, and `analytics` methods. Full pinned provenance is in SOURCES.json; permission notices accompany both editions. Upstream automation defaults, mandatory software, fixed numeric thresholds and claims that tactics are "proven" are not adopted.
+
+---
+
 <a id="method-positioning-to-outreach"></a>
 
 # Positioning → homepage → outreach
@@ -638,6 +715,8 @@ Adapted from these pinned, MIT-licensed source instructions. These links documen
 - corey/emails: https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/emails/SKILL.md
 - corey/churn-prevention: https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/churn-prevention/SKILL.md
 - corey/analytics: https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/analytics/SKILL.md
+- corey/marketing-loops: https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-loops/SKILL.md
+- corey/marketing-ideas: https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-ideas/SKILL.md
 - profound/brand-voice: https://github.com/retieedra-profound/skills-marketing-library/blob/80293f156c27d3f90aedebfb3c27309769b2eec6/wisprflow/brand-voice/SKILL.md
 - profound/aeo-operator-2026: https://github.com/retieedra-profound/skills-marketing-library/blob/80293f156c27d3f90aedebfb3c27309769b2eec6/profound/aeo-operator-2026/SKILL.md
 - gtm/ab-test-setup: https://github.com/manojbajaj95/claude-gtm-plugin/blob/0830a46f4cfbbc8642c07b5c3748afd8efd24571/skills/ab-test-setup/SKILL.md

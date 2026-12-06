@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "stage": "knowledge connected to stuff 0.3; local correction-data workflow with synthetic candidates; no model weight training performed",
+  "stage": "knowledge connected to stuff 0.4; first-customer workflow and local outreach review; correction-data workflow with synthetic candidates; no model weight training performed",
   "scope": "English-language startup marketing, beginning with positioning, homepage copy, first-user acquisition and outreach; broader licensed methods retained with source metadata.",
   "layers": [
     {
@@ -68,7 +68,7 @@
     "currentPasteEditionContainsWholeCorpus": false,
     "activeSkillUsesPackagedKnowledge": true,
     "portableEditionEmbeddedResearchCards": 7,
-    "localCorpusRecords": 674
+    "localCorpusRecords": 720
   },
   "localWorkflow": {
     "guide": "learning/README.md",

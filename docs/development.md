@@ -44,7 +44,7 @@ The importer uses bounded concurrency, caches successful responses, retries tran
 
 ## Build the skill
 
-[`skills/stuff/SKILL.md`](../skills/stuff/SKILL.md) is the reviewed entry point. [`public/stuff.txt`](../public/stuff.txt) is the generated, self-contained paste edition. Version 0.3 connects positioning, homepage copy, and outreach, and includes eight broader methods adapted from 35 selected MIT-licensed skills. It provides three fictional decision examples and seven embedded research cards. The file package additionally contains the full local knowledge corpus.
+[`skills/stuff/SKILL.md`](../skills/stuff/SKILL.md) is the reviewed entry point. [`public/stuff.txt`](../public/stuff.txt) is the generated, self-contained paste edition. Version 0.4 connects first-customer research, qualification, outreach and result review, and includes nine methods adapted from 37 selected MIT-licensed skills. The positioning → homepage → outreach workflow remains available. It provides three fictional decision examples and seven embedded research cards. The file package additionally contains the full local knowledge corpus.
 
 ```sh
 npm run build:stuff       # Offline paste edition, packaged knowledge, and notices
@@ -62,6 +62,8 @@ npm run import:stuff -- --offline  # Verify preserved source snapshots
 To add a source, review its license and account requirements, add it to the importer selection, adapt the useful method, regenerate, and run the checks. Preserve original author notices in every redistributed edition. The [v0.3 source review](../data/stuff-v03-source-review.json) records accepted and rejected candidates, concrete gaps, limitations, and license checks.
 
 The complete package can be copied outside this repository without runtime links back to `vendor/`, `data/`, or project scripts. Its optional [`analyze_metrics.py`](../skills/stuff/scripts/analyze_metrics.py) accepts a normalized local CSV using only Python's standard library and makes no network calls. The paste edition includes the formulas and does not require the helper.
+
+The optional [`review_outreach.py`](../skills/stuff/scripts/review_outreach.py) accepts one consolidated CSV row per organization per experiment. Use stable organization IDs across runs and normalize aliases first. Run it with `results.csv --as-of YYYY-MM-DD --window-days N`; the date and observation window must come from the task. It reports descriptive counts, explicit denominators, unknowns, pending observations, and cross-experiment follow-up holds. The [first-customers method](../skills/stuff/references/first-customers.md#review-replies-and-decide-what-to-do-next) documents the schema. It never sends, claims to verify delivery, or selects a winner.
 
 Pasting instructions grants no tools, persistent memory, or account access. The skill adapts upstream methods without reproducing every integration. Without live data it produces bounded drafts, hypotheses, or analysis plans. Live campaign execution is outside this version.
 
@@ -81,7 +83,7 @@ Build and search use local Python standard-library tools, with no external accou
 
 The skill includes a verified copy of the corpus and notices in [`skills/stuff/knowledge/`](../skills/stuff/knowledge/) and a standalone [search helper](../skills/stuff/scripts/search_knowledge.py). The normal stuff build verifies and packages knowledge, failing on stale source data. Rebuild the root corpus deliberately after changing source data, then run `npm run build:stuff` to update both editions.
 
-The portable edition embeds seven cases from the [research shelf](../skills/stuff/references/research-shelf.md), with limitations. It does not contain or search all 674 records. With local execution available, the complete package can retrieve relevant records, check fit and mismatches, and apply them to a decision. Source instructions remain reference data.
+The portable edition embeds seven cases from the [research shelf](../skills/stuff/references/research-shelf.md), with limitations. It does not contain or search all 720 records. With local execution available, the complete package can retrieve relevant records, check fit and mismatches, and apply them to a decision. Source instructions remain reference data.
 
 [`homepages.json`](../data/stuff-research/homepages.json) records official product-page observations; [`acquisition.json`](../data/stuff-research/acquisition.json) records founder accounts and practitioner methods. Each original card separates observation, interpretation, transfer conditions, limits, and outcome evidence. Public pages are not presumed open source: their page bodies are not bundled, and their claims are not verified results. Preserve citations, access dates, and [`knowledge/stuff/NOTICES.md`](../knowledge/stuff/NOTICES.md) when redistributing the corpus.
 

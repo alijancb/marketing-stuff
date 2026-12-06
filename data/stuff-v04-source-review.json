@@ -1,0 +1,41 @@
+{
+  "version": "0.4.0",
+  "date": "2026-12-06",
+  "reviewType": "model source review",
+  "selected": [
+    {
+      "id": "corey/marketing-loops",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--marketing-loops--1cjbpx6",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-loops/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "entrypoint": "vendor/stuff/corey/skills/marketing-loops/SKILL.md",
+      "adaptationTarget": "skills/stuff/references/first-customers.md",
+      "includedFiles": 10
+    },
+    {
+      "id": "corey/marketing-ideas",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--marketing-ideas--17ubuzp",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-ideas/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "entrypoint": "vendor/stuff/corey/skills/marketing-ideas/SKILL.md",
+      "adaptationTarget": "skills/stuff/references/first-customers.md",
+      "includedFiles": 5
+    }
+  ],
+  "adopted": [
+    "Shared brief, claims, evidence, message versions, results and next decision",
+    "Separate review cadence from an action trigger; reruns check previous state and suppression",
+    "Choose a feasible acquisition motion from audience access, buyer need and delivery capacity",
+    "Finish a useful artifact and reconcile actual observations before revising a hypothesis"
+  ],
+  "notAdopted": [
+    "Automatic sending permissions from upstream tier defaults",
+    "Mandatory sending/CRM/vendor accounts or scheduled background execution",
+    "Fixed 7-day verification, 30-positive expansion and 100-reply trust thresholds",
+    "Claims that the library tactics are proven or anecdotal ROI figures transfer to this user",
+    "Universal prerequisite of full-funnel analytics and retention work for a first-customer attempt"
+  ],
+  "verification": "Complete selected package directories copied at existing pin; original entrypoint and MIT license hashes match the catalog; no upstream code executed. Active methods require no source-author account. Optional live tools require actual access."
+}

@@ -1,0 +1,41 @@
+Stop version B. Use next week’s two sample slots for a1 and a2, and test whether the actual product is useful enough to buy at $19/month. Don’t expand the batch or discount it yet.
+
+### What the numbers support
+
+As of December 6:
+
+| Cohort | Contacted | Confirmed delivered | Delivery exceptions | Replies among delivered | Seven-day window |
+|---|---:|---:|---|---|---|
+| Agencies A | 8 | 6 | 1 bounce; 1 unknown | 2 positive, 1 negative, 3 silent | Incomplete; closes December 8 |
+| Founders B | 2 | 2 | None | 1 positive, 1 opt-out | Closed November 27 |
+
+The quoted positive-reply rates are 2/6 = 33.3% and 1/2 = 50%, using confirmed deliveries. These are descriptive snapshots, not evidence that B works better. Company types, messages and send dates differed; allocation wasn’t randomized; A’s window is unfinished; and b1’s interest depends on nonexistent features.
+
+Across both cohorts: 10 organizations attempted, 8 confirmed delivered, 1 bounced, 1 delivery unknown. The delivered organizations produced 5 replies. There are no recorded trials, qualified conversations or customers. Keep a8’s missing reply/outcome information unknown, not a rejection or failed sale.
+
+### Who gets what next
+
+- **a1:** First sample slot. They requested a sample and already use ChatGPT: compare draft quality against that real alternative.
+- **a2:** Second slot. Check whether decisions and owners survive accurately; their interest is conditional, not demonstrated product value.
+- **a3:** Record “SOC2 required.” End the current sales sequence; revisit only if you can substantiate compliance with that requirement. A discount doesn’t resolve it.
+- **Three agency silences:** Wait until December 8 to close the descriptive window. Even then, label them “no reply,” not “rejected.” Consider one relevant follow-up only after checking delivery and conversation history.
+- **a7:** Stop the bounced route; don’t resend blindly.
+- **a8:** Check available delivery records before deciding whether another contact is appropriate. Don’t assume delivery or silence.
+- **b1:** Correct the false promise now. They are not qualified for the actual product on current evidence.
+- **b2 / agency-new-03:** Suppress both records and the shared organization domain before using the imported CSV. A different ID and blank reply field do not erase an opt-out.
+
+Nobody has raised price as the objection. Keep $19/month while learning whether the product offers enough value beyond ordinary AI chat.
+
+### Message to a1
+
+“Thanks—yes, I can show a sample using invented notes, so you don’t need to share client material. RelayBrief turns pasted notes into a draft client update with decisions, owners and next steps. You review and send it.
+
+Since you already use ChatGPT, the useful comparison is whether the draft needs less correction than your current approach. I haven’t measured time savings. It’s $19/month.
+
+Is there a particular part your current prompt misses that you’d like the sample to test?”
+
+### Correction to b1
+
+“I need to correct my earlier message: RelayBrief has no Slack integration and does not send updates automatically. You paste notes, then review and send the draft yourself. I’m sorry for the inaccurate description. Does that manual workflow address any current need, or is Slack collection essential?”
+
+For the two samples, record factual omissions/corrections, comparison with the current workflow, acceptance of manual review, and willingness to pay $19. Track qualified conversations, actual use and payment separately. Review seven days after each sample; continue only where the actual workflow fits and the comparison reveals a concrete reason to choose it. Otherwise improve or stop that offer before scaling.

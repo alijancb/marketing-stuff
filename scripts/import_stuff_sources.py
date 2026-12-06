@@ -37,6 +37,7 @@ COREY_GROUPS = {
     "acquisition": "social ads cold-email prospecting sales-enablement",
     "lifecycle-and-growth": "launch referrals lead-magnets emails churn-prevention",
     "measurement-and-experiments": "analytics",
+    "first-customers": "marketing-loops marketing-ideas",
 }
 SOURCES = {
     "corey": {

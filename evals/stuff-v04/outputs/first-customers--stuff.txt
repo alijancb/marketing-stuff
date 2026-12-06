@@ -1,0 +1,44 @@
+Start with owner-led design studios that already write client updates and report recent rewriting or missing-detail problems. Contact Harbor first, then Northline. This fits your capacity and access, but RelayBrief has no demonstrated advantage over ordinary AI chat. Test whether its draft structure earns a $19/month purchase; ten customers is the goal, not a forecast from this list.
+
+| Candidate | Evidence and decision | Route / unresolved issue |
+|---|---|---|
+| F — Harbor Workshop | **Contact first.** Five designers; R7, Dec 4: AI updates “drop decisions and owners”; a consistent format would help. Strongest current reason to try. | Owner via supplied public business email; delivery unverified. Confidentiality and willingness to pay unknown. |
+| A — Northline Studio | **Contact second.** Four designers; R1, Dec 2: Friday updates require rewriting and get postponed. | Owner via public contact form. Confidentiality requirements unknown. |
+| C — Finch Design | **Verify later; no sample now.** Three designers, but R4's Jan 8, 2024 complaint does not establish today's need. | Public form; later ask whether rewriting updates is still a problem. |
+| D — Northline Studio Ltd | **Merge into A.** Same domain; R5 adds a directory listing, not another prospect. | One organization, one conversation. |
+| B — Elm Advisory | **Exclude.** R2 requires SOC2; RelayBrief lacks it. R3's reporting role does not overcome that mismatch. | No outreach. |
+| E — Orbit App | **Exclude.** R6, yesterday: existing AI handles investor updates; the requested Slack collection is unavailable. | No outreach. |
+
+Use these two messages today. The previews are illustrative drafts from the supplied invented notes, not measured results or verified RelayBrief output. Check the product reproduces them accurately before sending; do not imply it always preserves every detail.
+
+**Harbor — subject: Decisions and owners in client updates**
+
+Hi Harbor team,
+
+You mentioned on Dec 4 that AI-written client updates drop decisions and owners. RelayBrief drafts a client update from pasted notes, with decisions, owners and next steps. You review and send it yourself; it costs $19/month.
+
+Here's an illustrative draft using invented notes:
+
+• Decision: Mina approved the homepage layout.
+• Next step: Theo to send mobile revisions Thursday.
+• Client decision needed: annual billing copy. Owner and deadline not recorded.
+
+An ordinary AI prompt may do this too. Would this structure address what was missing in your drafts? No confidential notes needed.
+
+**Northline — subject: A draft for Friday client updates**
+
+Hi Northline team,
+
+You mentioned on Dec 2 that rewriting meeting notes into Friday updates keeps getting postponed. RelayBrief turns pasted notes into a draft you review and send, for $19/month.
+
+An illustrative update from invented notes:
+
+“Homepage layout approved by Mina. Theo will send mobile revisions Thursday. We still need the client's decision on annual billing copy; no decision owner or deadline was recorded.”
+
+Would a draft like this help with your Friday update, if a standalone tool fits your confidentiality requirements? No confidential notes needed.
+
+**Use the 90 minutes:** 15 checking actual product output against the invented example, 25 preparing the two previews/messages, 15 submitting through the supplied routes, 10 recording organization, source, send date and delivery status, and 25 reserved for replies. Maximum two tailored samples; no extra free-work promises.
+
+Review seven calendar days after sending. Track delivered organizations, qualified conversations, actual use and paid subscriptions separately. Qualification means recurring client updates, acceptable data handling, and willingness to paste notes and review drafts without unavailable integrations or certification. Count only payments toward ten.
+
+Ask interested owners what this improves over their usual AI prompt. If neither sees a meaningful advantage, improve the template/product before expanding. Silence warrants checking delivery and, after the review window, one brief follow-up—not declaring rejection. Stop generic follow-ups on any reply, opt-out or bounce. Expand this same segment only when actual use supports the value proposition; retain $19 while testing willingness to pay.

@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "sources": [
     {
       "id": "corey/product-marketing",
@@ -234,6 +234,24 @@
       "revision": "7f27586ad939437a79600c5643278073cdbc089d",
       "license": "MIT",
       "method": "references/measurement-and-experiments.md"
+    },
+    {
+      "id": "corey/marketing-loops",
+      "title": "Marketing loops",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--marketing-loops--1cjbpx6",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-loops/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/first-customers.md"
+    },
+    {
+      "id": "corey/marketing-ideas",
+      "title": "Marketing ideas",
+      "listingUrl": "https://skills.marketing/skills/coreyhaines31-marketingskills--marketing-ideas--17ubuzp",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/7f27586ad939437a79600c5643278073cdbc089d/skills/marketing-ideas/SKILL.md",
+      "revision": "7f27586ad939437a79600c5643278073cdbc089d",
+      "license": "MIT",
+      "method": "references/first-customers.md"
     },
     {
       "id": "profound/brand-voice",

@@ -1,0 +1,31 @@
+Do not scale message B, label silence as rejection, discount everybody, or follow up with every nonbuyer. The best next step is to use your two sample slots for a1 and a2, correct the false promise to b1, and suppress b2 across both lists.
+
+What the numbers actually show
+
+• Agencies: 2/6 confirmed deliveries produced positive replies so far (33.3%); 1/6 produced a negative reply and 3/6 have no reply. These are provisional observations. December 1 sends have not completed the seven-day window as of December 6; assess that window on December 8. The three silences remain “no reply,” even after the window closes.
+• Founders: 1/2 delivered messages produced a nominally positive reply (50%) within a completed observation window. But b1 is interested in capabilities you do not offer. This is not evidence of qualified demand for RelayBrief.
+• Both cohorts have zero qualified conversations, trials and paying customers. No revenue conversion has been demonstrated.
+
+The percentages cannot identify a better message: the samples are tiny, company types differ, allocation was not randomized, observation windows differ, and B misrepresented the product. The agency replies are useful leads for investigation; they do not prove agencies will buy.
+
+Keep a7 recorded as bounced and a8 as delivery unknown. Neither belongs in the six-delivery denominator. Do not count a8 as a nonreply or rejection; no outcome information is available. If you report replies against all agency organizations contacted, label that separately: 2/8, or 25%.
+
+What to do next
+
+1. Suppress b2 and agency-new-03 using their shared organization domain, retaining the opt-out across aliases and future imports. The new row's empty reply field does not erase the opt-out. Do not send either row a sales follow-up.
+2. Give a1 and a2 one sample each next week, using clearly invented notes. Demonstrate decisions, owners and next steps, then compare the result with their current process. Do not request confidential notes. Ask whether the human-reviewed workflow fits and whether they would pay $19/month; do not count a sample request as a trial or purchase.
+3. Correct b1 promptly. Treat the existing reply as interest based on an inaccurate promise, with actual product fit unknown.
+4. Close a3 for the current offer because of the SOC2 requirement. Hold a7 until a valid route is established; investigate a8's delivery status without assuming delivery.
+5. After the agency observation window closes, consider one accurate follow-up to delivered silent recipients who have not opted out. A follow-up starts a new outreach event; preserve the original seven-day results. Do not offer a discount without evidence that price is the barrier.
+
+Send this to a1
+
+“Thanks—yes. I'll send a sample next week using invented notes, so there's no need to share client information. Since you already use ChatGPT, the useful comparison is whether RelayBrief's draft improves your existing update process. It takes pasted notes and drafts a client update; you review and send it. It costs $19/month, and I haven't measured time savings. After you see the example, would you tell me what it improves, what it misses, and whether you'd pay for it?”
+
+For a2, replace the ChatGPT sentence with: “I'll focus the example on preserving the decisions and named owners, so you can judge the output directly.”
+
+Send this correction to b1
+
+“I need to correct my earlier message: RelayBrief does not connect to Slack or send updates automatically. You paste meeting notes, receive a draft, and review and send it yourself. I'm sorry I described capabilities it doesn't have. If Slack collection and automatic sending are essential, it won't meet your needs. If the manual workflow is still useful, it's $19/month.”
+
+Use the two sample responses to decide what to test next. Seek evidence of a useful workflow and willingness to pay before sending a larger batch.
