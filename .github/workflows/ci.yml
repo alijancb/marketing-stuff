@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Record the selected source snapshot
+        run: sha256sum data/stuff-sources.json > "$RUNNER_TEMP/stuff-sources.sha256"
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Typecheck
+        run: npm run typecheck
+      - name: Run unit and package tests
+        run: npm test
+      - name: Verify the portable skill and knowledge package
+        run: npm run validate:stuff
+      - name: Validate learning examples
+        run: npm run validate:learning
+      - name: Verify learning build freshness
+        run: npm run build:learning -- --check
+      - name: Build the static site
+        run: npm run build
+      - name: Check source and generated files stayed unchanged
+        run: |
+          sha256sum --check "$RUNNER_TEMP/stuff-sources.sha256"
+          git diff --exit-code
+          if [ -n "$(git ls-files --others --exclude-standard)" ]; then
+            git status --short
+            echo "Checks created untracked files; commit required generated outputs or update their build."
+            exit 1
+          fi
+      # Browser tests currently require a locally installed macOS Chrome binary.
+      # Run them locally with npm run test:browser after npm run build.

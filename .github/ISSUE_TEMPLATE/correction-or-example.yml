@@ -1,0 +1,36 @@
+name: Correction or useful example
+description: Improve a method, source attribution, learning example, or evaluation.
+title: "Correction/example: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use public, fictional, or permissioned and anonymized material. Do not paste private customer data. An issue submission does not automatically make an example a reviewed training target.
+  - type: input
+    id: location
+    attributes:
+      label: Related file, claim, or task
+      description: Link to the method, example, source, or evaluation this would improve.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed correction or example
+      description: Explain the problem and the change, or provide a short safe example with its intended decision and output.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and limits
+      description: Link supporting sources or explain what was observed. Separate measured outcomes from assumptions and say where the example may not apply.
+    validations:
+      required: true
+  - type: textarea
+    id: permission
+    attributes:
+      label: Material ownership and reuse permission
+      description: If proposing material to include, state whether it is your original work or link its license or permission. Use "no new material" if this only corrects an existing claim. Do not attach private permission records.
+    validations:
+      required: true

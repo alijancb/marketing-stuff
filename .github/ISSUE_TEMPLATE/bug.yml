@@ -1,0 +1,34 @@
+name: Bug report
+description: Report a reproducible problem with the site, skill package, or local tools.
+title: "Bug: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use public or fictional examples. Do not include private customer data, credentials, or confidential prompts in this issue.
+  - type: input
+    id: location
+    attributes:
+      label: Affected page, file, or command
+      placeholder: "For example: npm run validate:stuff, skills/stuff/SKILL.md, or a site URL"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include the smallest safe input needed to reproduce the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+      description: Include a short error message or screenshot if helpful; remove private information first.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Version and environment
+      description: Commit or package version, operating system, and relevant browser, Node, or Python version.
