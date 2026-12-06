@@ -10,6 +10,8 @@ Choose one initial segment based on need, ability to find evidence of that need,
 
 ## Build a short evidence trail
 
+If the audience or offer is still an assumption and the user requests research, follow [Customer evidence](customer-evidence.md) before constructing the prospect list. A segment should correspond to an observed situation the product can address; a reviewer's complaint is not permission to contact them or proof of current buying intent.
+
 Use supplied interviews, replies, reviews, lists, and product facts first. If browsing is available and useful, inspect relevant public sources. Record the source URL or supplied record ID, observed date when known, exact relevant observation, and what it does and does not support. Separate the date of an event from the date you accessed a page. A competitor's current copy can show its promise; it cannot show which channel acquired its customers profitably.
 
 For Treg-backed prospect discovery or page research, follow [Connected research](connected-research.md). Use the current user's connection and spending authorization. Do not turn a message-writing task into paid enrichment when the supplied context already supports a useful draft.

@@ -11,6 +11,8 @@ structuredContent envelopes. Provider-native rows need a supported text field;
 unsupported shapes fail rather than becoming observations. Empty, blocked,
 pending, truncated, partial or failed reads cannot replace successful evidence.
 Social output is a returned sample, not a claim of full account coverage.
+For third-party reviews or community pages, use --evidence-type public_signal.
+This source classification does not verify a claim or a reviewer's identity.
 """
 
 import argparse
@@ -162,9 +164,15 @@ def normalize_row(row, collection):
     return result
 
 
-def snapshot(response, *, identifier, source_id, url, fetched_at, capability):
+def snapshot(response, *, identifier, source_id, url, fetched_at, capability, evidence_type=None):
     if capability not in CAPABILITIES:
         raise ValueError("Unsupported Treg capability")
+    collection, evidence = CAPABILITIES[capability]
+    if evidence_type is not None:
+        allowed = ("published_fact", "public_signal") if collection == "pages" else ("public_signal",)
+        if evidence_type not in allowed:
+            raise ValueError(f"{capability} evidence_type must be one of: {', '.join(allowed)}")
+        evidence = evidence_type
     for label, value in (("id", identifier), ("source_id", source_id)):
         if not isinstance(value, str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}", value):
             raise ValueError(f"{label} must be a stable identifier (letters, numbers, _, ., :, -)")
@@ -175,7 +183,6 @@ def snapshot(response, *, identifier, source_id, url, fetched_at, capability):
         datetime.fromisoformat(fetched_at[:-1] + "+00:00")
     except ValueError as error:
         raise ValueError("fetched_at must be a valid calendar timestamp") from error
-    collection, evidence = CAPABILITIES[capability]
     result = {"id": identifier, "source_id": source_id, "url": url,
               "fetched_at": fetched_at, "evidence_type": evidence}
     wrappers = layers(response)
@@ -214,11 +221,14 @@ def main():
     parser.add_argument("--url", required=True)
     parser.add_argument("--fetched-at", required=True)
     parser.add_argument("--capability", required=True, choices=CAPABILITIES)
+    parser.add_argument("--evidence-type", choices=("published_fact", "public_signal"),
+                        help="Web extracts default to published_fact; use public_signal for reviews/community pages. Social sources only allow public_signal.")
     args = parser.parse_args()
     try:
         response = json.loads(args.response.read_text(encoding="utf-8"))
         result = snapshot(response, identifier=args.id, source_id=args.source_id, url=args.url,
-                          fetched_at=args.fetched_at, capability=args.capability)
+                          fetched_at=args.fetched_at, capability=args.capability,
+                          evidence_type=args.evidence_type)
     except (OSError, ValueError, TypeError) as error:
         print(f"error: {error}", file=sys.stderr)
         return 2

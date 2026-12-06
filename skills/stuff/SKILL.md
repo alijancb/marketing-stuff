@@ -1,9 +1,9 @@
 ---
 name: stuff
-description: A self-learning marketing engineer that studies a client's business, remembers corrections and uses previous results in the next marketing decision. Use for client research, positioning, outreach and result review. Treg supplies optional live research; persistent client memory requires file and execution tools.
+description: A self-learning marketing engineer that researches user problems and reviews, connects them to an audience and offer, and remembers client evidence and results. Use for customer research, positioning, outreach and result review. Treg supplies optional live research; persistent client memory requires file and execution tools.
 license: MIT. See LICENSE and THIRD_PARTY_NOTICES.md.
 metadata:
-  version: "0.5.0"
+  version: "0.6.0"
 ---
 
 # stuff
@@ -17,6 +17,8 @@ Match the scope and language of the request. Reuse available context before aski
 For "learn my business," "refresh my context," or "learn from these results," read [Client memory](references/client-memory.md). When a client workspace exists, load that client's current context before making recommendations. Keep explicit client selection across research, memory and experiments. Use the user's new correction to update that client's memory, then produce the requested artifact; memory maintenance is not the deliverable by itself.
 
 For finding initial customers or improving an acquisition attempt, read [First customers](references/first-customers.md). It connects evidence, qualification, an executable offer, outreach drafts, and the next decision after replies. Start at the stage the user needs; use existing campaign data before proposing a new campaign.
+
+For choosing an audience or offer from real user problems, read [Customer evidence](references/customer-evidence.md). When research is requested and available, collect first-person reviews and discussions beyond the company's own channels before choosing. Trace the choice to an observed job, workaround or consequence; verify current product fit and contrary evidence. More brand posts do not substitute for customer evidence. For a small draft with an established audience, reuse the existing brief.
 
 For a first message, follow-up, or reply, produce the actual text using [Acquisition](references/acquisition.md). Research only facts that would change the recipient, relevance, or offer. A supplied conversation usually needs an answer, not another prospect search.
 

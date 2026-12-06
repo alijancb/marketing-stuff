@@ -29,6 +29,63 @@ def page(text="The plan costs $29."):
 
 
 class TregSnapshotTest(unittest.TestCase):
+    def test_review_classification_preserves_text_without_inventing_metadata(self):
+        response = page("I need to collect project files without emailing each client.")
+        default = adapt(response)
+        explicit_fact = adapt(response, evidence_type="published_fact")
+        review = adapt(response, evidence_type="public_signal")
+        self.assertEqual(default, explicit_fact)
+        self.assertEqual(default["evidence_type"], "published_fact")
+        self.assertEqual(review["evidence_type"], "public_signal")
+        self.assertEqual(review["text"], default["text"])
+        row = json.loads(review["text"].splitlines()[-1])
+        self.assertEqual(row, {"url": "https://example.com", "text": response["output"]["pages"][0]["markdown"]})
+        self.assertNotIn("author", row)
+        self.assertNotIn("published_at", row)
+
+    def test_evidence_override_cannot_promote_public_sources_to_customer_evidence(self):
+        for capability in MODULE.CAPABILITIES:
+            response = page() if capability == "treg.web.extract" else {"output": {"posts": [{"text": "A public post"}]}}
+            for forbidden in ("measurement", "user_report", "", [], {}):
+                with self.subTest(capability=capability, evidence_type=forbidden), self.assertRaises(ValueError):
+                    adapt(response, capability=capability, evidence_type=forbidden)
+            if capability != "treg.web.extract":
+                self.assertEqual(adapt(response, capability=capability)["evidence_type"], "public_signal")
+                self.assertEqual(adapt(response, capability=capability, evidence_type="public_signal")["evidence_type"], "public_signal")
+                with self.subTest(capability=capability), self.assertRaises(ValueError):
+                    adapt(response, capability=capability, evidence_type="published_fact")
+
+    def test_cli_review_type_survives_memory_import_and_cli_rejects_promotions(self):
+        memory_script = SCRIPT.with_name("client_memory.py")
+        with tempfile.TemporaryDirectory() as directory:
+            folder = Path(directory)
+            data = folder / "response.json"
+            data.write_text(json.dumps(page("I keep hitting a file-upload limit.")))
+            args = [sys.executable, str(SCRIPT), str(data), "--id", "review-1", "--source-id", "review-page",
+                    "--url", ARGS["url"], "--fetched-at", ARGS["fetched_at"], "--capability", ARGS["capability"],
+                    "--evidence-type", "public_signal"]
+            result = subprocess.run(args, cwd=folder, capture_output=True, text=True, check=True)
+            observation = folder / "observation.json"
+            observation.write_text(result.stdout)
+            memory = [sys.executable, str(memory_script), "--root", str(folder / "memory"), "--client", "review-client"]
+            subprocess.run(memory + ["init"], capture_output=True, text=True, check=True)
+            saved = subprocess.run(memory + ["observe", "--input", str(observation)], capture_output=True, text=True, check=True)
+            self.assertEqual(json.loads(saved.stdout)["status"], "recorded")
+            loaded = subprocess.run(memory + ["context", "--as-of", "2026-12-06"], capture_output=True, text=True, check=True)
+            context = json.loads(loaded.stdout)
+            self.assertEqual(context["sources"][0]["last_success"]["evidence_type"], "public_signal")
+            self.assertEqual(context["facts"], [])
+            self.assertEqual(context["results"], [])
+            for change in ("measurement", "user_report"):
+                rejected = subprocess.run(args[:-1] + [change], capture_output=True, text=True)
+                self.assertEqual(rejected.returncode, 2)
+                self.assertEqual(rejected.stdout, "")
+            data.write_text(json.dumps({"output": {"posts": [{"text": "A public post"}]}}))
+            social_args = ["treg.x.user.posts" if arg == "treg.web.extract" else arg for arg in args[:-1]] + ["published_fact"]
+            rejected = subprocess.run(social_args, capture_output=True, text=True)
+            self.assertEqual(rejected.returncode, 2)
+            self.assertEqual(rejected.stdout, "")
+
     def test_cli_envelope_keeps_public_facts_and_provenance_not_private_metadata(self):
         response = {"result": {**page(), "_treg": {"served_by": "provider.web.extract"}},
                     "_treg": {"http_status": 200, "call_id": "private-receipt", "charged_micro": 250},

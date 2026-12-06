@@ -2,6 +2,15 @@
 
 Versions below describe the local stuff skill and repository work. They do not indicate a published website, trained model, or measured customer benefit. Verification records preserve the evidence available at each version.
 
+## 0.6.0 — 2026-12-06
+
+- Added customer-evidence research through the user's Treg connection: inspect original reviews/discussions, retain jobs and workarounds, deduplicate voices and check contrary evidence before choosing an audience and offer.
+- Connected that evidence to first-customer work, positioning and client memory; public reports remain attributed signals and strategy remains a hypothesis until actual outcomes support it.
+- Added an explicit public-signal classification for web-extracted reviews and community pages. Social sources cannot be promoted into product facts or customer measurements by the adapter.
+- Included the new workflow in the complete package and generated paste edition. Existing source imports and the shared knowledge corpus are unchanged; private research remains outside Git.
+
+[Verification](docs/stuff-v06-verification.md)
+
 ## 0.5.0 — 2026-12-06
 
 - Positioned Stuff as a self-learning marketing engineer, with learning defined as client-specific memory, corrections and evidence-backed decisions; no model-weight training or outcome improvement is claimed.

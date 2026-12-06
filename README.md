@@ -4,11 +4,11 @@
 
 **Your self-learning marketing engineer.**
 
-Stuff studies your business through your website and social profiles, remembers your corrections, and uses previous results to make the next marketing decision. Treg supplies connected research; a local client workspace keeps facts, evidence and experiments across sessions.
+Stuff studies your product and the problems people report in reviews and discussions, connects that evidence to an audience and offer, and remembers corrections and results for the next decision. Treg supplies connected research; a local client workspace keeps facts, evidence and experiments across sessions.
 
 Use the complete skill with a file-capable agent for persistent client memory. Copy and paste still works for supplied-context drafting, with memory limited to the conversation or a handoff you save. Live research uses your own Treg connection and budget.
 
-**v0.5** · 37 selected MIT source skills · 9 methods · 720 local knowledge records · 7 research cards in the paste edition
+**v0.6** · 37 selected MIT source skills · 9 methods · 720 local knowledge records · 7 research cards in the paste edition
 
 [Copy the skill](public/stuff.txt) · [Complete package](skills/stuff/) · [Source manifest](data/stuff-sources.json) · [Changelog](CHANGELOG.md)
 
@@ -41,7 +41,18 @@ Record what the evidence supports and what remains uncertain.
 Use that learning to draft the next message or choose the next test.
 ```
 
-Three useful requests: **Learn my business**, **Refresh my context**, and **Learn from these results**. Small tasks still work: “Remember that we no longer offer onboarding calls, then correct this reply.”
+To choose an audience and offer from customer evidence:
+
+```text
+Use stuff for [client]. Find real user problems and reviews through Treg,
+including alternatives and the job people are trying to do. Open original
+sources, check contrary evidence and whether our current product fits.
+Choose a specific audience and feasible offer, then make a useful sample.
+Save reports separately from hypotheses in this client's memory.
+Research budget: [maximum for this task].
+```
+
+Useful requests include **Learn my business**, **Find customer problems**, **Refresh my context**, and **Learn from these results**. Small tasks still work: “Remember that we no longer offer onboarding calls, then correct this reply.”
 
 Connect your own Treg account through your compatible host's connector settings using `https://treg.to/mcp/`, or use an already configured local Treg CLI. Select the team that pays for research. The host keeps credentials; Stuff does not use a shared author account. Available data depends on the provider and access: public posts do not expose private messages or customer conversions. [Connected research](skills/stuff/references/connected-research.md).
 
@@ -52,6 +63,7 @@ For text-only use, open [`stuff.txt`](public/stuff.txt), choose **Raw**, and pas
 | Input | What changes |
 | --- | --- |
 | Website or social source | Dated observation with source and content history; unavailable refreshes preserve the last usable snapshot |
+| User review or discussion | Attributed report of a job, problem or workaround; independent voices and contrary evidence inform a provisional audience and offer |
 | Your correction | Client-specific fact or preference, with the prior revision retained |
 | Experiment results | Segment, offer, message version, outcome counts and observation window |
 | Evidence-backed lesson | A scoped working hypothesis or supported lesson used by the next task, with limitations and retraction history |
@@ -67,6 +79,7 @@ Client memory stays outside the shared skill, is Git-ignored by default, and is 
 | Work | Useful output |
 | --- | --- |
 | [Client memory](skills/stuff/references/client-memory.md) | A business brief that persists, evidence changes, remembered corrections and lessons from previous results |
+| [Customer evidence](skills/stuff/references/customer-evidence.md) | Inspected user reports, a reason to choose an audience, current-fit checks and an offer tied to an observed problem |
 | [First customers](skills/stuff/references/first-customers.md) | Qualified shortlist, executable offer, outreach drafts, and an evidence-based next decision |
 | [Positioning and research](skills/stuff/references/context-and-strategy.md) | A buyer, current alternative, supported promise, and clear tradeoff |
 | [Copy and conversion](skills/stuff/references/writing-and-conversion.md) | Homepage sections, landing pages, and focused edits |
@@ -102,6 +115,8 @@ The v0.4 development check used two fresh fictional tasks: first-customer outrea
 The initial v0.5 checks covered client memory, corrections, source refreshes and using saved results in a new session, with 120 passing tests. [Verification and limits](docs/stuff-v05-verification.md).
 
 A follow-up public-business test collected Tally's website, 20 X posts and six LinkedIn posts through Treg, saved evidence-cited client memory and tested its use in a separate chat. It exposed and fixed dropped social publication dates. This tests context continuity, not marketing uplift or superiority over ordinary chat. [Live test and limitations](docs/stuff-live-tally-verification.md).
+
+The v0.6 live test added original reviews and discussions. A fresh agent selected a specific event-enquiry use case, rejected weaker switching claims using contrary evidence, and produced a branching starter with route checks. The strongest matching account was one historical review, so audience validation remains partial. No campaign or customer outcome was measured. [Customer-evidence test](docs/stuff-v06-verification.md).
 
 Without browsing or supplied data, stuff works from your context. It does not gain account access, send campaigns, or verify unavailable results just because you paste it into a chat.
 
