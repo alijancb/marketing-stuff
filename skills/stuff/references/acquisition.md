@@ -18,7 +18,18 @@ Define necessary fit criteria, explicit exclusions, and a timely problem signal 
 
 For each candidate record organization, fit evidence, signal and date, source, uncertainty, and suggested opening. Deduplicate by organization/domain. A contact address is unverified unless verification actually occurred; a plausible email pattern is not verification. Keep unknown fields blank and explain the coverage. Do not infer sensitive personal attributes or pull private contact information.
 
-Write outreach around an observed business situation, a relevant benefit, substantiated proof if available, and one low-effort question. Avoid fake familiarity, misleading reply prefixes, invented urgency, and generic compliments. Follow-ups must add useful information. A reply, opt-out, or invalid address ends the draft sequence for that person. Deliver the subject, full body, follow-up timing, and stop conditions. Drafting does not authorize sending.
+Write outreach around an observed business situation, a relevant benefit, substantiated proof if available, and one low-effort question. Avoid fake familiarity, misleading reply prefixes, invented urgency, and generic compliments. Follow-ups must add useful information. A reply, opt-out, or invalid address ends the draft sequence for that person. For email, include a subject when needed; include follow-up timing and stop conditions when planning a sequence. Drafting does not authorize sending.
+
+## Help with the message the user needs now
+
+Reuse the chosen channel, recipient, product limits, offer and voice. If the channel is unknown and materially changes the message, ask one focused question while preparing a provisional draft. Write in the recipient's requested language; keep analysis in the user's language. Do not automatically produce a multichannel sequence or several near-identical variants.
+
+- **First contact:** explain the specific relevance, include a useful observation or small finished example when the evidence allows, and ask one easy question. A useful sample must stay within the founder's delivery capacity. Keep a brief evidence note outside the sendable text.
+- **Follow-up:** check whether a reply, refusal, bounce or existing conversation already makes the sequence inappropriate. Add a new useful detail; if none exists, recommend waiting or stopping instead of manufacturing urgency. Proposed timing is not a scheduled action.
+- **Reply:** answer the question actually asked before advancing the sale. Preserve stated prices and limits. If someone needs an unsupported integration, say so; do not promise a roadmap date or describe a manual workaround as automatic. Suggest a call only when it helps the recipient's next decision.
+- **Review:** distinguish delivery, an interested reply, a qualified conversation and a purchase. Use the buyer's stated reason to change the next draft or qualification rule; silence alone does not identify the cause.
+
+Default output for a narrow writing task: the sendable draft, the material evidence or assumption behind it, and the next action if needed. A prospect list is not a substitute for the requested message. If no verified recipient facts exist, write an honest general draft or mark the missing fact outside it; never pretend to have inspected their business.
 
 ## Qualification and objections
 
@@ -30,7 +41,7 @@ For live objections, identify what the buyer is deciding before rebutting: missi
 
 Separate offer, audience hypothesis, creative angle, landing promise, and conversion event. Produce materially different concepts before micro-variations. Match the landing page to the claim; unsupported outcomes stay out of copy. Label budgets as proposed test limits, never guaranteed returns. For account findings, use `paid-audits.md`; with no evidence, return a campaign brief and requested inputs, not an audit.
 
-**Output:** the requested usable artifact, assumptions or evidence gaps, one success measure with its denominator, and the next review decision. Avoid delivering every channel when only one was requested.
+**Output:** the requested usable artifact and material assumptions or evidence gaps. When planning or reviewing an acquisition experiment, also include a success measure with its denominator and the next review decision. Avoid delivering every channel when only one was requested.
 
 **Sources:** adapted from Corey Haines' MIT [marketingskills](https://github.com/coreyhaines31/marketingskills): `social`, `ads`, `prospecting`, `cold-email`. Full pinned provenance and license notices accompany this package.
 

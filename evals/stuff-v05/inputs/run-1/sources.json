@@ -1,0 +1,33 @@
+[
+  {
+    "source_id": "home",
+    "url": "https://fieldledger.example/",
+    "kind": "official_page",
+    "fetched_at": "2026-11-29",
+    "published_at": null,
+    "status": "ok",
+    "body": "FieldLedger turns an uploaded maintenance-expense CSV into a draft monthly summary for small property managers. A person reviews the summary before sharing it with property owners. No bank sync, accounting certification or automatic sending. Start with your own export or our invented demo CSV."
+  },
+  {
+    "source_id": "pricing",
+    "url": "https://fieldledger.example/pricing",
+    "kind": "official_page",
+    "fetched_at": "2026-11-29",
+    "published_at": "2026-11-20",
+    "status": "ok",
+    "body": "FieldLedger Solo \u2014 $29/month. Includes one workspace and CSV-to-summary drafting. Cancel any time. This is a monthly price, not an annual-billing equivalent."
+  },
+  {
+    "source_id": "linkedin-company",
+    "url": "https://www.linkedin.com/company/fieldledger-example/",
+    "kind": "public_social",
+    "fetched_at": "2026-11-29",
+    "published_at": "2026-11-28",
+    "status": "ok",
+    "body": "Our first demo shows how a CSV of maintenance expenses becomes a readable draft for property owners. You review it before sharing. We are testing with small independent property managers.",
+    "public_metrics": {
+      "reactions": 9,
+      "comments": 2
+    }
+  }
+]

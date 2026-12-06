@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "stage": "knowledge connected to stuff 0.4; first-customer workflow and local outreach review; correction-data workflow with synthetic candidates; no model weight training performed",
+  "stage": "stuff 0.5: local client-specific memory and outcome-supported lessons; separate correction-data workflow with synthetic candidates; no model weight training performed",
   "scope": "English-language startup marketing, beginning with positioning, homepage copy, first-user acquisition and outreach; broader licensed methods retained with source metadata.",
   "layers": [
     {
@@ -81,5 +81,13 @@
     "defaultExport": "Only train-split real cases with declared permission evidence and human approval evidence",
     "syntheticExport": "Explicit --include-synthetic; remains labeled model candidate, never expert ground truth",
     "remoteTrainingPerformed": false
+  },
+  "clientMemory": {
+    "implementation": "skills/stuff/scripts/client_memory.py",
+    "defaultRoot": ".stuff/clients/<client-id>/",
+    "scope": "Selected client only; source observations, facts, corrections, experiment results and scoped lessons",
+    "sharedTrainingExport": "None; any future export requires separate permission and review",
+    "weightTraining": false,
+    "automaticMonitoring": false
   }
 }

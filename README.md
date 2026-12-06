@@ -1,48 +1,72 @@
-![stuff — Marketing engineering for your first customers.](docs/assets/stuff-header.svg)
+![stuff — Your self-learning marketing engineer.](docs/assets/stuff-header.svg)
 
 # stuff
 
-**Marketing engineering for your first customers.**
+**Your self-learning marketing engineer.**
 
-Give stuff your product facts, customer evidence, and constraints. Find a reachable segment, prepare useful outreach, and use the replies to decide what to do next. Keep the buyer, evidence, offer, and results connected across attempts.
+Stuff studies your business through your website and social profiles, remembers your corrections, and uses previous results to make the next marketing decision. Treg supplies connected research; a local client workspace keeps facts, evidence and experiments across sessions.
 
-Copy it into a conversation with your AI and start with the task you need done. No terminal, upstream signup, or marketing account required.
+Use the complete skill with a file-capable agent for persistent client memory. Copy and paste still works for supplied-context drafting, with memory limited to the conversation or a handoff you save. Live research uses your own Treg connection and budget.
 
-**v0.4** · 37 selected MIT source skills · 9 methods · 720 local knowledge records · 7 research cards in the paste edition
+**v0.5** · 37 selected MIT source skills · 9 methods · 720 local knowledge records · 7 research cards in the paste edition
 
 [Copy the skill](public/stuff.txt) · [Complete package](skills/stuff/) · [Source manifest](data/stuff-sources.json) · [Changelog](CHANGELOG.md)
 
 ## Try it
 
-1. Open [stuff.txt](public/stuff.txt), choose **Raw**, and copy the entire file.
-2. Paste it into a new conversation with your AI.
-3. Add your brief. Start with this:
+Give a file-capable agent the complete [`skills/stuff/`](skills/stuff/) folder and ask it to read [`SKILL.md`](skills/stuff/SKILL.md). Keep the scripts, references, knowledge and notices together. Use a working project for client memory.
 
 ```text
-Use stuff to help me find my first customers.
+Use stuff to learn my business and remember it for future work.
 
-Product: [what it actually does, and what it cannot do]
-Customer: [who it is for and the situation they are in]
-Current alternative: [what they do today]
-Evidence: [customer words, observations, or results I can support]
-Offer: [price, trial, and the action I want someone to take]
-Constraints: [time, budget, access, and anything I cannot promise]
+Client: [stable name]
+Website: [URL]
+X / LinkedIn: [relevant profile or company URLs]
+Goal: [the marketing decision or artifact I need]
+Constraints: [time, budget, access, product limitations]
+Research budget: [maximum for this task, or use supplied material only]
 
-Choose one reachable segment and explain the tradeoff. Qualify the
-candidates I provide, or research them if browsing is available.
-Write a message and a small useful sample within my capacity.
-Define what we should learn and when to review the results.
-Label assumptions; never invent prospects or verified contact details.
+Use my available Treg connection for relevant research. Save sources,
+product facts and corrections in this client's local workspace.
+Separate observed facts from hypotheses, then make the useful artifact.
 ```
 
-Come back with the replies: “Here are the results and the messages we sent. What should I continue, change, or stop? Write the next useful message.” Small edits work too.
+Return in another session using the same project and client:
 
-For a file-capable agent, copy the complete [`skills/stuff/`](skills/stuff/) folder and have it read [`SKILL.md`](skills/stuff/SKILL.md). Keep the references, knowledge, license, and notices together. The package includes local search; the paste edition contains its seven selected cards. Both depend on your AI host's available tools and context capacity.
+```text
+Use stuff for [client]. Load its saved context.
+Refresh the relevant sources within my research budget.
+Here are the results from our last attempt: [replies or measurements].
+Record what the evidence supports and what remains uncertain.
+Use that learning to draft the next message or choose the next test.
+```
+
+Three useful requests: **Learn my business**, **Refresh my context**, and **Learn from these results**. Small tasks still work: “Remember that we no longer offer onboarding calls, then correct this reply.”
+
+Connect your own Treg account through your compatible host's connector settings using `https://treg.to/mcp/`, or use an already configured local Treg CLI. Select the team that pays for research. The host keeps credentials; Stuff does not use a shared author account. Available data depends on the provider and access: public posts do not expose private messages or customer conversions. [Connected research](skills/stuff/references/connected-research.md).
+
+For text-only use, open [`stuff.txt`](public/stuff.txt), choose **Raw**, and paste it into your conversation. Supply the facts or accessible host tools. Pasting instructions alone does not attach the scripts, connect Treg, create durable memory, or start background monitoring.
+
+## How it learns
+
+| Input | What changes |
+| --- | --- |
+| Website or social source | Dated observation with source and content history; unavailable refreshes preserve the last usable snapshot |
+| Your correction | Client-specific fact or preference, with the prior revision retained |
+| Experiment results | Segment, offer, message version, outcome counts and observation window |
+| Evidence-backed lesson | A scoped working hypothesis or supported lesson used by the next task, with limitations and retraction history |
+
+The [memory helper](skills/stuff/scripts/client_memory.py) keeps each client in `.stuff/clients/<client-id>/memory.sqlite3`. It uses Python's standard library, works locally, and makes no network calls. The [Treg response adapter](skills/stuff/scripts/treg_snapshot.py) normalizes supported saved responses before storage. Both are optional tools used by the host agent; the host performs research and reasoning.
+
+**Self-learning means updated client memory and decisions.** It does not mean model-weight training, verified performance improvement, or automatic adoption of every popular post. Public engagement can generate a hypothesis; a customer-outcome lesson needs relevant supplied measurements. The script checks evidence structure, while source interpretation still needs the agent and user.
+
+Client memory stays outside the shared skill, is Git-ignored by default, and is not automatically exported into training data. Read-only context loading, source-change detection, corrections and retractions are documented in [Client memory](skills/stuff/references/client-memory.md).
 
 ## What it can help with
 
 | Work | Useful output |
 | --- | --- |
+| [Client memory](skills/stuff/references/client-memory.md) | A business brief that persists, evidence changes, remembered corrections and lessons from previous results |
 | [First customers](skills/stuff/references/first-customers.md) | Qualified shortlist, executable offer, outreach drafts, and an evidence-based next decision |
 | [Positioning and research](skills/stuff/references/context-and-strategy.md) | A buyer, current alternative, supported promise, and clear tradeoff |
 | [Copy and conversion](skills/stuff/references/writing-and-conversion.md) | Homepage sections, landing pages, and focused edits |
@@ -59,16 +83,13 @@ The complete package also includes an optional offline [outreach reviewer](skill
 
 ## A small example
 
-**Fictional input:** A tool turns pasted meeting notes into draft client updates. The founder can make two samples this week; there is no automatic sending or customer proof yet. A supplied studio owner says they rewrite notes every Friday. Another requires an integration the product does not offer.
+**Fictional example:** A founder's pricing page changes from $29 to $49. They correct the preferred voice to short, direct sentences. An outreach export records two interested replies among twenty delivered messages, with no customers yet.
 
-An illustrative result:
+Stuff stores the new published price and voice correction with their history, records the experiment separately from sales, and uses those facts when the founder returns. A viral LinkedIn post may suggest a topic to test; it does not turn the two replies into revenue or erase the founder's product constraints.
 
-- **Select:** Start with the studio whose stated workflow fits; exclude the integration-dependent prospect. Keep the evidence attached to that decision.
-- **Make:** Draft a short message with an example using invented notes, so the recipient need not share confidential data to see the output.
-- **Review:** When replies arrive, distinguish requests for samples, missing capabilities, opt-outs, and silence. Keep follow-ups out of existing conversations and respect the two-sample limit.
-- **Continue:** Revise the qualification rule or message based on the actual replies, retaining what was tried and why.
+A blocked LinkedIn refresh remains an access gap. An incorrect lesson can be retracted. The next draft uses the selected client's current context, with stale or conflicting evidence made visible.
 
-This illustrates the process. It is not evidence that the tool gets customers, or that a skill outperforms ordinary chat.
+This illustrates the workflow, not measured customer benefit.
 
 ## What backs it
 
@@ -78,11 +99,13 @@ The v0.3 comparison used three cases and nine first answers. It found **no decis
 
 The v0.4 development check used two fresh fictional tasks: first-customer outreach and reply review. Both conditions met the practical checklist, with no clear advantage established. The new offline helper has 12 tests; it adds repeatable computation without promising better marketing outcomes. [See the first outputs and verification](docs/stuff-v04-verification.md).
 
+The v0.5 checks cover client memory, corrections, source refreshes and using saved results in a new session. One live Treg website response was normalized and stored; X/LinkedIn adapter cases use synthetic fixtures. The full test suite has 120 passing tests. [Verification and limits](docs/stuff-v05-verification.md).
+
 Without browsing or supplied data, stuff works from your context. It does not gain account access, send campaigns, or verify unavailable results just because you paste it into a chat.
 
-## How it learns
+## Separate correction-data pipeline
 
-The local pipeline starts with six fictional before/after cases: four training candidates, one validation case, and one test case. It records correction reasons and keeps the splits separate. Real work needs permission and review; model-reviewed examples are candidates, not expert ground truth or measured outcomes. See the [learning guide](learning/README.md) for checks and explicit exports. **No model weights have been trained.**
+The repository also contains an offline dataset workflow, distinct from client memory. It starts with six fictional before/after cases: four training candidates, one validation case, and one test case. It records correction reasons and keeps the splits separate. Real work needs permission and review; model-reviewed examples are candidates, not expert ground truth or measured outcomes. See the [learning guide](learning/README.md) for checks and explicit exports. **No model weights have been trained.**
 
 ## Work on the project
 

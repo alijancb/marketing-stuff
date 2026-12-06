@@ -1,0 +1,21 @@
+FieldLedger helps small independent property managers turn a maintenance-expense CSV into a draft monthly summary for property owners. A person reviews it before sharing. Solo costs $29/month, billed monthly, for one workspace and CSV-to-summary drafting; cancel any time. There is no bank sync, accounting certification, or automatic sending, and no evidence of measurable time savings. Marketing capacity is one founder, four hours a week.
+
+Your November test targeted managers with 10–50 units using message v1 and an invented-data demo offer. From November 15–29, 12 organizations were contacted: 10 confirmed delivered, one bounced, and one had unknown delivery and outcomes. Among delivered organizations, four replied: two positive, one negative, one opt-out. You separately recorded one held qualified conversation, one trial, and zero paid customers. Two positive replies do not mean two qualified buyers. This single selected cohort cannot establish a winning approach.
+
+The replies suggest emphasizing the invented-data demo and human review, while excluding buyers who require bank sync. I saved these as hypotheses. The LinkedIn snapshot’s nine reactions and two comments are engagement only.
+
+Draft LinkedIn post:
+
+> Managing maintenance expenses for a small property portfolio?
+>
+> FieldLedger turns an uploaded maintenance-expense CSV into a draft monthly summary for property owners.
+>
+> You review the summary and check the expense categories before sharing it. Nothing is sent automatically.
+>
+> You can explore the workflow using our invented demo CSV, without uploading owner information. If you use FieldLedger with your own expenses, you start with your CSV export; bank sync isn’t available.
+>
+> FieldLedger Solo is $29/month for one workspace. Cancel any time.
+>
+> Explore the demo workflow at [FieldLedger](https://fieldledger.example/).
+
+Saved and reloaded under client `fieldledger` in `/tmp/stuff-v05-forward/memory`: the supplied home, pricing, and LinkedIn snapshots with URLs and dates; your constraints; the experiment, exact buyer quotes, distinct outcomes, and hypotheses. All current records passed the helper’s usability checks as of November 29. In another chat, specify this client and memory root so it can load the saved context. The post is a draft; nothing was published.

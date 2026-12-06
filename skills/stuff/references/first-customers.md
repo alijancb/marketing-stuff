@@ -12,6 +12,8 @@ Choose one initial segment based on need, ability to find evidence of that need,
 
 Use supplied interviews, replies, reviews, lists, and product facts first. If browsing is available and useful, inspect relevant public sources. Record the source URL or supplied record ID, observed date when known, exact relevant observation, and what it does and does not support. Separate the date of an event from the date you accessed a page. A competitor's current copy can show its promise; it cannot show which channel acquired its customers profitably.
 
+For Treg-backed prospect discovery or page research, follow [Connected research](connected-research.md). Use the current user's connection and spending authorization. Do not turn a message-writing task into paid enrichment when the supplied context already supports a useful draft.
+
 For audience and alternative analysis, use [Context and strategy](context-and-strategy.md). Search the local corpus or embedded research shelf only for an unresolved decision. State how a retrieved example changes the choice and where it differs. A famous company's reported result is not a forecast for this product.
 
 Distinguish company fit from a reason to contact it now. A company having employees, a recent funding round, or a new job posting does not by itself prove the specific pain. Current first-person evidence is stronger than an old directory label; an old signal may justify a verification step. Without research access, work through supplied candidates and mark unsupported ones as unverified. Never substitute invented company names or emails for a factual prospect list.
@@ -60,7 +62,7 @@ Run `python3 /path/to/stuff/scripts/review_outreach.py results.csv --as-of YYYY-
 
 ## Carry the learning into the next run
 
-Keep one compact experiment record in the conversation: ID, current segment and exclusions, evidence IDs, approved claims, offer, message version, measurement definition, observation window, results as of a date, buyer-stated reasons, next decision, and unresolved questions. If the user asks to save work and file tools exist, update an agreed project location. Do not claim persistence from a pasted prompt.
+Keep one compact experiment record: ID, current segment and exclusions, evidence IDs, approved claims, offer, message version, measurement definition, observation window, results as of a date, buyer-stated reasons, next decision, and unresolved questions. For durable work, use [Client memory](client-memory.md) to store supplied results and scoped lessons, then load that client's context on the next task. In paste-only use, keep the record in conversation; do not claim persistence from a pasted prompt.
 
 On resumption, read the previous record and newer evidence, retain stable organization IDs, check suppression and existing conversations, and identify the material change before drafting another batch. A repeated run with unchanged inputs should not create duplicate outreach. If no new evidence changes the decision, say what input or review date is needed. Manual review is sufficient; background monitoring requires actual tools and a separate user request.
 

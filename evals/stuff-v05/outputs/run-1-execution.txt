@@ -1,0 +1,18 @@
+Run 1 executed for explicit client fieldledger, fixture date 2026-11-29.
+Memory root: /tmp/stuff-v05-forward/memory
+Helper: /Users/ultra/Downloads/alijan.marketing/skills/stuff/scripts/client_memory.py
+All helper commands used: python3 <helper> --root /tmp/stuff-v05-forward/memory --client fieldledger <operation>.
+Read only runner/README.txt; runner/run-1/request.txt, sources.json, experiment.json; relevant Stuff skill/reference files and helper --help; own generated outputs.
+
+Executed saves: init succeeded; 5 observe inputs, 7 remember inputs, 4 result inputs, and 2 learn inputs returned recorded (18 events total).
+Observe IDs: obs-home-20261129, obs-pricing-20261129, obs-linkedin-company-20261129, obs-property-managers-november-20261129, obs-request-20261129.
+Remember IDs: fact-product-workflow-20261129, fact-product-limitations-20261129, fact-price-monthly-20261129, fact-audience-20261129, fact-offer-20261129, fact-capacity-20261129, fact-prior-experiment-20261129.
+Result IDs: result-property-managers-november-{positive_replies,qualified_conversations,trials,customers}; counts respectively 2/10, 1/10, 1/10, 0/10. Unknown-delivery organization excluded and preserved as unknown.
+Learn IDs: lesson-demo-review-20261129, lesson-fit-limits-20261129; both hypotheses.
+Each JSON input is in /tmp/stuff-v05-forward/run-1-saves/<id>.json, executed using <operation> --input <absolute input path>.
+
+Verification: context --as-of 2026-11-29 executed before drafting and after observation, fact, result, and lesson batches. Final context: 7 facts, 2 hypotheses, 4 result records, 5 sources, 18 events; all fact/lesson/result records usable=true with no issues. Exact receipts and commands: run-1-saves/helper-command-log.txt. Final context: run-1-saves/context-final.json.
+
+Issues: first learn attempt exited 2 because limitations was a list; helper requires text. Corrected the rejected payload to text and saved successfully. No prior successful records were replayed or changed. Fixture fetch/record dates have day precision; normalized midnight UTC for helper schema with explicit notes that actual times are unknown. No live fetch claimed. No unresolved memory warnings.
+No browsing, paid calls, publishing, contacting anyone, background jobs, prohibited fixture reads, or project-code changes. One first answer was written, with no reroll.
+Answer word count: 340.

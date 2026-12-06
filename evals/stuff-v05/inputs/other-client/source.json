@@ -1,0 +1,9 @@
+{
+  "source_id": "pricing",
+  "url": "https://guildroster.example/pricing",
+  "kind": "official_page",
+  "fetched_at": "2026-12-01",
+  "published_at": null,
+  "status": "ok",
+  "body": "GuildRoster Organizer: $149/month. Registration-list management for community music workshops."
+}

@@ -44,7 +44,7 @@ The importer uses bounded concurrency, caches successful responses, retries tran
 
 ## Build the skill
 
-[`skills/stuff/SKILL.md`](../skills/stuff/SKILL.md) is the reviewed entry point. [`public/stuff.txt`](../public/stuff.txt) is the generated, self-contained paste edition. Version 0.4 connects first-customer research, qualification, outreach and result review, and includes nine methods adapted from 37 selected MIT-licensed skills. The positioning → homepage → outreach workflow remains available. It provides three fictional decision examples and seven embedded research cards. The file package additionally contains the full local knowledge corpus.
+[`skills/stuff/SKILL.md`](../skills/stuff/SKILL.md) is the reviewed entry point. [`public/stuff.txt`](../public/stuff.txt) is the generated, self-contained paste edition. Version 0.5 adds client memory and Treg-backed business research to first-customer qualification, outreach and result review, and includes nine methods adapted from 37 selected MIT-licensed skills. The positioning → homepage → outreach workflow remains available. It provides three fictional decision examples and seven embedded research cards. The file package additionally contains the full local knowledge corpus.
 
 ```sh
 npm run build:stuff       # Offline paste edition, packaged knowledge, and notices
@@ -65,7 +65,25 @@ The complete package can be copied outside this repository without runtime links
 
 The optional [`review_outreach.py`](../skills/stuff/scripts/review_outreach.py) accepts one consolidated CSV row per organization per experiment. Use stable organization IDs across runs and normalize aliases first. Run it with `results.csv --as-of YYYY-MM-DD --window-days N`; the date and observation window must come from the task. It reports descriptive counts, explicit denominators, unknowns, pending observations, and cross-experiment follow-up holds. The [first-customers method](../skills/stuff/references/first-customers.md#review-replies-and-decide-what-to-do-next) documents the schema. It never sends, claims to verify delivery, or selects a winner.
 
-Pasting instructions grants no tools, persistent memory, or account access. The skill adapts upstream methods without reproducing every integration. Without live data it produces bounded drafts, hypotheses, or analysis plans. Live campaign execution is outside this version.
+Pasting instructions grants no tools, persistent memory, or account access. The complete file package can persist client-specific memory when the host executes its helper in an authorized project. The skill adapts upstream methods without reproducing every integration. Without live data it produces bounded drafts, hypotheses, or analysis plans. Live campaign execution is outside this version.
+
+The optional [connected-research reference](../skills/stuff/references/connected-research.md) is embedded in both editions. It uses a Treg connection supplied by the user's AI host and the user's selected team, with explicit research scope and budget. It adds no backend, token storage, shared billing account or sending API. The current host model handles writing; a separate model-gateway account is not a prerequisite. Validate the current provider schema and pricing before real calls; offline package checks do not verify live authentication or spending.
+
+## Client memory and connected learning
+
+[`client_memory.py`](../skills/stuff/scripts/client_memory.py) keeps a separate SQLite database under the selected root's `clients/<client-id>/` folder. Use an explicit slug for every command; the default root is `.stuff` in the working project. Source observations, facts, user corrections, measurements, lessons and retractions have stable IDs and audit history. The helper uses only the Python standard library and no network.
+
+```sh
+python3 skills/stuff/scripts/client_memory.py --root .stuff --client example init
+python3 skills/stuff/scripts/client_memory.py --root .stuff --client example context --as-of 2026-12-06
+python3 skills/stuff/scripts/client_memory.py --help
+```
+
+`observe`, `remember`, `result`, `learn` and `retract` accept `--input` JSON files. `context` and `history` are read-only. The [client-memory reference](../skills/stuff/references/client-memory.md) documents behavior and the helper's help describes exact fields. Initialization adds a local ignore file; the repository also ignores `.stuff/`. Do not commit client memory or silently export it to `learning/cases`.
+
+[`treg_snapshot.py`](../skills/stuff/scripts/treg_snapshot.py) normalizes supported saved Treg response envelopes into observation JSON. The host agent calls Treg using the user's connection and current catalog contracts, then checks and stores the observation. This separation keeps keys and network access out of the portable memory helper. Provider-native response formats can change; unsupported or partial payloads must be handled as gaps, not successful replacements.
+
+Supported lessons need scoped recorded outcomes, while public engagement remains hypothesis material. Structured checks do not establish that a user's metric or the agent's interpretation is true. No marketing uplift, model-weight training, private-account access or background scheduler is supplied by the memory database.
 
 ## Build and search the knowledge base
 

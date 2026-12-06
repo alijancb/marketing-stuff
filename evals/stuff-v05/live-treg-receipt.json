@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-12-06T10:28:28Z",
+  "capability": "treg.web.extract",
+  "sourceUrl": "https://treg.to",
+  "httpStatus": 200,
+  "callId": "01a24ae301757cc8ba356c4f66cd3eea",
+  "chargedMicroUsd": 250,
+  "provider": "crawl4ai.web.scrape",
+  "adapterStatus": "ok",
+  "writeStatus": "recorded",
+  "storedSourceCount": 1,
+  "storedTextSha256": "c914a0c683670b3541e3c194a7b566fd32466a6a89ada5cf72aed84b40891bc8",
+  "sourceBodyBundled": false,
+  "liveXOrLinkedInCalls": false,
+  "note": "Single public website read through configured Treg CLI; actual provider response normalized and stored in temporary client memory. No credentials or client data committed."
+}

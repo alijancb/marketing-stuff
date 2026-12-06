@@ -14,12 +14,12 @@ from build_stuff_knowledge import validate_card
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "skills/stuff"
-VERSION = "0.4.0"
+VERSION = "0.5.0"
 METHODS = (
     "context-and-strategy", "writing-and-conversion", "content-and-search", "voice",
     "acquisition", "lifecycle-and-growth", "measurement-and-experiments", "paid-audits", "first-customers",
 )
-REFERENCES = (*METHODS, "positioning-to-outreach", "decision-examples", "research-shelf")
+REFERENCES = (*METHODS, "positioning-to-outreach", "decision-examples", "research-shelf", "connected-research", "client-memory")
 SHELF_IDS = (
     "acquisition-dunford-positioning-alternatives-2021",
     "acquisition-stripe-landing-copy-method",

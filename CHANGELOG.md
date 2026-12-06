@@ -2,6 +2,17 @@
 
 Versions below describe the local stuff skill and repository work. They do not indicate a published website, trained model, or measured customer benefit. Verification records preserve the evidence available at each version.
 
+## 0.5.0 — 2026-12-06
+
+- Positioned Stuff as a self-learning marketing engineer, with learning defined as client-specific memory, corrections and evidence-backed decisions; no model-weight training or outcome improvement is claimed.
+- Added local per-client SQLite memory, source observation history, refresh deduplication, scoped results and lessons, stale/conflict warnings and append-only retractions. Shared skill sources remain separate from private client data.
+- Added an offline Treg response adapter for supported website, X and LinkedIn response shapes. The user's host performs live calls; the helpers store no credentials and make no network requests.
+- Added optional Treg-backed research through each user's own AI-host connection and selected team, with scoped research, cost accounting, and a supplied-context fallback. No shared account, credential storage or sending integration was added.
+- Made first-message, follow-up and contextual-reply help explicit; research serves the requested message rather than replacing it.
+- Included the connection guidance in the complete package and generated paste edition.
+
+[Verification](docs/stuff-v05-verification.md)
+
 ## 0.4.0 — 2026-12-06
 
 - Added a connected first-customer workflow: evidence, qualification, a feasible offer, outreach drafts, reply review, and one next decision carried between runs.

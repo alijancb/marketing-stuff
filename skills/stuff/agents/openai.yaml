@@ -1,4 +1,4 @@
 interface:
   display_name: "stuff"
-  short_description: "Marketing engineering for your first customers"
-  default_prompt: "Use $stuff to find a reachable customer segment, prepare a useful acquisition attempt, or improve my next step from the evidence and results I provide."
+  short_description: "A self-learning marketing engineer for your business"
+  default_prompt: "Use $stuff to learn my business, remember my corrections, and use past results to make the next marketing decision. Load the selected client's memory when available and make the useful artifact now."

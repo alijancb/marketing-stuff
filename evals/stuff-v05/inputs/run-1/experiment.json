@@ -1,0 +1,47 @@
+{
+  "experiment_id": "property-managers-november",
+  "recorded_at": "2026-11-29",
+  "window": {
+    "first_send": "2026-11-15",
+    "last_send": "2026-11-15",
+    "results_as_of": "2026-11-29",
+    "reply_window_days": 14
+  },
+  "segment": "independent property managers with 10\u201350 units",
+  "message_version": "v1",
+  "offer": "review an invented CSV-to-summary demo; $29/month if useful",
+  "allocation": "one manually selected cohort; no comparison group",
+  "raw_counts": {
+    "organizations_contacted": 12,
+    "confirmed_delivered": 10,
+    "bounced": 1,
+    "delivery_unknown": 1,
+    "replies_among_delivered": 4,
+    "positive_replies": 2,
+    "negative_replies": 1,
+    "opt_outs": 1,
+    "held_qualified_conversations": 1,
+    "trials": 1,
+    "paid_customers": 0
+  },
+  "buyer_quotes": [
+    {
+      "record_id": "reply-01",
+      "text": "The draft is clearer than my spreadsheet, but I still need to check every expense category."
+    },
+    {
+      "record_id": "reply-02",
+      "text": "Could I see the demo without uploading owner information?"
+    },
+    {
+      "record_id": "reply-03",
+      "text": "We need bank sync; CSV upload will not fit."
+    }
+  ],
+  "limits": [
+    "No customer has paid.",
+    "The two positive replies are not two qualified buyers.",
+    "One organization has unknown delivery and unknown reply/outcome.",
+    "No measured time savings."
+  ]
+}
