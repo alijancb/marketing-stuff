@@ -33,11 +33,12 @@ NESTED_FIELDS = ("legacy", "tweet", "post", "data", "article", "content")
 METADATA = {
     "id": ("id", "id_str", "post_id", "tweet_id", "urn"),
     "url": ("url", "final_url", "post_url", "tweet_url", "permalink", "canonical_url"),
-    "published_at": ("created_at", "published_at", "publishedAt", "posted_at", "postedAt", "date"),
+    "published_at": ("created_at", "published_at", "publishedAt", "posted_at", "postedAt", "date",
+                     "created", "datePublished"),
 }
 METRIC_FIELDS = ("likes", "like_count", "favorite_count", "comments", "comment_count",
-                 "replies", "reply_count", "reposts", "retweet_count", "shares",
-                 "share_count", "views", "view_count", "impression_count", "quote_count")
+                 "replies", "reply_count", "reposts", "retweet_count", "retweets", "shares",
+                 "share_count", "views", "view_count", "impression_count", "quote_count", "quotes")
 
 
 def string(value):
@@ -139,6 +140,13 @@ def normalize_row(row, collection):
                       and str(item[key]).strip()), None)
         if value is not None:
             result[label] = value
+    author = next((string(item.get("author")) for item in candidates if string(item.get("author"))), "")
+    if author:
+        result["author"] = author
+    is_retweet = next((item["is_retweet"] for item in candidates
+                       if isinstance(item.get("is_retweet"), bool)), None)
+    if is_retweet is not None:
+        result["is_retweet"] = is_retweet
     metrics = {}
     for item in candidates:
         containers = [item]

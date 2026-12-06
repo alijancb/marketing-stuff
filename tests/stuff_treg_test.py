@@ -54,6 +54,44 @@ class TregSnapshotTest(unittest.TestCase):
         self.assertIn("full account history is not established", result["text"])
         self.assertNotIn("customers", row)
 
+    def test_crawl4ai_x_shape_keeps_publication_author_and_observed_counts(self):
+        post = {"author": "ExampleApp", "created": "2026-11-17T20:59:49Z", "id": "456",
+                "is_retweet": False, "likes": 8, "quotes": 0, "replies": 2, "retweets": 0,
+                "text": "A synthetic product update", "url": "https://x.com/example/status/456"}
+        response = {"result": {"output": {"posts": [post]},
+                               "_treg": {"served_by": "crawl4ai.x.user.posts"}}}
+        result = adapt(response, capability="treg.x.user.posts")
+        row = json.loads(result["text"].splitlines()[-1])
+        self.assertEqual(row, {"author": "ExampleApp", "published_at": "2026-11-17T20:59:49Z",
+                              "id": "456", "is_retweet": False,
+                              "observed_engagement": {"likes": 8, "quotes": 0, "replies": 2, "retweets": 0},
+                              "text": post["text"], "url": post["url"]})
+
+    def test_scrapecreators_linkedin_shape_keeps_date_without_inventing_metrics(self):
+        post = {"url": "https://www.linkedin.com/posts/example_789", "id": "789",
+                "datePublished": "2026-11-17T18:10:17.098Z", "text": "A synthetic company update"}
+        response = {"result": {"output": {"posts": [post]},
+                               "_treg": {"served_by": "scrapecreators.x.v1-linkedin-company-posts"}}}
+        result = adapt(response, capability="treg.linkedin.company.posts")
+        row = json.loads(result["text"].splitlines()[-1])
+        self.assertEqual(row, {"url": post["url"], "id": "789", "text": post["text"],
+                              "published_at": "2026-11-17T18:10:17.098Z"})
+        self.assertNotIn("observed_engagement", row)
+        self.assertNotIn("author", row)
+        self.assertNotIn("is_retweet", row)
+
+    def test_social_metadata_preserves_only_supplied_simple_types(self):
+        for value in (True, False, "false", 0, None):
+            with self.subTest(value=value):
+                response = {"output": {"posts": [{"text": "Synthetic post", "is_retweet": value,
+                                                   "author": {"name": "Not a simple author field"}}]}}
+                row = json.loads(adapt(response, capability="treg.x.user.posts")["text"].splitlines()[-1])
+                self.assertNotIn("author", row)
+                if isinstance(value, bool):
+                    self.assertIs(row["is_retweet"], value)
+                else:
+                    self.assertNotIn("is_retweet", row)
+
     def test_mcp_structured_and_json_text_envelopes_are_supported(self):
         expected = adapt(page())
         self.assertEqual(adapt({"structuredContent": {"result": page()}}), expected)

@@ -99,7 +99,9 @@ The v0.3 comparison used three cases and nine first answers. It found **no decis
 
 The v0.4 development check used two fresh fictional tasks: first-customer outreach and reply review. Both conditions met the practical checklist, with no clear advantage established. The new offline helper has 12 tests; it adds repeatable computation without promising better marketing outcomes. [See the first outputs and verification](docs/stuff-v04-verification.md).
 
-The v0.5 checks cover client memory, corrections, source refreshes and using saved results in a new session. One live Treg website response was normalized and stored; X/LinkedIn adapter cases use synthetic fixtures. The full test suite has 120 passing tests. [Verification and limits](docs/stuff-v05-verification.md).
+The initial v0.5 checks covered client memory, corrections, source refreshes and using saved results in a new session, with 120 passing tests. [Verification and limits](docs/stuff-v05-verification.md).
+
+A follow-up public-business test collected Tally's website, 20 X posts and six LinkedIn posts through Treg, saved evidence-cited client memory and tested its use in a separate chat. It exposed and fixed dropped social publication dates. This tests context continuity, not marketing uplift or superiority over ordinary chat. [Live test and limitations](docs/stuff-live-tally-verification.md).
 
 Without browsing or supplied data, stuff works from your context. It does not gain account access, send campaigns, or verify unavailable results just because you paste it into a chat.
 
